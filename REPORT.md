@@ -30,6 +30,13 @@ We conducted a six-stage (`exp00`–`exp06`), fully reproducible computational, 
    - **Every unsplit Rongorongo representation fails all blind-holdout gates against Old Rapa Nui** (`RR_emp_collapsed`: `TeSG = −0.302`, `TeF-R = −0.040`, `z_FR = −0.43`; `RR_decomposed`: `TeSG = −0.149`, `z_SG = +0.93`; `RR_p52_FWD`: `TeSG = −0.388`, outperformed by *reversed* `RR_p52_REV` at `−0.262`). Two borderline directional signals in `exp05` (`RR_p52_ProseOnly` `z_FR = +3.12` and `RR_LigatureInternal`) were decisively exposed in `exp06` as **non-Polynesian structural/splitting artifacts** (non-Polynesian Linear B Mycenaean Greek scored even higher at `z_FR = +3.64` and `+3.50`, and removing unidirectional `p52` splitting collapsed `z_FR` to `+0.69`–`+1.21`).
    - **Exact Mathematical Detectability Frontier (`exp05`, `exp06`):** Across synthetic Old Rapa Nui controls, unsupervised CV recovery undergoes a **knife-edge phase transition between `25%` and `50%` word-level logograms** (`100% → 20% → 0%`), and under a **Two-Condition Logosyllabic Theorem**, even `10–20` externally verified phonetic anchors fail completely (`0%` unanchored recovery) unless logograms are first separated from syllabograms — proving why unsupervised statistical cryptanalysis alone cannot crack a heavily logosyllabic (>45–50% logographic/compound) Rongorongo script without **both** paleographic sign-class separation and triangulated cross-reading anchors.
 
+### Visual Primer & Authentic Barthel (1958) Glyph Reference Plates
+To make all 3-digit Barthel codes, compound ligatures, lunar-calendar sequences, triads, and parallel-tablet allograph pairs visually legible, both plates below are rendered directly from ClueSurf's SIL OFL `MarkRongoRongo-Regular.otf` font via `src/render_visual_guides.py`:
+
+![How Rongorongo Looks & Works — Visual Primer](assets/rongorongo_script_primer_plates.png)
+
+![Visual Glyph Atlas of Rongorongo Core Signs, Allographs & Anchors](assets/rongorongo_glyph_atlas_discoveries.png)
+
 ---
 
 ## Stage A (`exp00_corpus_audit`): Corpus Acquisition, Parsing & Frozen Blind Split
