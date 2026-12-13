@@ -4,6 +4,8 @@
 [![Reproducible Seed](https://img.shields.io/badge/seed-42-brightgreen.svg)](data/processed/splits.json)
 [![Experiments](https://img.shields.io/badge/experiments-exp00--exp06-orange.svg)](experiments/)
 [![License: MIT](https://img.shields.io/badge/code%20license-MIT-lightgrey.svg)](LICENSE)
+[![CI](https://github.com/KubaFracek/rongorongo-decipherment-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/KubaFracek/rongorongo-decipherment-lab/actions/workflows/ci.yml)
+[![Cite this repository](https://img.shields.io/badge/cite-CITATION.cff-9cf.svg)](CITATION.cff)
 
 A fully reproducible computational, linguistic, cryptographic, and epigraphic investigation of the **Rongorongo** script of Rapa Nui (Easter Island), built with strict anti-hallucination controls: frozen tablet-level blind holdout validation, calibrated positive/negative Polynesian controls (`0%` false positives), pure sequential information transfer (`SeqGain = lp2 − lp1`), forward-over-reverse (`fwd > rev`) tests, and multi-restart convergence gates.
 
