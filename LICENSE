@@ -1,6 +1,6 @@
-MIT License (Code & Analysis Scripts)
+MIT License
 
-Copyright (c) 2026 KubaFracek
+Copyright (c) 2026 Kuba Fracek
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,11 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Primary External Data & Font Attribution:
-- CEIPP / Kohau Motu Rongorongo XML corpus & dictionary: kohaumotu.org (P. Spaelti / CEIPP)
-- rongorongo.top public API v1 corpus JSON: MIT / fair-use academic research (github.com/lxgf/rongorongo)
-- Old Rapa Nui pre-1941 chapters & Polynesian Wikipedia comparanda: open academic / CC BY-SA releases (see data/external/sources_manifest.json)
-- ClueSurf MarkRongoRongo-Regular.otf (assets/fonts/): SIL Open Font License 1.1 (github.com/cluesurf/mark)

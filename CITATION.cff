@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite it as below.
+type: software
+title: "Rongorongo Computational Decipherment & Epigraphic Research Lab"
+authors:
+  - family-names: Fracek
+    given-names: Kuba
+repository-code: "https://github.com/KubaFracek/rongorongo-decipherment-lab"
+url: "https://github.com/KubaFracek/ancient-scripts-decipherment-lab"
+abstract: >-
+  Reproducible computational, linguistic, cryptographic, and epigraphic investigation of the Rongorongo script of Rapa Nui (exp00–exp06).
+keywords:
+  - computational-linguistics
+  - decipherment
+  - epigraphy
+  - historical-linguistics
+  - rongorongo
+  - rapa-nui
+  - easter-island
+  - polynesian
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-13"
