@@ -1,0 +1,12 @@
+{
+  "experiment": "exp01_script_typology",
+  "seed": 42,
+  "evaluation_scope": "Full corpus structural typology (phonetics-free) + separate exploration-only check",
+  "controls": [
+    "ctrl_cv_syllabary (Old Rapa Nui CV, exact tablet lengths)",
+    "ctrl_cv_noisy (Old Rapa Nui CV + 25% graphic allography on top 15 signs)",
+    "ctrl_logosyllabic (Old Rapa Nui CV + 60 content-root logograms + complements)",
+    "ctrl_mnemonic_triads (Sproat-type non-linguistic ritual/triad cue system)",
+    "ctrl_zipf_noise (Rongorongo exact unigram distribution shuffled)"
+  ]
+}

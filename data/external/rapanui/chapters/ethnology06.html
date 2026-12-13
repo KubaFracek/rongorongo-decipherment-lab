@@ -1,0 +1,187 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" 
+  "http://www.w3.org/TR/html4/strict.dtd"><html>
+<head>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon"/>
+<meta http-equiv="Content-Type" content="text/html; charset='utf-8'" >
+<title>
+Rapa Nui Corpus
+</title>
+<script src="http://code.jquery.com/jquery-latest.js"></script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-30089955-2', 'auto');
+  ga('send', 'pageview');
+</script>
+<style type="text/css">
+.row {cursor:pointer}
+h1 {font-family: Courier New, monospace}
+h3 {font-size:20px; font-family: Georgia, serif}
+h4 {font-family: Georgia, serif}
+p {font-family: Georgia, serif}
+A:link {color: black} 
+A:visited  {text-decoration: none;
+ color: black}
+A:active  {text-decoration: none;
+ color: black}
+A:hover  {text-decoration: none;
+ color: black;
+ cursor:pointer}
+.text{
+border: 2px solid #d2dfed;}
+.text td{
+border: 2px solid #d2dfed;
+}
+table{
+border-collapse: collapse;
+width:100%}
+td{
+padding: 8px;
+text-align: justify;
+font-family: Georgia, serif}
+.block1{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+position: fixed;
+width: 90%;
+height: 10%;
+top:0;
+left:11%;}
+.block2{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+padding-top: 2%;
+position: fixed;
+height:100%;
+width:8%;
+top:0;
+left:0;
+}
+.block3{
+background: white;
+border: solid 1px white;
+position:absolute;
+top:11%;
+height:88%;
+overflow: auto;
+width:89%;
+left:9%;}
+.reference{
+color: #2e8b57;}
+abbr{
+color:red;
+font-weight:bold;}
+.border {
+border: 2px solid;
+}
+}
+</style>
+</head>
+<body>
+<div class='block1'><h1 align="center">Rapa Nui Corpus</h1></div>
+<div class='block2' style="float:left; padding-left: 10px">
+<img src='logo.png' height=50>
+<h3><a href='http://rapanui.polycorpora.org'>Home</a></h3>
+<h3><a href='text'>Texts</a></h3>
+<h3><a href='search1'>Search</a></h3>
+</div><div class='block3' style="padding-left: 10px; padding-right: 10px">
+<p><b><a href='ethnology'>List of texts</a></b>
+<h3 align='center'><i>[About wooden images]</i></h3>
+<h4 align='center'>Alfred Métraux 1940 Ethnology of Easter Island, Bernice P. Bishop Museum bulletin, 160, Honolulu, p. 260-261</h4>
+<table class="text" align='justify'>
+<tr><td><b>1</b></td><td>He manau Tuu-ko-ihu mo (o)ho ki Hare-koka i Hanga Hahave</td><td>Tuu-ko-ihu decided to go to the house called Hare-koka (House-of-the-cockroaches) at Hanga Hahave</td></tr>
+<tr><td><b>2</b></td><td>He noho Tuu-ko-ihu, he moe i Ahu-te-peu</td><td>Tuu-ko-ihu was living then in Ahu-te-peu</td></tr>
+<tr><td><b>3</b></td><td>He otea i te po a, he ea, he oho ki Vaitaka-tiki, ki Puku-takaure, ki Ahu-ava-a-atea, ki te Henua-kava</td><td>Early in the morning he left and went to Vaitaka-tiki to Puku-takaure, to the Ahu-ava-a-atea, to Henua-kava</td></tr>
+<tr><td><b>4</b></td><td>He iri, he oho, he tuu ki Punapau</td><td>He went up and climbed to Punapau</td></tr>
+<tr><td><b>5</b></td><td>I ka tuu atu ki mua ki te hitirau, ko te varua e momoe roa i te aro o te hitirau</td><td>He happened to see in front of the red stone two spirits who were sleeping near the (cliff) of red stone</td></tr>
+<tr><td><b>6</b></td><td>He kavakava no, he ivi no, ina he hakari</td><td>They were just ribs and they had no bodies</td></tr>
+<tr><td><b>7</b></td><td>Te ingoa nga varua era ko Hitirau ko Nuku-te-mango</td><td>The names of these spirits were: Hitirau and Nuku-te-mango</td></tr>
+<tr><td><b>8</b></td><td>He oho Tuu-ko-ihu</td><td>Tuu-ko-ihu went on</td></tr>
+<tr><td><b>9</b></td><td>He rangi mai etahi varua ko Hauriuri te ingoa:</td><td>Another spirit, named Hauriuri, cried:</td></tr>
+<tr><td><b>10</b></td><td>Ka ara korua, ku tikea ana te korua kavakava e te ariki</td><td>Awake, the king saw your ribs</td></tr>
+<tr><td><b>11</b></td><td>He veve veveri, he ara, he ui atu ko te tangata</td><td>They woke with a start and saw this man</td></tr>
+<tr><td><b>12</b></td><td>He oho ro ana, he ea ki runga, he oho ararua, he pu mai amua, he ui ki te ariki:</td><td>They went, (they) climbed and crossed the way in front of Tuu-ko-ihu They asked:</td></tr>
+<tr><td><b>13</b></td><td>Pehe taau mea maa</td><td>What do you know?</td></tr>
+<tr><td><b>14</b></td><td>He ki te ariki:</td><td>answered the king</td></tr>
+<tr><td><b>15</b></td><td>Ina</td><td>Nothing,</td></tr>
+<tr><td><b>16</b></td><td>He ki hakahou:</td><td>They said again:</td></tr>
+<tr><td><b>17</b></td><td>Ati-kea te mee aau i ui</td><td>Perhaps you noticed something</td></tr>
+<tr><td><b>18</b></td><td>He ki te ariki:</td><td>said the king</td></tr>
+<tr><td><b>19</b></td><td>Ina</td><td>No,</td></tr>
+<tr><td><b>20</b></td><td>He ngaro hakahou tau nga varua era</td><td>The two spirits disappeared again</td></tr>
+<tr><td><b>21</b></td><td>He oho Tuu-ko-ihu</td><td>Tuu-ko-ihu went on</td></tr>
+<tr><td><b>22</b></td><td>He piri hakahou ki a Tuu-ko-ihu i Mataengo</td><td>(But) the spirits met him again at Mataengo</td></tr>
+<tr><td><b>23</b></td><td>He ui hakahou:</td><td>They asked again:</td></tr>
+<tr><td><b>24</b></td><td>Pehe taau mee maa, e te ariki e</td><td>What do you know about us, O King?</td></tr>
+<tr><td><b>25</b></td><td>He ki Tuu-ko-ihu,</td><td>Tuu-ko-ihu answered,</td></tr>
+<tr><td><b>26</b></td><td>Ina</td><td>Nothing</td></tr>
+<tr><td><b>27</b></td><td>He oho hakahou Tuu-ko-ihu he piri hakahou i Puku-rautea</td><td>Tuu-ko-ihu went on and he met them again at Puku-rautea</td></tr>
+<tr><td><b>28</b></td><td>He ui hakahou ki a Tuu-ko-ihu:</td><td>They asked Tuu-ko-ihu again:</td></tr>
+<tr><td><b>29</b></td><td>Pe he taau mee maa e te ariki e</td><td>What do you know about us, O King?</td></tr>
+<tr><td><b>30</b></td><td>Ina</td><td>Nothing</td></tr>
+<tr><td><b>31</b></td><td>Ana i haaki Tuu-ko-ihu ku tingai ana o te ui i to raua kavakava oira ana tingai</td><td>If Tuu-ko-ihu had told them he had seen their ribs, they would have killed him</td></tr>
+<tr><td><b>32</b></td><td>He ngaro hakahou</td><td>They disappeared again</td></tr>
+<tr><td><b>33</b></td><td>He turu, he oho Tuu-ko-ihu he tuu ki Hare-koka</td><td>Tuu-ko-ihu went down and arrived at Hare-koka</td></tr>
+<tr><td><b>34</b></td><td>I ka tuu atu Tuu-ko-ihu ki Hare-koka ko te tangata, e uru ana i te umu, te umu ava, he hoahoa i te tutuma o te toro-miro</td><td>When he arrived there the people were taking the stones from the oven They were throwing away firebrands</td></tr>
+<tr><td><b>35</b></td><td>He oho atu Tuu-ko-ihu, he too mai te tutuma, he mau ki roto ki te hare</td><td>Tuu-ko-ihu took two firebrands and carried them into the house</td></tr>
+<tr><td><b>36</b></td><td>He tarai i te moai e rua etoru raa</td><td>He carved first one image,</td></tr>
+<tr><td><b>37</b></td><td>He oti te moai rae, he too mai i te rua tutuma, he tarai hakaou</td><td>then another from the firebrands</td></tr>
+<tr><td><b>38</b></td><td>He oti te rua moai ko Hitirau, ko Nuku-te-mango</td><td>He finished two images [representing] Hitirau and Nuku-te-mango</td></tr>
+<tr><td><b>39</b></td><td>He moe mata hakahou Tuu-ko-ihu i te po, e hauru no a Tuu-ko-ihu, he ui atu te mata o te varua o Tuu-ko-ihu ki te nga vie erua ko Paapa-ahiro, ko Paapa-akirangi</td><td>Tuu-ko-ihu fell asleep and dreamed of two women: Paapa-ahiro and Paapa-akirangi</td></tr>
+<tr><td><b>40</b></td><td>He ui atu te mata o te kuhane o Tuu-ko-ihu</td><td>His soul in the dream had seen</td></tr>
+<tr><td><b>41</b></td><td>He kokomo ro ana i te rima</td><td>they were hiding their sex with their hands</td></tr>
+<tr><td><b>42</b></td><td>He veveri te kuhane o Tuu-ko-ihu</td><td>Tuu-ko-ihu awoke with a start;</td></tr>
+<tr><td><b>43</b></td><td>He ara, he otea, he too mai, he tarai hakahou erua hoki moai paapaa</td><td>he got up and when it was day he took wood and carved two flat images</td></tr>
+<tr><td><b>44</b></td><td>He oti te tarai ararua moai, he too mai ahaha moai</td><td>then another from the firebrands</td></tr>
+<tr><td><b>45</b></td><td>He amo, he oho ki Ahu-te-peu, he tuu ki Ahu-te-peu ki roto ki te hare</td><td>He loaded them on his back and went back to Ahu-te-peu</td></tr>
+<tr><td><b>46</b></td><td>He hakarere, he hakamaromaro a i roto i te hare</td><td>He left the images standing in the house </td></tr>
+<tr><td><b>47</b></td><td>He noho</td><td>where he lived</td></tr>
+<tr><td><b>48</b></td><td>He tanu mai te moai o te tangata ki a Tuu-ko-ihu mo anga tangata</td><td>The people went to Tuu-ko-ihu with images to be carved</td></tr>
+<tr><td><b>49</b></td><td>I puhi i te umu i tau, i te moa, i tao i te ika, i te uhi, i te kumara, he mau mai ki a Tuu-ko-ihu o te anga i te moai</td><td>They lit their oven and cooked in it leaves, fowls, fish, yams, and sweet potatoes; and they brought this food to Tuu-ko-ihu, so that he would carve images</td></tr>
+<tr><td><b>50</b></td><td>He noho Tuu-ko-ihu, he tarai, he oti te moai nei</td><td>Tuu-ko-ihu carved and finished various images</td></tr>
+<tr><td><b>51</b></td><td>He oti te moai nei, te raa ananake anga era Tuu-ko-ihu i te moai</td><td>He was working all day long</td></tr>
+<tr><td><b>52</b></td><td>O kope era o kope era e ku tata mai a te moai hoou he tarai hakahou</td><td>People and more people came with new figures to be carved</td></tr>
+<tr><td><b>53</b></td><td>He moai umu ana ka vaai ki te hoa moai</td><td>They [got] the images when they offered an earth oven to the owner of the images</td></tr>
+<tr><td><b>54</b></td><td>He moai umu kore ana ka hakarere i ai ananake te moai e anga era</td><td>But if there was no earth oven for the images, he [Tuu-ko-ihu] kept all the images he had made</td></tr>
+<tr><td><b>55</b></td><td>He tuu ki toona raa, he oho mai te tangata ananake moai tae vaai</td><td>One day all the men whose images were not returned went to Tuu-ko-ihu</td></tr>
+<tr><td><b>56</b></td><td>He ki ki te ariki ki a Tuu-ko-ihu:</td><td>and said:</td></tr>
+<tr><td><b>57</b></td><td>E te ariki e, e Tuu-ko-ihu e, e ka vaai mai koe i tamatou moai</td><td>O king, o Tuu-ko-ihu, give us our images back</td></tr>
+<tr><td><b>58</b></td><td>Ka noho mai</td><td>You wait</td></tr>
+<tr><td><b>59</b></td><td>He too mai Tuu-ko-ihu, he hakahaere i te moai i roto i te Hare-hakahaere-moai</td><td>Tuu-ko-ihu made the images walk in his house</td></tr>
+<tr><td><b>60</b></td><td>He nape iho te ingoa o te hare ko te Hare-hakahaere-moai</td><td>and thereafter the house was called "The-house-of-the-walking-images"</td></tr>
+<tr><td><b>61</b></td><td>He haere te moai kavarikavari i roto i te hare</td><td>The images walked and made turns and turns</td></tr>
+<tr><td><b>62</b></td><td>He ui te mata o te hoa moai e haere mai era</td><td>The owners of the images saw their images move</td></tr>
+<tr><td><b>63</b></td><td>He ki te tangata:</td><td>and said:</td></tr>
+<tr><td><b>64</b></td><td>Kareka te moai ku haere ana iroto i te hare</td><td>How amusing are these images moving in the house</td></tr>
+<tr><td><b>65</b></td><td>Ai ka ui no te mata ai ka maharo no:</td><td>When they saw that, they were full of admiration</td></tr>
+<tr><td><b>66</b></td><td>Kareka te moai e haere mai era</td><td>How funny are these moving images</td></tr>
+<tr><td><b>67</b></td><td>He tuu ki te ahiahi, he hohoki te tangata ki toraua hare ina kai vaai Tuu-ko-ihu i te moai i hohoki ro ai</td><td>In the evening these people went to their houses, but Tuu-ko-ihu did not give [back] their images when they returned</td></tr>
+</table>
+</div>
+﻿<script type="text/javascript">
+            function showHide(element_id) {
+                if (document.getElementById(element_id)) { 
+                    var obj = document.getElementById(element_id); 
+                    if (obj.style.display != "block") { 
+                        obj.style.display = "block";
+                    }
+                    else obj.style.display = "none";
+                }
+                else alert("Элемент с id: " + element_id + " не найден!"); 
+            }   
+        </script>
+</body>
+</html>

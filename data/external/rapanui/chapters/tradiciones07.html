@@ -1,0 +1,254 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" 
+  "http://www.w3.org/TR/html4/strict.dtd"><html>
+<head>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon"/>
+<meta http-equiv="Content-Type" content="text/html; charset='utf-8'" >
+<title>
+Rapa Nui Corpus
+</title>
+<script src="http://code.jquery.com/jquery-latest.js"></script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-30089955-2', 'auto');
+  ga('send', 'pageview');
+</script>
+<style type="text/css">
+.row {cursor:pointer}
+h1 {font-family: Courier New, monospace}
+h3 {font-size:20px; font-family: Georgia, serif}
+h4 {font-family: Georgia, serif}
+p {font-family: Georgia, serif}
+A:link {color: black} 
+A:visited  {text-decoration: none;
+ color: black}
+A:active  {text-decoration: none;
+ color: black}
+A:hover  {text-decoration: none;
+ color: black;
+ cursor:pointer}
+.text{
+border: 2px solid #d2dfed;}
+.text td{
+border: 2px solid #d2dfed;
+}
+table{
+border-collapse: collapse;
+width:100%}
+td{
+padding: 8px;
+text-align: justify;
+font-family: Georgia, serif}
+.block1{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+position: fixed;
+width: 90%;
+height: 10%;
+top:0;
+left:11%;}
+.block2{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+padding-top: 2%;
+position: fixed;
+height:100%;
+width:8%;
+top:0;
+left:0;
+}
+.block3{
+background: white;
+border: solid 1px white;
+position:absolute;
+top:11%;
+height:88%;
+overflow: auto;
+width:89%;
+left:9%;}
+.reference{
+color: #2e8b57;}
+abbr{
+color:red;
+font-weight:bold;}
+.border {
+border: 2px solid;
+}
+}
+</style>
+</head>
+<body>
+<div class='block1'><h1 align="center">Rapa Nui Corpus</h1></div>
+<div class='block2' style="float:left; padding-left: 10px">
+<img src='logo.png' height=50>
+<h3><a href='http://rapanui.polycorpora.org'>Home</a></h3>
+<h3><a href='text'>Texts</a></h3>
+<h3><a href='search1'>Search</a></h3>
+</div><div class='block3' style="padding-left: 10px; padding-right: 10px">
+<p><b><a href='englert1'>List of texts</a></b>
+<h3 align='center'>II. Expedicion de los siete esploradores.</h3>
+<h4 align='center'>Referido por <a href='autores#AtruroTeao'>Arturo Teao</a></h4>
+<h4 align='center'>Sebastian Englert 1939 Tradiciones de la Isla de Pascua. Universidad de Chile, p. 26-32</h4>
+<table class="text" align='justify'>
+<tr><td><b>1</b></td><td>He-oho-mai ehitu ŋáîo</td><td>Vinieron siete mozos</td></tr>
+<tr><td><b>2</b></td><td>Te taŋata ra’e te iŋoa Ko Ira, te rua taŋata, Ko Rapareŋa, te toru taŋata Ku’uku’u A’Huatava, te há taŋata Ko Riŋiriŋi A’Huatava, te rima taŋata Ko Nonoma A’Huatava, te ono taŋata U’ure A’Huatava, te hitu taŋata Ko Mako’i Riŋiriŋi A’Huatava</td><td>El primero se llama Ira, el segundo Rapareŋa, el tercero Ku’uku’u A’Huatava, el cuarto Riŋiriŋi A’Huatava, el quinto Nonoma A’Huatava, el sexto U’ure A’Huatava, el séptimo Mako’i Riŋiriŋi A’Huatava</td></tr>
+<tr><td><b>3</b></td><td>Hokohitu ŋa poki Ariki, Ariki Paka</td><td>Eran siete compañeros, los jóvenes Ariki, Ariki Paka (príncipes) <abbr title="Ariki Paka son los hijos reales que nacen después del hijo primogénito o “príncipe heredero”. Parece probable que Ariki signifique no tanto “sangre real”, sino más bien “nobleza” en general">(1)</abbr></td></tr>
+<tr><td><b>4</b></td><td>He-oho-mai mai Hiva iruŋa I te vaka</td><td>Se vinieron del Continente en un barco</td></tr>
+<tr><td><b>5</b></td><td>He-kî Hau Maka:</td><td>Hau Maka les dijo:</td></tr>
+<tr><td><b>6</b></td><td>“Ana oho korua, ana tomo korua kiuta, e-û’i-atu korua ki te motu, Ko Nga Kope tutu’u-vai a Te Taaŋa”</td><td>“¡Cuando váis allá y llegáis a tierra, mirad hacia los islotes que se llaman “Los mozalbetes de pie en el agua, hijos de Te Taaŋa!”</td></tr>
+<tr><td><b>7</b></td><td>He-oho-mai, he-tomo ki Haŋa Tepau, he-hakarere i te vaka i Haŋa Tepau,</td><td>Vinieron y atracaron en Haŋa Tepau <abbr title="Playa de Vinapú">(2)</abbr>; dejaron la nave en Haŋa Tepau</td></tr>
+<tr><td><b>8</b></td><td>he-iri-mai, he-û’i i te rano, ina kai tike’a; he-tike’a te pokopoko itiiti, he-kî:</td><td>Subieron a ver el volcán <abbr title="El cráter del Rano Kau. En vez de llegar a los islotes, llegaron a Hanga Tepau; en vez de reconocer el cráter del volcán, identificaron como tal a otra hoya del Rano Kau; en vez de quedarse en la isla, regresaron casi todos al Continente.">(3)</abbr>; no lo vieron; vieron (solamente) una pequeña hoya y dijeron:</td></tr>
+<tr><td><b>9</b></td><td>“Ko te Poko Uri o Hau Maka”</td><td>“La Hoya oscura de Hau Maka”</td></tr>
+<tr><td><b>10</b></td><td>He-reoreo; ina kai tike’a te rano</td><td>No era cierto; no vieron el volcán</td></tr>
+<tr><td><b>11</b></td><td>I-tomo-mai-era kiuta, he-noho, he-keukeu i te uhi, he-oka, A’ku’uku’u i-oka te uhi</td><td>Cuando habían llegado a tierra, se quedaron (algún tiempo) e hicieron plantaciones de ñames; A'Ku'uku'u hizo las plantaciones</td></tr>
+<tr><td><b>12</b></td><td>He-oho ananake a te aro era, he-tikea te kohe, he-kî:</td><td>Fueron todos por el otro lado, vieron los kohe y dijeron:</td></tr>
+<tr><td><b>13</b></td><td>“I-ana nei ko te kohe ku-hati-á i te va’e o te kuhane o Hau Maka”</td><td>“Aquí, pues, están los kohe <abbr title="Una planta">(3 a)</abbr> quebrados por los pies del espíritu de Hau Maka”</td></tr>
+<tr><td><b>14</b></td><td>He-oho, he-tu’u ki Poike;</td><td>Fueron y llegaron a Poike;</td></tr>
+<tr><td><b>15</b></td><td>he-oho-mai, he-vari ki te aro nei, he-û’i i te one o Taharoa, one itiiti;</td><td>se vinieron, dando vuelta, hacia este lado y vieron la arena de Taharoa, poca era la arena;</td></tr>
+<tr><td><b>16</b></td><td>he-oho-mai, he-tu’u ki Haŋa Hoonu, he-û’i, one itiiti</td><td>pasaron acá y llegaron a Haŋa Hoonu; vieron que había poca arena</td></tr>
+<tr><td><b>17</b></td><td>He-kî A’Ira:</td><td>Dijo Ira:</td></tr>
+<tr><td><b>18</b></td><td>“Ina he kona nei mo tomo o te Ariki;</td><td>“No hay desembarcadero aquí para el Rey;</td></tr>
+<tr><td><b>19</b></td><td>haŋa itiiti, ina ekó rivariva ana tomo te Ariki”</td><td>la bahía es pequeña, no sirve para que desembarque el Rey”</td></tr>
+<tr><td><b>20</b></td><td>He-maruaki;</td><td>Sintieron hambre;</td></tr>
+<tr><td><b>21</b></td><td>he-rere kihaho ki te tai ananate te taŋata</td><td>se lanzaron todos mar adentro</td></tr>
+<tr><td><b>22</b></td><td>He-ea-mai te îka kiuta hai hakari-nó, he-î te îka kiuta</td><td>Trajeron los peces a la playa con su cuerpo no más; hubo abundancia de peces en la playa</td></tr>
+<tr><td><b>23</b></td><td>He-nape i te iŋoa:</td><td>Pusieron el nombre:</td></tr>
+<tr><td><b>24</b></td><td>“Ko te kete kauhaŋa”</td><td>“Canasto (de pesca) entre muslos” <abbr title="Cogieron peces pillándolos entre los muslos">(4)</abbr></td></tr>
+<tr><td><b>25</b></td><td>He-û’i A’Ira, A’Rapareŋa, ina he ahi mo ta’o o te umu</td><td>Ira y Rapareŋa vieron que no había fuego para cocer el curanto</td></tr>
+<tr><td><b>26</b></td><td>He-hakaúŋa-mai erua ŋaŋata, erima e-noho, ki te ahi iruŋa i te vaka</td><td>Mandaron acá <abbr title="A la costa sur de la isla donde estaba el barco">(5)</abbr> a dos hombres, quedando cinco (en Haŋa hoonu), a buscar el fuego en la nave</td></tr>
+<tr><td><b>27</b></td><td>He-oho-mai kiruŋa ki te vaka, he-to’o i te ahi, he-hoki-mai, he-ma’u-mai i te ahi ki Haŋa Hoonu</td><td>Vinieron a la nave, sacaron el fuego y volvieron, llevando el fuego a Haŋa Hoonu</td></tr>
+<tr><td><b>28</b></td><td>He-to’o-mai i te îka, he-papa iruŋa i te ma’ea;</td><td>Trajeron los peces y los colocaron encima de una piedra;</td></tr>
+<tr><td><b>29</b></td><td>he-to’o-mai i te hukahuka mako’i, he-tutu i te ahi, he-tunu, he-ootu;</td><td>trajeron leña de mako’i, encendieron el fuego y cocieron (los peces);</td></tr>
+<tr><td><b>30</b></td><td>he-kakai ahihitu</td><td>comieron los siete juntos</td></tr>
+<tr><td><b>31</b></td><td>He-mâkona, he-nape i te iŋoa o tou ahi era:</td><td>Quedaron satisfechos y pusieron el nombre de ese (lugar del) fuego:</td></tr>
+<tr><td><b>32</b></td><td>“Ko te ahi tunu mako’i a Ira, a Rapareŋa”</td><td>“El fuego de Ira y Rapareŋa, encendido con mako’i”</td></tr>
+<tr><td><b>33</b></td><td>He-û’i-atu ahihitu taŋata, ko te hônu ku-tomo-mai-á kiuta ki te haŋa</td><td>Los siete hombres vieron una tortuga que habla llegado arriba a la bahía</td></tr>
+<tr><td><b>34</b></td><td>He kuhane, ta’e he hônu</td><td>Era un espíritu, no era tortuga</td></tr>
+<tr><td><b>35</b></td><td>He kuhane, i-tute-tako’a-mai-ai</td><td>Un espíritu que había seguido en pos de ellos</td></tr>
+<tr><td><b>36</b></td><td>He-kakata, he-oho-mai a te ara ahihitu</td><td>Se rieron y siguieron por el camino, los siete</td></tr>
+<tr><td><b>37</b></td><td>I-û’i-era te hônu, ku-oho-mai-ana te hihitu, he-oho-tako’a te hônu ahaho a te tai</td><td>Cuando vió la tortuga que ellos, los siete, venían para acá, siguió ella también caminando en el mar</td></tr>
+<tr><td><b>38</b></td><td>He-tu’u A’Ira, A’Rapareŋa ki Ovahe, he-tu’u ananake, he-tike’a te one, one itiiti</td><td>Llegaron Ira y Rapareŋa a Ovahe, todos llegaron ahí y vieron la arena, era poca arena</td></tr>
+<tr><td><b>39</b></td><td>He-vari-mai ki te paíŋa nei, ki Anakena, he-tike’a te one nuinui</td><td>Entonces dieron vuelta hacia este lado <abbr title="Dando vuelta por dos cerros que están entre Ovahe y Anakena">(6)</abbr>, hacia Anakena y vieron el arenal grande</td></tr>
+<tr><td><b>40</b></td><td>He-koa, he-kakata, he-kî:</td><td>Contentos se rieron y dijeron:</td></tr>
+<tr><td><b>41</b></td><td>“I-ana te maara o te Ariki O’Hotu Matu’a mo tomo kiuta”</td><td>“Aquí pues, está la parte plana del Rey Hotu Matu’a para que desembarque”</td></tr>
+<tr><td><b>42</b></td><td>He-turu ananake</td><td>Todos bajaron (al arenal)</td></tr>
+<tr><td><b>43</b></td><td>Ku-tomo-á te hônu ki Hiro Moko</td><td>La tortuga había llegado ya a Hiro Moko <abbr title="Una parte de la bahía de Anakena">(7)</abbr></td></tr>
+<tr><td><b>44</b></td><td>He-oho te kope ra’e Ko Ira, he-ketu-mai te honu, kai ŋae’i</td><td>Fué el primer joven Ira a levantar la tortuga, pero no pudo moverla</td></tr>
+<tr><td><b>45</b></td><td>He-oho karua, kai ŋae’i;</td><td>Fué el segundo, no pudo moverla;</td></tr>
+<tr><td><b>46</b></td><td>he-oho katoru, kai ŋae’i;</td><td>fué el bercero, no pudo moverla;</td></tr>
+<tr><td><b>47</b></td><td>he-oho kahá, kai-ŋae’i, he-oho karima, kai ŋae’i, he-oho kaono, kai ŋae’i</td><td>fué el cuarto, no pudo moverla; fué el quinto, no pudo moverla; fué el sexto, no pudo moverla</td></tr>
+<tr><td><b>48</b></td><td>He-kî A’Ku’uku’u:</td><td>Entonces dijo A’Ku’uku’u:</td></tr>
+<tr><td><b>49</b></td><td>“I a au te hônu era he-ŋae’i-mai”</td><td>“¡Yo tengo que mover esa tortuga!”</td></tr>
+<tr><td><b>50</b></td><td>He-kî a Ira a Raparega:</td><td>Ira y Rapares a le dijeron:</td></tr>
+<tr><td><b>51</b></td><td>“Ka-oho, ka-ketu-mai!”</td><td>“¡Anda, levántala!”</td></tr>
+<tr><td><b>52</b></td><td>He-oho Ku’uhu’u, he-ketu-mai, he-ŋae’i, he-amo, he-iri</td><td>Ku’uku’u fué, levantó la tortuga, se la echó sobre las espaldas y subió (por la playa)</td></tr>
+<tr><td><b>53</b></td><td>Ku-ŋaroa-á te hônu te kî A’Ku’uku’u i aîa ana-ŋae’i-mai</td><td>La tortuga había oído como Ku’uku’u había dicho que él tenía que moverla no más</td></tr>
+<tr><td><b>54</b></td><td>I-avaava era te hônu kiruŋa, he-hâpaki hai kape’u</td><td>Apenas estaba levantada en alto, le dió un golpe con sus aletas</td></tr>
+<tr><td><b>55</b></td><td>He-mate, he-mamae, he-haŋuhaŋu</td><td>Quedó aturdido (Ku’u’ku’u), enfermo, agonizante</td></tr>
+<tr><td><b>56</b></td><td>He-oho-atu tou tika era, he-kakata o Ku’uku’u te pâpaku ku-mamae-á i te hônu; he-tupa-mai te pâpaku kiroto ki te karava, he-hakamoe</td><td>Se acercaron los mozos <abbr title="Tika tiene aquí el significado de ngaio, kope = jóvenes, muchachos, mozos">(8)</abbr>, riéndose del moribundo Ku’uku’u, herido por la tortuga; llevaron al moribundo al interior de una cueva baja <abbr title="Karava a diferencia de ana, cueva propiamente dicha, es un escondrijo, una cavidad debajo de una piedra o roca, o una cueva baja. Según la tradición Ku’uku’u ha muerto en la misma cueva baja en la bahía de Anakena en la cual se ve todavía el ataúd del marinero chileno José Paredes, ahogado en Anakena en 1916">(9)</abbr> y lo acostaron</td></tr>
+<tr><td><b>57</b></td><td>He-tere te hônu, he-hoki ki Hiva</td><td>La tortuga volvió corriendo al Continente</td></tr>
+<tr><td><b>58</b></td><td>He-kî-mai te reo o Ku’uku’u:</td><td>Ku’uku’u dijo (a sus camaradas):</td></tr>
+<tr><td><b>59</b></td><td>“E-û’i korua, e ŋa hoa ê, e-û’i korua o hoa-ró i aau!”</td><td>“¡Cuidado, amigos, que no me dejéis abandonado!”</td></tr>
+<tr><td><b>60</b></td><td>He-kî ananake:</td><td>Todos dijeron:</td></tr>
+<tr><td><b>61</b></td><td>“Ina matou ekó hoa i akoe”</td><td>“No te abandonaremos”</td></tr>
+<tr><td><b>62</b></td><td>He-reoreo;</td><td>Era engaño;</td></tr>
+<tr><td><b>63</b></td><td>he-to’o-mai i te ma’ea, he-hakatu’u i te pipihoreko: katahi pipihoreko, karua pipihoreko, katoru, kahá, karima, eono pipihoreko ma’ea</td><td>sacaron piedras e hicieron montículos de piedras, uno, dos, tres, cuatro, cinco, seis montículos</td></tr>
+<tr><td><b>64</b></td><td>He-kî ananake aono ki te ma’ea:</td><td>Los seis dijeron a las piedras:</td></tr>
+<tr><td><b>65</b></td><td>“Ana ûi-mai A’Ku’uku’u:</td><td>“Cuando pregunte Ku’uku’u</td></tr>
+<tr><td><b>66</b></td><td>“he korua, e ŋa hoa ê?”</td><td>“¿Dónde estáis, amigos?",</td></tr>
+<tr><td><b>67</b></td><td>ka-raŋi korua:</td><td>contestad vosotros (en lugar nuestro)</td></tr>
+<tr><td><b>68</b></td><td>“I matou”</td><td>“Aquí estamos”</td></tr>
+<tr><td><b>69</b></td><td>He-kî te ma’ea:</td><td>Las piedras dijeron:</td></tr>
+<tr><td><b>70</b></td><td>“Ku-mao-á”</td><td>“Está bien, conforme”</td></tr>
+<tr><td><b>71</b></td><td>He-hoa i A’Ku’uku’u, he-tetere-mai, he-oho-mai a te ara, he-tu’u ki Haŋaroa</td><td>Ellos dejaron a Ku’uku’u solo y se fueron; yendo por el camino, llegaron a Hangaroa</td></tr>
+<tr><td><b>72</b></td><td>He-û’I A’Ku’uku’u:</td><td>Ku’uku’u preguntó:</td></tr>
+<tr><td><b>73</b></td><td>“Hé korua?”</td><td>“¿Dónde estáis?”</td></tr>
+<tr><td><b>74</b></td><td>He-raŋi-atu te pipihoreko:</td><td>Los montículos le contestaron:</td></tr>
+<tr><td><b>75</b></td><td>“I matou”</td><td>“Aquí estamos”</td></tr>
+<tr><td><b>76</b></td><td>He-koa Ku’uku’u</td><td>Ku’uku’u se alegró</td></tr>
+<tr><td><b>77</b></td><td>He-û’i-hakaou-mai, he-raŋi-hakaou-atu:</td><td>El preguntó otra vea y otra vea le contestaron</td></tr>
+<tr><td><b>78</b></td><td>“I matou”</td><td>“Aquí estamos”</td></tr>
+<tr><td><b>79</b></td><td>He-mate Ku’uku’u</td><td>Al fin murió Ku’uku’u</td></tr>
+<tr><td><b>80</b></td><td>Ku-oho-mai-ana A’Ira, A’Rapareŋa, hokoono, he-oho-mai ki-Haŋaroa, kimu’a ki te haŋa, he-noho, he-û’i ki te ŋaru iruŋa i te papa ihaho i te tai</td><td>Ira y Raparega con sus compañeros, seis en total, vinieron a Hangaroa y se quedaron frente a la bahía mirando las olas arrastrándose sobre las rocas planas en el mar <abbr title="Ngaru es el nombre del deporte, muy de boga entre los isleños, de dejarse arrastrar por potentes olas que vienen a romper en la costa. Las olas mismas aparecen aquí, en una figura, haciendo si deporte del ngaru">(10)</abbr></td></tr>
+<tr><td><b>81</b></td><td>He-vânaŋa Ira ararua Ko Rapareŋa, he-oho-mai te vave</td><td>Ira y Raparega conversaban juntos al venir las olas <abbr title="Aprovechando del ruido de las olas hablan entre si para que los otros no lo oigan">(11)</abbr></td></tr>
+<tr><td><b>82</b></td><td>He-kî:</td><td>Decían (entre sí):</td></tr>
+<tr><td><b>83</b></td><td>“Ko Ruhi ki te rara mata’u, Ko Pú ki te rara maû’i;</td><td>“Ruhi está a la derecha, Pú a la izquierda,</td></tr>
+<tr><td><b>84</b></td><td>etahi tuitui reipá i te ŋao o te moai Ko Hinariru</td><td>un collar de madreperlas está en el cuello del moai Hinariru,</td></tr>
+<tr><td><b>85</b></td><td>etahi i Te Pei, ekó raváa evaru kaukau, i Te Pei-á, i-ŋaro-ró-ai i Hiva, i te kaíŋa</td><td>otra en Te Pei; a ésta no la encuentran ni muchos (que vayan a buscar) juntos; ha quedado en el Continente, en nuestra tierra” <abbr title="Ruhi y Pú son dos lugares en Hangaroa, probablemente con cuevas, donde ellos dejaron cosas de valor (¿madreperlas?). Según la tradición estaba el moai Hinariru cerca del lugar donde está actualmente la casa de Alberto Huki algo al este de Moeroa. ¿Trajeron ellos este moai? ¿Por qué dejaron cosas de valor escondidas? Evaru kaukau es, lit. traducido: un conjunto de ocho cintas de madera.">(12)</abbr></td></tr>
+<tr><td><b>86</b></td><td>E-hakaroŋo-atu-á Ko Mako’i Riŋiriŋi</td><td>Mako’i Riŋiriŋi los oyó hablar así</td></tr>
+<tr><td><b>87</b></td><td>Mai Haŋaroa i-iri-ai ki Oroŋo</td><td>Desde Hangaroa, subieron a Orongo</td></tr>
+<tr><td><b>88</b></td><td>I-tu’u-atu-ena, ku-tupu-á te poporo o te uhi a Ira</td><td>Cuando llegaron ahí, ya habían crecido las yerbas poporo en la plantación de ñames <abbr title="Literalmente traducido: las yerbas poporo de las y amas, o sea, de la plantación de y amas de Ira">(13)</abbr> de Ira</td></tr>
+<tr><td><b>89</b></td><td>He-tu’u, he-vere; kai oti</td><td>Las arrancó; no se terminaron</td></tr>
+<tr><td><b>90</b></td><td>He-kî A’Ira:</td><td>Entonces dijo Ira:</td></tr>
+<tr><td><b>91</b></td><td>“Kaíŋa kîno”</td><td>“Es tierra mala”</td></tr>
+<tr><td><b>92</b></td><td>He-aŋa i te hare, he-keukeu i te hare mo moe</td><td>Hicieron una casa, la hicieron con empeño para tener dormitorio</td></tr>
+<tr><td><b>93</b></td><td>He-popo kiroto ki te hare, he-ahiahi, he-haúru</td><td>Entraron en la casa y en la tarde se fueron a dormir</td></tr>
+<tr><td><b>94</b></td><td>He-kî Ko Mako’i ki A’Riŋiriŋi:</td><td>Entonces dijo Mako’i a Riŋiriŋi:</td></tr>
+<tr><td><b>95</b></td><td>“E-ara-mai koe ki û’imai au ki A’Ira, ki A’Rapareŋa, ki to’ou o te hônui;</td><td>“Quédate despierto cuando yo pregunte a Ira y Rapareŋa, para que sea tuya la cosa de valor;</td></tr>
+<tr><td><b>96</b></td><td>kokoe mo noho-mai iruŋa i te kaíŋa nei, ko-matou mo hoki ki Hiva, ki te kaíŋa;</td><td>tú, pues, te quedarás en esta isla, mientras que nosotros volveremos al Continente, a nuestra tierra,</td></tr>
+<tr><td><b>97</b></td><td>e-û’i to’u haúru anirá i te pó!”</td><td>¡cuidado que no duermas ahora en la noche!” <abbr title="Mako’i quiere que Rlngiringi sepa dónde están las cosos de valor que dejan Ira y Raparenga en la isla y que le sean de provecho cuando ellos se vuelvan a su tierra">(14)</abbr></td></tr>
+<tr><td><b>98</b></td><td>He-momoe;</td><td>Se acostaron;</td></tr>
+<tr><td><b>99</b></td><td>he-ao, ao nui</td><td>se hizo noche, media noche</td></tr>
+<tr><td><b>100</b></td><td>He-û’i Ko Mako’i ki A’Ira, ki A’Rapareŋa:</td><td>Entonces preguntó Mako’i a Ira y Rapareŋa:</td></tr>
+<tr><td><b>101</b></td><td>“Pehé korua e-vânaŋa-era?”</td><td>“¿Cómo habiais vosotros conversado?”</td></tr>
+<tr><td><b>102</b></td><td>He-kî Rapareŋa:</td><td>Rapareŋa le dijo:</td></tr>
+<tr><td><b>103</b></td><td>“Mo aha aau? e haŋupotu ê!”</td><td>“¿Para qué te sirve (saber) esto?”</td></tr>
+<tr><td><b>104</b></td><td>He-kî:</td><td>El contestó:</td></tr>
+<tr><td><b>105</b></td><td>“Ka-vânaga-mai ki maau!”</td><td>“¡Dímelo para que lo sepa!”</td></tr>
+<tr><td><b>106</b></td><td>He-kî A’Ira:</td><td>Entonces dijo Ira:</td></tr>
+<tr><td><b>107</b></td><td>“Ka-û’i tou eete era ana haúru”</td><td>“¡Vea a ese mocoso si está dormido!”</td></tr>
+<tr><td><b>108</b></td><td>“Ku-haúru-á”</td><td>“Está dormido”</td></tr>
+<tr><td><b>109</b></td><td>He-ŋatu hai va’e</td><td>Le dió un empellón con los pies</td></tr>
+<tr><td><b>110</b></td><td>Ka-taŋi tou ŋoŋoro ki hakaroŋo-mai A’Ira</td><td>Entonces roncó éste para que lo oyera Ira <abbr title="Y creyese que estaba profundamente dormido">(15)</abbr></td></tr>
+<tr><td><b>111</b></td><td>He-ŋoŋoro reoreo</td><td>Era una ronquera engañosa</td></tr>
+<tr><td><b>112</b></td><td>He-vânaŋa-mai Ira:</td><td>Ira habló:</td></tr>
+<tr><td><b>113</b></td><td>“Ko Ruhi ki te rara mata’u, Ko Pú ki te rara maû’i;</td><td>“Ruhi está a la derecha, Pú a la izquierda,</td></tr>
+<tr><td><b>114</b></td><td>tuitui reipá i te ŋao o te moai O’Hinariru”</td><td>un collar de madreperlas en el cuello del moai Hinariru”</td></tr>
+<tr><td><b>115</b></td><td>He-ŋaroa e tou kope haúru reoreo era, he-koa mo hakama’a ki te mahiŋo, ko ŋa kope mo noho-mai nei, iruŋa i te kaíŋa nei</td><td>Lo oyó ese mozo que fingía estar dormido y se alegró por poder enseñarlo a su familia, a los jóvenes <abbr title="A sus hijos, probablemente. Habrá venido con su familia a la isla o esperaba a su familia que había de llegar en el barco de Hotu Matu’a">(16)</abbr> que iban a quedar en esta isla</td></tr>
+<tr><td><b>116</b></td><td>Erima mo hoki ki Hiva iruŋa i te vaka</td><td>Pues (los otros) cinco estaban por volver al Continente en su barco</td></tr>
+</table>
+<p>(1) Ariki Paka son los hijos reales que nacen después del hijo primogénito o “príncipe heredero”. Parece probable que Ariki signifique no tanto “sangre real”, sino más bien “nobleza” en general.</p>
+<p>(2) Playa de Vinapú.</p>
+<p>(3) El cráter del Rano Kau. En vez de llegar a los islotes, llegaron a Hanga Tepau; en vez de reconocer el cráter del volcán, identificaron como tal a otra hoya del Rano Kau; en vez de quedarse en la isla, regresaron casi todos al Continente.</p>
+<p>(3 a) Una planta.</p>
+<p>(4) Cogieron peces pillándolos entre los muslos.</p>
+<p>(5) A la costa sur de la isla donde estaba el barco.</p>
+<p>(6) Dando vuelta por dos cerros que están entre Ovahe y Anakena.</p>
+<p>(7) Una parte de la bahía de Anakena.</p>
+<p>(8) Tika tiene aquí el significado de ngaio, kope = jóvenes, muchachos, mozos.</p>
+<p>(9) Karava a diferencia de ana, cueva propiamente dicha, es un escondrijo, una cavidad debajo de una piedra o roca, o una cueva baja. Según la tradición Ku’uku’u ha muerto en la misma cueva baja en la bahía de Anakena en la cual se ve todavía el ataúd del marinero chileno José Paredes, ahogado en Anakena en 1916.</p>
+<p>(10) Ngaru es el nombre del deporte, muy de boga entre los isleños, de dejarse arrastrar por potentes olas que vienen a romper en la costa. Las olas mismas aparecen aquí, en una figura, haciendo si deporte del ngaru.</p>
+<p>(11) Aprovechando del ruido de las olas hablan entre si para que los otros no lo oigan.</p>
+<p>(12) Ruhi y Pú son dos lugares en Hangaroa, probablemente con cuevas, donde ellos dejaron cosas de valor (¿madreperlas?). Según la tradición estaba el moai Hinariru cerca del lugar donde está actualmente la casa de Alberto Huki algo al este de Moeroa. ¿Trajeron ellos este moai? ¿Por qué dejaron cosas de valor escondidas? Evaru kaukau es, lit. traducido: un conjunto de ocho cintas de madera.</p>
+<p>(13) Literalmente traducido: las yerbas poporo de las y amas, o sea, de la plantación de y amas de Ira.</p>
+<p>(14) Mako’i quiere que Rlngiringi sepa dónde están las cosos de valor que dejan Ira y Raparenga en la isla y que le sean de provecho cuando ellos se vuelvan a su tierra.</p>
+<p>(15) Y creyese que estaba profundamente dormido.</p>
+<p>(16) A sus hijos, probablemente. Habrá venido con su familia a la isla o esperaba a su familia que había de llegar en el barco de Hotu Matu’a.</p>
+</div>
+﻿<script type="text/javascript">
+            function showHide(element_id) {
+                if (document.getElementById(element_id)) { 
+                    var obj = document.getElementById(element_id); 
+                    if (obj.style.display != "block") { 
+                        obj.style.display = "block";
+                    }
+                    else obj.style.display = "none";
+                }
+                else alert("Элемент с id: " + element_id + " не найден!"); 
+            }   
+        </script>
+</body>
+</html>

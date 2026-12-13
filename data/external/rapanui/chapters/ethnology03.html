@@ -1,0 +1,192 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" 
+  "http://www.w3.org/TR/html4/strict.dtd"><html>
+<head>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon"/>
+<meta http-equiv="Content-Type" content="text/html; charset='utf-8'" >
+<title>
+Rapa Nui Corpus
+</title>
+<script src="http://code.jquery.com/jquery-latest.js"></script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-30089955-2', 'auto');
+  ga('send', 'pageview');
+</script>
+<style type="text/css">
+.row {cursor:pointer}
+h1 {font-family: Courier New, monospace}
+h3 {font-size:20px; font-family: Georgia, serif}
+h4 {font-family: Georgia, serif}
+p {font-family: Georgia, serif}
+A:link {color: black} 
+A:visited  {text-decoration: none;
+ color: black}
+A:active  {text-decoration: none;
+ color: black}
+A:hover  {text-decoration: none;
+ color: black;
+ cursor:pointer}
+.text{
+border: 2px solid #d2dfed;}
+.text td{
+border: 2px solid #d2dfed;
+}
+table{
+border-collapse: collapse;
+width:100%}
+td{
+padding: 8px;
+text-align: justify;
+font-family: Georgia, serif}
+.block1{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+position: fixed;
+width: 90%;
+height: 10%;
+top:0;
+left:11%;}
+.block2{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+padding-top: 2%;
+position: fixed;
+height:100%;
+width:8%;
+top:0;
+left:0;
+}
+.block3{
+background: white;
+border: solid 1px white;
+position:absolute;
+top:11%;
+height:88%;
+overflow: auto;
+width:89%;
+left:9%;}
+.reference{
+color: #2e8b57;}
+abbr{
+color:red;
+font-weight:bold;}
+.border {
+border: 2px solid;
+}
+}
+</style>
+</head>
+<body>
+<div class='block1'><h1 align="center">Rapa Nui Corpus</h1></div>
+<div class='block2' style="float:left; padding-left: 10px">
+<img src='logo.png' height=50>
+<h3><a href='http://rapanui.polycorpora.org'>Home</a></h3>
+<h3><a href='text'>Texts</a></h3>
+<h3><a href='search1'>Search</a></h3>
+</div><div class='block3' style="padding-left: 10px; padding-right: 10px">
+<p><b><a href='ethnology'>List of texts</a></b>
+<h3 align='center'><i>The Fight with Oroi</i></h3>
+<h4 align='center'>Alfred Métraux 1940 Ethnology of Easter Island, Bernice P. Bishop Museum bulletin, 160, Honolulu, p. 65-67</h4>
+<table class="text" align='justify'>
+<tr><td><b>1</b></td><td>Ko Oroi he piko mai i runga i te vaka o Tuu-ko-ihu, i oho mai ai mai hiva mai Marae-renga</td><td>Oroi concealed himself in the boat of Tuu-ko-ihu, when he came from abroad from Marae-renga</td></tr>
+<tr><td><b>2</b></td><td>He piko mai Oroi i raro i te vaka o Tuu-ko-ihu</td><td>Oroi was hidden in the interior of the boat of Tuu-ko-ihu</td></tr>
+<tr><td><b>3</b></td><td>He oho mai tau vaka era, he tomo ki uta ki Hanga-o-hio</td><td>This boat arrived, it landed at Hanga-o-hio</td></tr>
+<tr><td><b>4</b></td><td>He oho mai te tangata, he marere</td><td>The people came [ashore], they scattered</td></tr>
+<tr><td><b>5</b></td><td>He oho ki uta i te po, i piko mai nei Oroi</td><td>Oroi went ashore at night, hiding</td></tr>
+<tr><td><b>6</b></td><td>He tomo rua ki uta, he noho i uta nei</td><td>He also landed on the shore, he stayed ashore</td></tr>
+<tr><td><b>7</b></td><td>Ku tomo takoa ana te vaka o Hotu-matua</td><td>The canoe of Hotu-matua had landed also</td></tr>
+<tr><td><b>8</b></td><td>He tomo ana, he poreko ana ko Tuu-ma-heke te poki, i poreko a Hotu-matua i te kainga nei ko te Pito-o-te-henua</td><td>When he landed, the child Tuu-ma-heke was born to Hotu-matua in the land [called] the Navel-of-the-land</td></tr>
+<tr><td><b>9</b></td><td>He poreko rua hoki te poki a Tuu-ko-ihu, ariki tamahahine ko Ava-reipua te ariki a Tuu-ko-ihu, o toona vaka</td><td>A child was also born to Tuu-ko-ihu, the chiefess Ava-reipua of the chief Tuu-ko-ihu, on his canoe</td></tr>
+<tr><td><b>10</b></td><td>He noho te tangata</td><td>The people settled down</td></tr>
+<tr><td><b>11</b></td><td>He oho atu Tuu-ko-ihu, he hakahiti i te ata o te ariki o Tuu-ma-heke</td><td>Tuu-ko-ihu went, he made magic for the chief Tuu-ma-heke</td></tr>
+<tr><td><b>12</b></td><td>He oho a Tuu-ko-ihu ki te pito nanangi o te ariki o Tuu-ma-heke</td><td>Tuu-ko-ihu came to bite the navel cord of the chief Tuu-ma-heke</td></tr>
+<tr><td><b>13</b></td><td>He oti te nanangi e Tuu-ko-ihu, he hoki, he nanangi i te pito o taana ariki tamahahine ko Ava-reipua</td><td>Tuu-ko-ihu finished the cutting, he returned, he bit the navel cord of his chiefess Ava-reipua</td></tr>
+<tr><td><b>14</b></td><td>He oti te nanangi, he rotu</td><td>When the cutting was finished, there was a gathering</td></tr>
+<tr><td><b>15</b></td><td>He hue te tangata a Hotu-matua, te tangata a Tuu-ko-ihu</td><td>The people of Hotu-matua joined those of Tuu-ko-ihu</td></tr>
+<tr><td><b>16</b></td><td>Ai ka noho a Oroi, kai tikea</td><td>Oroi stayed, he was not seen</td></tr>
+<tr><td><b>17</b></td><td>He porekoreko hakahou te poki o Hotu-matua, he nunui</td><td>Again children were born to Hotu-matua, they grew up</td></tr>
+<tr><td><b>18</b></td><td>He turu te nga poki a Hotu-matua, he hohopu i te kona ko Roto-kahi ira te kona hohopu o tau nga poki era a Hotu-matua</td><td>The children of Hotu-matua went down [to the shore], they bathed at a place called Roto-kahi, that was the bathing place of those children of Hotu-matua</td></tr>
+<tr><td><b>19</b></td><td>He tomo ki uta, he momoe te nga poki</td><td>They went ashore, they lay down the children</td></tr>
+<tr><td><b>20</b></td><td>He vai i te tuaivi ki te ra, he haka mahana i te tuaivi ki te raa</td><td>They turned their backs to the sun, to warm their backs in the sun</td></tr>
+<tr><td><b>21</b></td><td>He noho era i te ra ananake</td><td>They used to stay there every day</td></tr>
+<tr><td><b>22</b></td><td>Ka ui no mai a Oroi</td><td>Oroi was watching them</td></tr>
+<tr><td><b>23</b></td><td>He tuu ki tetahi ra, he oho mai a Oroi, he piko atu i uta</td><td>One day, Oroi came, he concealed himself near the beach</td></tr>
+<tr><td><b>24</b></td><td>He hohopu no ana tau nga poki era a Hotu-matua e ono</td><td>Bathing were those children of Hotu-matua, six in number</td></tr>
+<tr><td><b>25</b></td><td>He totomo ki uta mai te hopu-hanga</td><td>They came back to shore after the bathing</td></tr>
+<tr><td><b>26</b></td><td>He vai i te tuaivi ki te raa</td><td>They presented their backs to the sun</td></tr>
+<tr><td><b>27</b></td><td>He hauru tau nga poki era, ku ngaroa ana te mahana</td><td>They fell asleep [when] they felt the warmth</td></tr>
+<tr><td><b>28</b></td><td>Ku rerehu ana, i te vai kava oira i hauru ai</td><td>They were drowsy, [and] because of the salt water, they fell asleep</td></tr>
+<tr><td><b>29</b></td><td>He oho atu Oroi, e too mai i te vaero ura, he haka uru i roto ki te kauha</td><td>Oroi came, holding the tail of a crayfish which he introduced into the anus</td></tr>
+<tr><td><b>30</b></td><td>He kume mai i te kokoma ki haho o te nga poki</td><td>He pulled out the intestines of the children</td></tr>
+<tr><td><b>31</b></td><td>A ono nga poki he mamate</td><td>All six children died</td></tr>
+<tr><td><b>32</b></td><td>He po aika ui no mai Hotu-matua ki te maea o Roto-kani-pahenga poki oonga era</td><td>At evening Hotu-matua was looking at the rocks of Roto-kahi-pahenga, [believing] they were his sons emerging from the water</td></tr>
+<tr><td><b>33</b></td><td>He oho mai Hotu-matua</td><td>Hotu-matua came,</td></tr>
+<tr><td><b>34</b></td><td>He ui ika tuu atu nei</td><td>he saw the bodies there</td></tr>
+<tr><td><b>35</b></td><td>Ku mamate ana tau nga poki era i haho te kokoma</td><td>The children were dead with their intestines outside, </td></tr>
+<tr><td><b>36</b></td><td>Ananake nga poki i haho te kokoma</td><td>all the children had the intestines outside</td></tr>
+<tr><td><b>37</b></td><td>He ui Hotu-matua a Oroi tau anga era kokoma kumekume era ki haho</td><td>Hotu-matua recognized the work of Oroi in this pulling out of the intestines</td></tr>
+<tr><td><b>38</b></td><td>Kai maa Hotu-matua ia Oroi</td><td>Hotu-matua did not know that Oroi [was here]</td></tr>
+<tr><td><b>39</b></td><td>He manau era Hotu-matua i hiva ana i Marae-renga a Oroi, ika ui atu Hotu-matua ko tau anga era kumekume kokoma era a Oroi i hiva i Marae-renga</td><td>Hotu-matua thought Oroi was far away in Marae-renga, but he had seen Oroi pulling out intestines in a distant land in Marae-renga</td></tr>
+<tr><td><b>40</b></td><td>He ki Hotu-matua hokotahi no, e ki era:</td><td>Hotu-matua said to himself, he said:</td></tr>
+<tr><td><b>41</b></td><td>Tute nui no mai te taua ia koe, e Oroi e, mai hiva, mai te kainga</td><td>You are going on with our fight, O Oroi, from abroad to here</td></tr>
+<tr><td><b>42</b></td><td>He tangi mo taana nga poki, ku mamate ana</td><td>He cried for his children who were dead</td></tr>
+<tr><td><b>43</b></td><td>He tere mai Oroi, he noho, he piko i Hanga-o-honu</td><td>Oroi ran away and stayed concealed in Hanga-o-honu</td></tr>
+<tr><td><b>44</b></td><td>He tuu ki toona tau;</td><td>One year passed;</td></tr>
+<tr><td><b>45</b></td><td>he oho mai era te ariki ko Hotu-matua, he rarama era</td><td>the king, Hotu-matua, went on an inspection tour</td></tr>
+<tr><td><b>46</b></td><td>E ui era i te tangata i te hare koro, i te paina, i te hare hakama rongorongo, i te hare hakama tau, i te hare hakama kohau o te tangata mate, i te hare hakama o te ranga, ki te hare kohau kiri tuku ki te atua kia Rarai-a-hova</td><td>He saw the people in the koro houses, at the paina feasts, at the houses where they taught the rongorongo, at the houses where they studied the calculation signs, at the houses with the sticks [records] of the dead people, at the houses where they studied the tablet for making prisoners, at the houses for prayers dedicated to the god, Rarai-a-hova</td></tr>
+<tr><td><b>47</b></td><td>He ui mai era te mata o Oroi ki te ariki kia Hotu-matua ka vari ro ahaha aro o te henua</td><td>Oroi saw the king, Hotu-matua, going to the four parts of the land</td></tr>
+<tr><td><b>48</b></td><td>He ui era Hotu-matua raua ko Tuu-ko-ihu</td><td>He saw that Hotu-matua was with Tuu-ko-ihu</td></tr>
+<tr><td><b>49</b></td><td>He hiri Oroi i te taura kumi mo te ika ko te ariki</td><td>Oroi twisted a long rope to capture the person of the king</td></tr>
+<tr><td><b>50</b></td><td>He tuu ki tona ra, he too a Oroi, he oho i te pu o te taura hiri era, he haka pu i vaenga o te ara, he pua hai hatuoi mauku</td><td>One day Oroi took with him his rope in which he had made a noose, he put the noose in the middle of a path, covered it with soil and grass</td></tr>
+<tr><td><b>51</b></td><td>He pu mai a Hotu-matua, he ui Oroi kia Hotu-matua</td><td>Hotu-matua came along, Oroi saw Hotu-matu</td></tr>
+<tr><td><b>52</b></td><td>He ki Oroi i roto ia ia ana:</td><td>Oroi said within himself:</td></tr>
+<tr><td><b>53</b></td><td>He mate koe ia au</td><td>You will be killed by me</td></tr>
+<tr><td><b>54</b></td><td>He oho mai Hotu-matua</td><td>Hotu-matua came</td></tr>
+<tr><td><b>55</b></td><td>He tike ra e Hotu-matua tau me puapua era hai hatuoi mauku</td><td>Hotu-matua saw the thing covered with soil and grass</td></tr>
+<tr><td><b>56</b></td><td>Ku maa ana te ariki a Hotu-matua, he oho koroiti mai</td><td>Hotu-matua knew what it was and walked very slowly</td></tr>
+<tr><td><b>57</b></td><td>He rei i te tapa o te taura a Oroi, i rei era</td><td>He stepped beside the rope of Oroi, he stepped there</td></tr>
+<tr><td><b>58</b></td><td>He ka riti e Oroi i te taura, ina kai hiohio te vae o Hotu-matua</td><td>Oroi pulled the rope with force, but the foot of Hotu-matua was not taken in it</td></tr>
+<tr><td><b>59</b></td><td>He ki hoko-tahino te ariki a Hotu-matua:</td><td>The king, Hotu-matua said to himself:</td></tr>
+<tr><td><b>60</b></td><td>He mate a koe ia au i tona raa</td><td>You will be killed by me some day</td></tr>
+<tr><td><b>61</b></td><td>He oho Hotu-matua, he tu ki Ruahaua, ki Orohie</td><td>Hotu-matua went on, he arrived at Rua-haua, at Orohie</td></tr>
+<tr><td><b>62</b></td><td>He ui ana i te tangata ki Hanga-te-tenga, he hoki mai</td><td>He visited the people at Hanga-te-tenga, [and] he came back</td></tr>
+<tr><td><b>63</b></td><td>Ku haka pu ana Oroi i te taura mai roto mai toona hare ana, i haka pu, i oho ro mai ai te roaroa o te taura</td><td>Meanwhile, Oroi had made a noose in his rope in the interior of his house, he made the noose, the rope extended a long way</td></tr>
+<tr><td><b>64</b></td><td>He haka pu i te ara mo te ariki ko Hotu-matua</td><td>The noose was in the path of the king, Hotu-matua</td></tr>
+<tr><td><b>65</b></td><td>He pu hakahou mai o Hotu-matua</td><td>Hotu-matua came by again</td></tr>
+<tr><td><b>66</b></td><td>He tuu ki runga ki tau taura era a Oroi</td><td>He arrived where Oroi's rope was</td></tr>
+<tr><td><b>67</b></td><td>He ui Hotu-matua i tau taura era</td><td>Hotu-matua noticed the rope there</td></tr>
+<tr><td><b>68</b></td><td>He oho te vae o Hotu-matua, he eke, he rei</td><td>Hotu-matua's foot moved, he lifted it, and stepped on the rope</td></tr>
+<tr><td><b>69</b></td><td>He haro Oroi, he hinga, he haka hinga Hotu-matua</td><td>Oroi pulled, he fell, Hotu-matua let himself fall</td></tr>
+<tr><td><b>70</b></td><td>He taliuti mai Oroi, he ea atu a Hotu-matua</td><td>Oroi ran up, Hotu-matua got up</td></tr>
+<tr><td><b>71</b></td><td>He too mai ia Oroi, he tingai</td><td>He seized Oroi [and] killed him</td></tr>
+<tr><td><b>72</b></td><td>He mate Oroi, he ariki Oroi o hiva o Marae-renga</td><td>Thus died Oroi, a king from abroad from Marae-renga</td></tr>
+</table>
+</div>
+﻿<script type="text/javascript">
+            function showHide(element_id) {
+                if (document.getElementById(element_id)) { 
+                    var obj = document.getElementById(element_id); 
+                    if (obj.style.display != "block") { 
+                        obj.style.display = "block";
+                    }
+                    else obj.style.display = "none";
+                }
+                else alert("Элемент с id: " + element_id + " не найден!"); 
+            }   
+        </script>
+</body>
+</html>

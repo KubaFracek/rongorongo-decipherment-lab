@@ -1,0 +1,1198 @@
+{
+  "mamari_lunar_calendar": {
+    "Ca6_Ca9_glyphs": 154,
+    "Ca6_Ca9_crescents_041_042": 17,
+    "Ca6_Ca9_distinct_crescent_clusters": 17,
+    "Ca6_Ca9_crescent_rate": 0.1104,
+    "rest_of_C_crescents_041_042": 5,
+    "rest_of_C_crescent_rate": 0.0061,
+    "other_25_tablets_crescent_rate": 0.003,
+    "enrichment_vs_rest_of_C": 18.21,
+    "enrichment_vs_global": 36.83,
+    "p_hypergeom_within_C": 1.2993570422142795e-10,
+    "p_hypergeom_global": 3.596894263231018e-20,
+    "Ca6_Ca9_gap_median": 5.0,
+    "Ca6_Ca9_gap_mean": 6.69,
+    "global_041_042_run_lengths": {
+      "1": 58,
+      "2": 2
+    },
+    "mamari_line_profile": [
+      {
+        "line_id": "Ca1",
+        "n_glyphs": 40,
+        "n_crescents_040_042": 0,
+        "n_crescents_041_042": 0,
+        "n_fish_070_700": 1,
+        "crescent_rate": 0.0,
+        "is_calendar_zone": false
+      },
+      {
+        "line_id": "Ca2",
+        "n_glyphs": 34,
+        "n_crescents_040_042": 0,
+        "n_crescents_041_042": 0,
+        "n_fish_070_700": 4,
+        "crescent_rate": 0.0,
+        "is_calendar_zone": false
+      },
+      {
+        "line_id": "Ca3",
+        "n_glyphs": 39,
+        "n_crescents_040_042": 0,
+        "n_crescents_041_042": 0,
+        "n_fish_070_700": 0,
+        "crescent_rate": 0.0,
+        "is_calendar_zone": false
+      },
+      {
+        "line_id": "Ca4",
+        "n_glyphs": 36,
+        "n_crescents_040_042": 0,
+        "n_crescents_041_042": 0,
+        "n_fish_070_700": 0,
+        "crescent_rate": 0.0,
+        "is_calendar_zone": false
+      },
+      {
+        "line_id": "Ca5",
+        "n_glyphs": 35,
+        "n_crescents_040_042": 2,
+        "n_crescents_041_042": 2,
+        "n_fish_070_700": 4,
+        "crescent_rate": 0.0571,
+        "is_calendar_zone": false
+      },
+      {
+        "line_id": "Ca6",
+        "n_glyphs": 40,
+        "n_crescents_040_042": 6,
+        "n_crescents_041_042": 4,
+        "n_fish_070_700": 1,
+        "crescent_rate": 0.15,
+        "is_calendar_zone": true
+      },
+      {
+        "line_id": "Ca7",
+        "n_glyphs": 42,
+        "n_crescents_040_042": 19,
+        "n_crescents_041_042": 6,
+        "n_fish_070_700": 0,
+        "crescent_rate": 0.4524,
+        "is_calendar_zone": true
+      },
+      {
+        "line_id": "Ca8",
+        "n_glyphs": 40,
+        "n_crescents_040_042": 17,
+        "n_crescents_041_042": 6,
+        "n_fish_070_700": 0,
+        "crescent_rate": 0.425,
+        "is_calendar_zone": true
+      },
+      {
+        "line_id": "Ca9",
+        "n_glyphs": 32,
+        "n_crescents_040_042": 3,
+        "n_crescents_041_042": 1,
+        "n_fish_070_700": 1,
+        "crescent_rate": 0.0938,
+        "is_calendar_zone": true
+      },
+      {
+        "line_id": "Ca10",
+        "n_glyphs": 36,
+        "n_crescents_040_042": 3,
+        "n_crescents_041_042": 0,
+        "n_fish_070_700": 3,
+        "crescent_rate": 0.0833,
+        "is_calendar_zone": false
+      },
+      {
+        "line_id": "Ca11",
+        "n_glyphs": 37,
+        "n_crescents_040_042": 2,
+        "n_crescents_041_042": 0,
+        "n_fish_070_700": 3,
+        "crescent_rate": 0.0541,
+        "is_calendar_zone": false
+      },
+      {
+        "line_id": "Ca12",
+        "n_glyphs": 33,
+        "n_crescents_040_042": 2,
+        "n_crescents_041_042": 1,
+        "n_fish_070_700": 1,
+        "crescent_rate": 0.0606,
+        "is_calendar_zone": false
+      },
+      {
+        "line_id": "Ca13",
+        "n_glyphs": 32,
+        "n_crescents_040_042": 0,
+        "n_crescents_041_042": 0,
+        "n_fish_070_700": 0,
+        "crescent_rate": 0.0,
+        "is_calendar_zone": false
+      },
+      {
+        "line_id": "Ca14",
+        "n_glyphs": 33,
+        "n_crescents_040_042": 0,
+        "n_crescents_041_042": 0,
+        "n_fish_070_700": 0,
+        "crescent_rate": 0.0,
+        "is_calendar_zone": false
+      },
+      {
+        "line_id": "Cb1",
+        "n_glyphs": 38,
+        "n_crescents_040_042": 0,
+        "n_crescents_041_042": 0,
+        "n_fish_070_700": 1,
+        "crescent_rate": 0.0,
+        "is_calendar_zone": false
+      },
+      {
+        "line_id": "Cb2",
+        "n_glyphs": 35,
+        "n_crescents_040_042": 1,
+        "n_crescents_041_042": 1,
+        "n_fish_070_700": 1,
+        "crescent_rate": 0.0286,
+        "is_calendar_zone": false
+      },
+      {
+        "line_id": "Cb3",
+        "n_glyphs": 37,
+        "n_crescents_040_042": 0,
+        "n_crescents_041_042": 0,
+        "n_fish_070_700": 0,
+        "crescent_rate": 0.0,
+        "is_calendar_zone": false
+      },
+      {
+        "line_id": "Cb4",
+        "n_glyphs": 36,
+        "n_crescents_040_042": 2,
+        "n_crescents_041_042": 0,
+        "n_fish_070_700": 3,
+        "crescent_rate": 0.0556,
+        "is_calendar_zone": false
+      },
+      {
+        "line_id": "Cb5",
+        "n_glyphs": 33,
+        "n_crescents_040_042": 0,
+        "n_crescents_041_042": 0,
+        "n_fish_070_700": 0,
+        "crescent_rate": 0.0,
+        "is_calendar_zone": false
+      },
+      {
+        "line_id": "Cb6",
+        "n_glyphs": 31,
+        "n_crescents_040_042": 1,
+        "n_crescents_041_042": 1,
+        "n_fish_070_700": 0,
+        "crescent_rate": 0.0323,
+        "is_calendar_zone": false
+      },
+      {
+        "line_id": "Cb7",
+        "n_glyphs": 32,
+        "n_crescents_040_042": 0,
+        "n_crescents_041_042": 0,
+        "n_fish_070_700": 0,
+        "crescent_rate": 0.0,
+        "is_calendar_zone": false
+      },
+      {
+        "line_id": "Cb8",
+        "n_glyphs": 36,
+        "n_crescents_040_042": 0,
+        "n_crescents_041_042": 0,
+        "n_fish_070_700": 3,
+        "crescent_rate": 0.0,
+        "is_calendar_zone": false
+      },
+      {
+        "line_id": "Cb9",
+        "n_glyphs": 34,
+        "n_crescents_040_042": 1,
+        "n_crescents_041_042": 0,
+        "n_fish_070_700": 0,
+        "crescent_rate": 0.0294,
+        "is_calendar_zone": false
+      },
+      {
+        "line_id": "Cb10",
+        "n_glyphs": 35,
+        "n_crescents_040_042": 1,
+        "n_crescents_041_042": 0,
+        "n_fish_070_700": 1,
+        "crescent_rate": 0.0286,
+        "is_calendar_zone": false
+      },
+      {
+        "line_id": "Cb11",
+        "n_glyphs": 32,
+        "n_crescents_040_042": 1,
+        "n_crescents_041_042": 0,
+        "n_fish_070_700": 2,
+        "crescent_rate": 0.0312,
+        "is_calendar_zone": false
+      },
+      {
+        "line_id": "Cb12",
+        "n_glyphs": 34,
+        "n_crescents_040_042": 1,
+        "n_crescents_041_042": 0,
+        "n_fish_070_700": 3,
+        "crescent_rate": 0.0294,
+        "is_calendar_zone": false
+      },
+      {
+        "line_id": "Cb13",
+        "n_glyphs": 35,
+        "n_crescents_040_042": 3,
+        "n_crescents_041_042": 0,
+        "n_fish_070_700": 2,
+        "crescent_rate": 0.0857,
+        "is_calendar_zone": false
+      },
+      {
+        "line_id": "Cb14",
+        "n_glyphs": 22,
+        "n_crescents_040_042": 2,
+        "n_crescents_041_042": 0,
+        "n_fish_070_700": 2,
+        "crescent_rate": 0.0909,
+        "is_calendar_zone": false
+      }
+    ],
+    "calendar_lines_detail": {
+      "Ca6": {
+        "n_glyphs": 40,
+        "n_041_042": 4,
+        "positions_041_042": [
+          25,
+          27,
+          37,
+          39
+        ],
+        "inter_crescent_gaps": [
+          2,
+          10,
+          2
+        ],
+        "sample_intact_first25": [
+          "005",
+          "005",
+          "001.006",
+          "005",
+          "002",
+          "002",
+          "002",
+          "001.006",
+          "381",
+          "381",
+          "381",
+          "001.006",
+          "774.067.774",
+          "070",
+          "600",
+          "773",
+          "280",
+          "001.006",
+          "390.041",
+          "315",
+          "041",
+          "670",
+          "008.078.711",
+          "040.010",
+          "040"
+        ]
+      },
+      "Ca7": {
+        "n_glyphs": 42,
+        "n_041_042": 6,
+        "positions_041_042": [
+          7,
+          9,
+          20,
+          22,
+          33,
+          35
+        ],
+        "inter_crescent_gaps": [
+          2,
+          11,
+          2,
+          11,
+          2
+        ],
+        "sample_intact_first25": [
+          "040",
+          "040",
+          "040",
+          "040",
+          "040",
+          "040",
+          "390.041",
+          "378",
+          "041",
+          "670",
+          "008.078.711",
+          "040",
+          "074.040",
+          "059",
+          "040",
+          "390.041",
+          "378",
+          "041",
+          "670",
+          "008.078.711",
+          "044.040",
+          "040",
+          "143",
+          "152",
+          "600.041"
+        ]
+      },
+      "Ca8": {
+        "n_glyphs": 40,
+        "n_041_042": 6,
+        "positions_041_042": [
+          4,
+          6,
+          16,
+          18,
+          30,
+          32
+        ],
+        "inter_crescent_gaps": [
+          2,
+          10,
+          2,
+          12,
+          2
+        ],
+        "sample_intact_first25": [
+          "040",
+          "040",
+          "040",
+          "390.041",
+          "378",
+          "041",
+          "670",
+          "008.078.711",
+          "040",
+          "040",
+          "003.040",
+          "390.041",
+          "378",
+          "041",
+          "670",
+          "008.078.711",
+          "600",
+          "040",
+          "040",
+          "040",
+          "040",
+          "040",
+          "390.041",
+          "378",
+          "041"
+        ]
+      },
+      "Ca9": {
+        "n_glyphs": 32,
+        "n_041_042": 1,
+        "positions_041_042": [
+          10
+        ],
+        "inter_crescent_gaps": [],
+        "sample_intact_first25": [
+          "040",
+          "040",
+          "520",
+          "070",
+          "670",
+          "670",
+          "637",
+          "034",
+          "017",
+          "325",
+          "041",
+          "630",
+          "054",
+          "630",
+          "047",
+          "006.011",
+          "299",
+          "002",
+          "002",
+          "200",
+          "215.002",
+          "010.002",
+          "005",
+          "002",
+          "069"
+        ]
+      }
+    }
+  },
+  "reduplication_topology": {
+    "rapanui_cv_authentic": {
+      "N": 68186,
+      "n_abab": 903,
+      "abab_rate": 0.01324,
+      "n_unique_abab": 217,
+      "top5_freq_mass": 0.3818,
+      "top5_abab_share": 0.5305,
+      "top5_expected_share": 0.6178,
+      "top5_abab_ratio_obs_over_exp": 0.859,
+      "n_rep_pairs_ge2": 122,
+      "frac_with_reverse_BABA": 0.4918,
+      "n_AAA_events": 56,
+      "top10_AAA_signs": [
+        [
+          "a",
+          23
+        ],
+        [
+          "o",
+          4
+        ],
+        [
+          "pi",
+          4
+        ],
+        [
+          "i",
+          3
+        ],
+        [
+          "ma",
+          3
+        ],
+        [
+          "ra",
+          3
+        ],
+        [
+          "ni",
+          2
+        ],
+        [
+          "u",
+          2
+        ],
+        [
+          "te",
+          2
+        ],
+        [
+          "me",
+          2
+        ]
+      ]
+    },
+    "rongorongo_explore": {
+      "N": 10604,
+      "n_abab": 191,
+      "abab_rate": 0.01802,
+      "n_unique_abab": 135,
+      "top5_freq_mass": 0.1964,
+      "top5_abab_share": 0.4921,
+      "top5_expected_share": 0.3543,
+      "top5_abab_ratio_obs_over_exp": 1.389,
+      "n_rep_pairs_ge2": 33,
+      "frac_with_reverse_BABA": 0.6061,
+      "n_AAA_events": 34,
+      "top10_AAA_signs": [
+        [
+          "440",
+          7
+        ],
+        [
+          "200",
+          4
+        ],
+        [
+          "700",
+          3
+        ],
+        [
+          "400",
+          3
+        ],
+        [
+          "004",
+          2
+        ],
+        [
+          "790",
+          2
+        ],
+        [
+          "022",
+          2
+        ],
+        [
+          "003",
+          2
+        ],
+        [
+          "006",
+          2
+        ],
+        [
+          "421",
+          1
+        ]
+      ]
+    },
+    "rongorongo_holdout": {
+      "N": 3721,
+      "n_abab": 38,
+      "abab_rate": 0.01022,
+      "n_unique_abab": 30,
+      "top5_freq_mass": 0.2935,
+      "top5_abab_share": 0.6579,
+      "top5_expected_share": 0.5008,
+      "top5_abab_ratio_obs_over_exp": 1.314,
+      "n_rep_pairs_ge2": 7,
+      "frac_with_reverse_BABA": 0.7143,
+      "n_AAA_events": 31,
+      "top10_AAA_signs": [
+        [
+          "040",
+          13
+        ],
+        [
+          "002",
+          4
+        ],
+        [
+          "700",
+          3
+        ],
+        [
+          "200",
+          2
+        ],
+        [
+          "005",
+          2
+        ],
+        [
+          "281",
+          2
+        ],
+        [
+          "090",
+          2
+        ],
+        [
+          "095",
+          1
+        ],
+        [
+          "076",
+          1
+        ],
+        [
+          "057",
+          1
+        ]
+      ]
+    },
+    "rongorongo_full": {
+      "N": 14325,
+      "n_abab": 229,
+      "abab_rate": 0.01599,
+      "n_unique_abab": 158,
+      "top5_freq_mass": 0.1973,
+      "top5_abab_share": 0.4629,
+      "top5_expected_share": 0.3556,
+      "top5_abab_ratio_obs_over_exp": 1.302,
+      "n_rep_pairs_ge2": 42,
+      "frac_with_reverse_BABA": 0.6429,
+      "n_AAA_events": 65,
+      "top10_AAA_signs": [
+        [
+          "040",
+          14
+        ],
+        [
+          "440",
+          7
+        ],
+        [
+          "700",
+          6
+        ],
+        [
+          "200",
+          6
+        ],
+        [
+          "002",
+          4
+        ],
+        [
+          "400",
+          3
+        ],
+        [
+          "090",
+          3
+        ],
+        [
+          "004",
+          2
+        ],
+        [
+          "790",
+          2
+        ],
+        [
+          "022",
+          2
+        ]
+      ]
+    }
+  },
+  "calibration_controls": {
+    "POS_ctrl_CV_true_10signs": {
+      "n_mapped_transitions": 3068,
+      "seq_gain_fwd": 0.22696,
+      "seq_gain_rev": -0.56928,
+      "fwd_minus_rev": 0.79624,
+      "null_seq_gain_mean": -0.47054,
+      "z_seq_gain": 5.08,
+      "p_seq_gain": 0.002,
+      "z_fwd_minus_rev": 3.99,
+      "p_fwd_minus_rev": 0.002,
+      "passes_gate": true
+    },
+    "POS_ctrl_CV_true_10signs_holdout": {
+      "n_mapped_transitions": 1248,
+      "seq_gain_fwd": 0.28948,
+      "seq_gain_rev": -0.64922,
+      "fwd_minus_rev": 0.9387,
+      "null_seq_gain_mean": -0.46167,
+      "z_seq_gain": 5.89,
+      "p_seq_gain": 0.002,
+      "z_fwd_minus_rev": 4.64,
+      "p_fwd_minus_rev": 0.002,
+      "passes_gate": true
+    },
+    "NEG_ctrl_CV_false_10signs": {
+      "n_mapped_transitions": 3068,
+      "seq_gain_fwd": -0.22439,
+      "seq_gain_rev": -0.61767,
+      "fwd_minus_rev": 0.39328,
+      "null_seq_gain_mean": -0.46599,
+      "z_seq_gain": 1.78,
+      "p_seq_gain": 0.0359,
+      "z_fwd_minus_rev": 1.95,
+      "p_fwd_minus_rev": 0.022,
+      "passes_gate": false
+    },
+    "NEG_ctrl_mnemonic_10signs": {
+      "n_mapped_transitions": 4419,
+      "seq_gain_fwd": -0.49285,
+      "seq_gain_rev": -0.54898,
+      "fwd_minus_rev": 0.05612,
+      "null_seq_gain_mean": -0.48715,
+      "z_seq_gain": -0.08,
+      "p_seq_gain": 0.5429,
+      "z_fwd_minus_rev": 0.6,
+      "p_fwd_minus_rev": 0.2595,
+      "passes_gate": false
+    },
+    "NEG_ctrl_zipf_10signs": {
+      "n_mapped_transitions": 1597,
+      "seq_gain_fwd": -0.46506,
+      "seq_gain_rev": -0.48595,
+      "fwd_minus_rev": 0.02089,
+      "null_seq_gain_mean": -0.49239,
+      "z_seq_gain": 0.72,
+      "p_seq_gain": 0.2515,
+      "z_fwd_minus_rev": 0.7,
+      "p_fwd_minus_rev": 0.2495,
+      "passes_gate": false
+    }
+  },
+  "published_proposals": {
+    "Davletshin2022_Syllabic": {
+      "explore": {
+        "n_mapped_transitions": 390,
+        "seq_gain_fwd": -0.68746,
+        "seq_gain_rev": -0.93533,
+        "fwd_minus_rev": 0.24787,
+        "null_seq_gain_mean": -0.52402,
+        "z_seq_gain": -0.74,
+        "p_seq_gain": 0.7645,
+        "z_fwd_minus_rev": 2.18,
+        "p_fwd_minus_rev": 0.01,
+        "passes_gate": false
+      },
+      "holdout": {
+        "n_mapped_transitions": 101,
+        "seq_gain_fwd": -0.7066,
+        "seq_gain_rev": -0.72201,
+        "fwd_minus_rev": 0.0154,
+        "null_seq_gain_mean": -0.47484,
+        "z_seq_gain": -1.09,
+        "p_seq_gain": 0.8802,
+        "z_fwd_minus_rev": 0.22,
+        "p_fwd_minus_rev": 0.4032,
+        "passes_gate": false
+      },
+      "mapping": {
+        "001": [
+          "ki"
+        ],
+        "200": [
+          "ka"
+        ],
+        "400": [
+          "ma"
+        ],
+        "009": [
+          "ko"
+        ],
+        "062": [
+          "ra"
+        ],
+        "041": [
+          "ta"
+        ],
+        "067": [
+          "pa"
+        ],
+        "070": [
+          "ka"
+        ]
+      }
+    },
+    "Davletshin2022_Logosyllabic": {
+      "explore": {
+        "n_mapped_transitions": 770,
+        "seq_gain_fwd": -0.62419,
+        "seq_gain_rev": -0.74537,
+        "fwd_minus_rev": 0.12117,
+        "null_seq_gain_mean": -0.56422,
+        "z_seq_gain": -0.23,
+        "p_seq_gain": 0.5988,
+        "z_fwd_minus_rev": 0.68,
+        "p_fwd_minus_rev": 0.2555,
+        "passes_gate": false
+      },
+      "holdout": {
+        "n_mapped_transitions": 208,
+        "seq_gain_fwd": -0.30191,
+        "seq_gain_rev": -0.45272,
+        "fwd_minus_rev": 0.15081,
+        "null_seq_gain_mean": -0.53926,
+        "z_seq_gain": 0.76,
+        "p_seq_gain": 0.1876,
+        "z_fwd_minus_rev": 0.63,
+        "p_fwd_minus_rev": 0.2874,
+        "passes_gate": false
+      },
+      "mapping": {
+        "001": [
+          "ki"
+        ],
+        "200": [
+          "ka"
+        ],
+        "400": [
+          "ma"
+        ],
+        "009": [
+          "ko"
+        ],
+        "062": [
+          "ra"
+        ],
+        "041": [
+          "ta",
+          "hi"
+        ],
+        "063": [
+          "to",
+          "ki"
+        ],
+        "004": [
+          "to",
+          "ki"
+        ],
+        "280": [
+          "ho",
+          "nu"
+        ],
+        "070": [
+          "i",
+          "ka"
+        ],
+        "700": [
+          "i",
+          "ka"
+        ],
+        "067": [
+          "pa"
+        ]
+      }
+    },
+    "Metoro_Jaussen_IconicWords": {
+      "explore": {
+        "n_mapped_transitions": 1095,
+        "seq_gain_fwd": -0.74174,
+        "seq_gain_rev": -0.71274,
+        "fwd_minus_rev": -0.02899,
+        "null_seq_gain_mean": -0.56076,
+        "z_seq_gain": -0.72,
+        "p_seq_gain": 0.7585,
+        "z_fwd_minus_rev": -0.22,
+        "p_fwd_minus_rev": 0.6028,
+        "passes_gate": false
+      },
+      "holdout": {
+        "n_mapped_transitions": 537,
+        "seq_gain_fwd": -0.61863,
+        "seq_gain_rev": -0.49893,
+        "fwd_minus_rev": -0.1197,
+        "null_seq_gain_mean": -0.56089,
+        "z_seq_gain": -0.17,
+        "p_seq_gain": 0.5788,
+        "z_fwd_minus_rev": -0.64,
+        "p_fwd_minus_rev": 0.7525,
+        "passes_gate": false
+      },
+      "mapping": {
+        "001": [
+          "ra",
+          "ka",
+          "u"
+        ],
+        "003": [
+          "he",
+          "nu",
+          "a"
+        ],
+        "004": [
+          "to",
+          "ki"
+        ],
+        "006": [
+          "ri",
+          "ma"
+        ],
+        "008": [
+          "ra"
+        ],
+        "009": [
+          "ra",
+          "Gi"
+        ],
+        "041": [
+          "ma",
+          "hi",
+          "na"
+        ],
+        "070": [
+          "i",
+          "ka"
+        ],
+        "700": [
+          "i",
+          "ka"
+        ],
+        "076": [
+          "u",
+          "re"
+        ],
+        "200": [
+          "ta",
+          "Ga",
+          "ta"
+        ],
+        "280": [
+          "ho",
+          "nu"
+        ],
+        "400": [
+          "ma",
+          "nu"
+        ]
+      }
+    },
+    "Metoro_Jaussen_AcrophonicCV": {
+      "explore": {
+        "n_mapped_transitions": 971,
+        "seq_gain_fwd": -0.78613,
+        "seq_gain_rev": -0.90527,
+        "fwd_minus_rev": 0.11914,
+        "null_seq_gain_mean": -0.66167,
+        "z_seq_gain": -0.52,
+        "p_seq_gain": 0.7285,
+        "z_fwd_minus_rev": 0.7,
+        "p_fwd_minus_rev": 0.2275,
+        "passes_gate": false
+      },
+      "holdout": {
+        "n_mapped_transitions": 460,
+        "seq_gain_fwd": -0.56291,
+        "seq_gain_rev": -0.90526,
+        "fwd_minus_rev": 0.34235,
+        "null_seq_gain_mean": -0.66223,
+        "z_seq_gain": 0.31,
+        "p_seq_gain": 0.4232,
+        "z_fwd_minus_rev": 1.87,
+        "p_fwd_minus_rev": 0.0379,
+        "passes_gate": false
+      },
+      "mapping": {
+        "001": [
+          "ra"
+        ],
+        "003": [
+          "he"
+        ],
+        "004": [
+          "to"
+        ],
+        "006": [
+          "ri"
+        ],
+        "008": [
+          "ra"
+        ],
+        "009": [
+          "ra"
+        ],
+        "041": [
+          "ma"
+        ],
+        "070": [
+          "i"
+        ],
+        "076": [
+          "u"
+        ],
+        "200": [
+          "ta"
+        ],
+        "280": [
+          "ho"
+        ],
+        "400": [
+          "ma"
+        ]
+      }
+    },
+    "Fischer1997_TriadicLexical": {
+      "explore": {
+        "n_mapped_transitions": 661,
+        "seq_gain_fwd": -1.00093,
+        "seq_gain_rev": -0.59561,
+        "fwd_minus_rev": -0.40532,
+        "null_seq_gain_mean": -0.79754,
+        "z_seq_gain": -0.57,
+        "p_seq_gain": 0.7265,
+        "z_fwd_minus_rev": -1.76,
+        "p_fwd_minus_rev": 0.9441,
+        "passes_gate": false
+      },
+      "holdout": {
+        "n_mapped_transitions": 459,
+        "seq_gain_fwd": -1.04769,
+        "seq_gain_rev": -0.84345,
+        "fwd_minus_rev": -0.20423,
+        "null_seq_gain_mean": -0.82732,
+        "z_seq_gain": -0.54,
+        "p_seq_gain": 0.7265,
+        "z_fwd_minus_rev": -1.0,
+        "p_fwd_minus_rev": 0.8523,
+        "passes_gate": false
+      },
+      "mapping": {
+        "076": [
+          "ki"
+        ],
+        "200": [
+          "a",
+          "ri",
+          "ki"
+        ],
+        "400": [
+          "ma",
+          "nu"
+        ],
+        "070": [
+          "i",
+          "ka"
+        ],
+        "700": [
+          "i",
+          "ka"
+        ],
+        "008": [
+          "ra"
+        ],
+        "006": [
+          "ri",
+          "ma"
+        ],
+        "001": [
+          "to",
+          "ko"
+        ],
+        "041": [
+          "po"
+        ],
+        "280": [
+          "ho",
+          "nu"
+        ]
+      }
+    },
+    "Pozdniakov_Rank15_CV": {
+      "explore": {
+        "n_mapped_transitions": 1785,
+        "seq_gain_fwd": -0.34204,
+        "seq_gain_rev": -0.48253,
+        "fwd_minus_rev": 0.14049,
+        "null_seq_gain_mean": -0.50201,
+        "z_seq_gain": 1.49,
+        "p_seq_gain": 0.0439,
+        "z_fwd_minus_rev": 1.42,
+        "p_fwd_minus_rev": 0.0778,
+        "passes_gate": false
+      },
+      "holdout": {
+        "n_mapped_transitions": 655,
+        "seq_gain_fwd": -0.53764,
+        "seq_gain_rev": -0.59493,
+        "fwd_minus_rev": 0.05728,
+        "null_seq_gain_mean": -0.51243,
+        "z_seq_gain": -0.17,
+        "p_seq_gain": 0.5788,
+        "z_fwd_minus_rev": 0.48,
+        "p_fwd_minus_rev": 0.3293,
+        "passes_gate": false
+      },
+      "mapping": {
+        "001": [
+          "a"
+        ],
+        "003": [
+          "i"
+        ],
+        "200": [
+          "te"
+        ],
+        "004": [
+          "he"
+        ],
+        "002": [
+          "o"
+        ],
+        "400": [
+          "ki"
+        ],
+        "010": [
+          "ma"
+        ],
+        "022": [
+          "ta"
+        ],
+        "006": [
+          "u"
+        ],
+        "280": [
+          "e"
+        ],
+        "700": [
+          "ka"
+        ],
+        "005": [
+          "ha"
+        ],
+        "062": [
+          "ra"
+        ],
+        "009": [
+          "tu"
+        ],
+        "076": [
+          "na"
+        ]
+      }
+    },
+    "StageC_StructuralParticleSeed": {
+      "explore": {
+        "n_mapped_transitions": 1032,
+        "seq_gain_fwd": -0.34335,
+        "seq_gain_rev": -0.65124,
+        "fwd_minus_rev": 0.30789,
+        "null_seq_gain_mean": -0.52086,
+        "z_seq_gain": 1.05,
+        "p_seq_gain": 0.1517,
+        "z_fwd_minus_rev": 1.32,
+        "p_fwd_minus_rev": 0.0938,
+        "passes_gate": false
+      },
+      "holdout": {
+        "n_mapped_transitions": 228,
+        "seq_gain_fwd": -0.39334,
+        "seq_gain_rev": -0.67327,
+        "fwd_minus_rev": 0.27993,
+        "null_seq_gain_mean": -0.52928,
+        "z_seq_gain": 0.61,
+        "p_seq_gain": 0.2834,
+        "z_fwd_minus_rev": 1.04,
+        "p_fwd_minus_rev": 0.1597,
+        "passes_gate": false
+      },
+      "mapping": {
+        "001": [
+          "te"
+        ],
+        "003": [
+          "he"
+        ],
+        "006": [
+          "ki"
+        ],
+        "009": [
+          "ko"
+        ],
+        "280": [
+          "i"
+        ],
+        "064": [
+          "na"
+        ],
+        "002": [
+          "a"
+        ],
+        "004": [
+          "o"
+        ],
+        "200": [
+          "ka"
+        ],
+        "400": [
+          "ma"
+        ]
+      }
+    }
+  }
+}

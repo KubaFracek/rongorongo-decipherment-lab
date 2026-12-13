@@ -1,0 +1,151 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" 
+  "http://www.w3.org/TR/html4/strict.dtd"><html>
+<head>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon"/>
+<meta http-equiv="Content-Type" content="text/html; charset='utf-8'" >
+<title>
+Rapa Nui Corpus
+</title>
+<script src="http://code.jquery.com/jquery-latest.js"></script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-30089955-2', 'auto');
+  ga('send', 'pageview');
+</script>
+<style type="text/css">
+.row {cursor:pointer}
+h1 {font-family: Courier New, monospace}
+h3 {font-size:20px; font-family: Georgia, serif}
+h4 {font-family: Georgia, serif}
+p {font-family: Georgia, serif}
+A:link {color: black} 
+A:visited  {text-decoration: none;
+ color: black}
+A:active  {text-decoration: none;
+ color: black}
+A:hover  {text-decoration: none;
+ color: black;
+ cursor:pointer}
+.text{
+border: 2px solid #d2dfed;}
+.text td{
+border: 2px solid #d2dfed;
+}
+table{
+border-collapse: collapse;
+width:100%}
+td{
+padding: 8px;
+text-align: justify;
+font-family: Georgia, serif}
+.block1{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+position: fixed;
+width: 90%;
+height: 10%;
+top:0;
+left:11%;}
+.block2{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+padding-top: 2%;
+position: fixed;
+height:100%;
+width:8%;
+top:0;
+left:0;
+}
+.block3{
+background: white;
+border: solid 1px white;
+position:absolute;
+top:11%;
+height:88%;
+overflow: auto;
+width:89%;
+left:9%;}
+.reference{
+color: #2e8b57;}
+abbr{
+color:red;
+font-weight:bold;}
+.border {
+border: 2px solid;
+}
+}
+</style>
+</head>
+<body>
+<div class='block1'><h1 align="center">Rapa Nui Corpus</h1></div>
+<div class='block2' style="float:left; padding-left: 10px">
+<img src='logo.png' height=50>
+<h3><a href='http://rapanui.polycorpora.org'>Home</a></h3>
+<h3><a href='text'>Texts</a></h3>
+<h3><a href='search1'>Search</a></h3>
+</div><div class='block3' style="padding-left: 10px; padding-right: 10px">
+<p><b><a href='englert2'>List of texts</a> <a href='costumbres45or'>Original</a></b>
+<h3 align='center'>45. He taû’a taûtaŋa. <i>Ejercitación bélica de los jóvenes.</i></h3>
+<h4 align='center'>Referido por <a href='autores#JuanTepano'>Juan Tepano</a></h4>
+<h4 align='center'>Sebastian Englert 1939 He huru Rapanui, costumbres de la Isla de Pascua // Revista chilena de Historia y Geografía, №87, p. 225-226</h4>
+<table class="text" align='justify'>
+<tr><td><b>1</b></td><td>Otooku tupuna Kere Muti i-vanaŋa-mai:</td><td>Mi tío bisabuelo Kere Muti me ha contado:</td></tr>
+<tr><td><b>2</b></td><td>He-oho-mai te taŋata honui, he-mata’u, he-vae i te tuŋutuŋu mo taû i te taû’a taûtaŋa, he-haka-máa mo te taûa mata</td><td>Venían hombres grandes, <abbr title="Taŋata honui = hombres grandes (literalmente), hombres de autoridad, hombres viejos">(1)</abbr> los oficiales seleccionaban a los jóvenes para ejercitarse en la pelea, y los enseñaban para la guerra con obsidiana <abbr title="Es la guerra seria en la cual se peleaba con armas de obsidiana">(2)</abbr></td></tr>
+<tr><td><b>3</b></td><td>He-taû hai tari-tôa, hai tari hikikive;</td><td>Hacían pelea con la caña de azúcar o caña de hikikioe;</td></tr>
+<tr><td><b>4</b></td><td>he-hakamáa mo taû o te o te taû’a mata, he-hakamáa i te karoŋa</td><td>los enseñaban <abbr title="Los mata’u los enseñaban">(3)</abbr> para la guerra con obsidiana, les enseñaban el arte de esquivar</td></tr>
+<tr><td><b>5</b></td><td>Ki máa i te karoŋa i te tari, heto’o-mai te kohau, kohau hauhau,kohau toromiro, kohau mahute, hetutu hai ahi i te potu o te kohau;</td><td>Cuando ya sabían esquivar la caña, tomaban palos, palos de hauhau <abbr title="Un árbol cuyas fibras trenzaban antiguamente para hacer redes para hacer lienza para la pesca de atunes">(4)</abbr>, de toromiro o de mahute y quemaban con fuego las puntas de los palos;</td></tr>
+<tr><td><b>6</b></td><td>kioti te tutu, he varuvaru i te potu o te kohau mo hakaka’ika’i, mo hakatepe</td><td>después de quemarla, raspaban las puntas para afilarlas a bisel (en declive)</td></tr>
+<tr><td><b>7</b></td><td>Kioti te hakatepe i te kohau, he-ivi i te rua o te raá, he-iri ki taû’a taûtaŋa, he-taû</td><td>Después de afilar a bisel los palos, iban al día siguiente para arriba a la maniobra de guerra, y peleaban</td></tr>
+<tr><td><b>8</b></td><td>Ki máa i te taûhaŋa, i te karoŋa i te kohau, he-hoki-mai, he-pa’o i te kohau mo te matá</td><td>Cuando ya sabían pelear y esquivar los palos, volvían (a sus casas) y cortaban palos para las obsidianas</td></tr>
+<tr><td><b>9</b></td><td>He-haha’u i te matá kiruŋa ki te kohau</td><td>Afirmaban la obsidiana en la punta del palo</td></tr>
+<tr><td><b>10</b></td><td>He-irimai te Tupahotu, he-iri-tako’a-atu te Miru mo toráûa o te matá</td><td>Venían arriba los Tupahotu e iban allá también los Miru con sus obsidianas</td></tr>
+<tr><td><b>11</b></td><td>He-piri i Je Va’e o Je Tahiri</td><td>Se juntaban en Te Va’e o Te Tahiri <abbr title="Te Va’eo Te Tahiri se llama la parte plana en Vaitea, donde están ahora la bodega y las casas de la Compañía de Explotación de la Isla de Pascua">(1)</abbr></td></tr>
+<tr><td><b>12</b></td><td>Erna kauŋa, etahi o Tupahotu, etahi o Miru;</td><td>Había dos filas, una de los Tupahotu, otra de los Miru;</td></tr>
+<tr><td><b>13</b></td><td>etahi mata’u o te pa’iŋa o Tupahotu, etahi mata’u o te pa’ŋa o Miru</td><td>un oficial en el lado de los Tupahotu, otro en el lado de los Miru</td></tr>
+<tr><td><b>14</b></td><td>Hetaû A’Miru, A’Tupahotu</td><td>Ahora pelearon los Miru y Tupahotu <abbr title="Ya era maniobra con arma ofensiva">(2)</abbr></td></tr>
+<tr><td><b>15</b></td><td>He-motu te haoa, he- motu te haoa O’Miru A’Tupahotu, he-motu hoki O‘Tupahotu i A’Miru</td><td>Se herían, herían los Miru a los Tupahotu, herían los Tupahotu a los Miru</td></tr>
+<tr><td><b>16</b></td><td>He-tupatupa te îka, he-hoki ki toráûa aro</td><td>Transportaban a los heridos, los llevaban a su lado <abbr title="Al lado, a la región donde vivía la tribu de ellos">(3)</abbr></td></tr>
+<tr><td><b>17</b></td><td>He-tu’u te rara ki te îka he-rara ;</td><td>Llegaban los curanderos a la casa dé los heridos a curarlos;</td></tr>
+<tr><td><b>18</b></td><td>he-û’i i te kona rakerake, he-hakahopu i te huŋahuŋa, i te i te rîa o te matá</td><td>examinaban la parte mala <abbr title="La parte herida del cuerpo">(4)</abbr> y sacaban lavando los pedazos y granitos de obsidiana</td></tr>
+<tr><td><b>19</b></td><td>Haoa mo riva, ka-riva;</td><td>Había heridas que sanaban</td></tr>
+<tr><td><b>20</b></td><td>haoa mo tá’e riva, ina ekó riva;</td><td>y las había que no sanaban;</td></tr>
+<tr><td><b>21</b></td><td>ekó hokiháka’ou ki te matá vero</td><td>hombres con estas heridas no volvían a la maniobra con obsidiana</td></tr>
+<tr><td><b>22</b></td><td>Ananake te raá e-taû-era te taû’a</td><td>Todos los días hacían esas maniobras de guerra</td></tr>
+</table>
+<p>(1) Taŋata honui = hombres grandes (literalmente), hombres de autoridad, hombres viejos.</p>
+<p>(2) Es la guerra seria en la cual se peleaba con armas de obsidiana.</p>
+<p>(3) Los mata’u los enseñaban.</p>
+<p>(4) Un árbol cuyas fibras trenzaban antiguamente para hacer redes para hacer lienza para la pesca de atunes.</p>
+<p>(1) Te Va’eo Te Tahiri se llama la parte plana en Vaitea, donde están ahora la bodega y las casas de la Compañía de Explotación de la Isla de Pascua.</p>
+<p>(2) Ya era maniobra con arma ofensiva.</p>
+<p>(3) Al lado, a la región donde vivía la tribu de ellos.</p>
+<p>(4) La parte herida del cuerpo.</p>
+</div>
+﻿<script type="text/javascript">
+            function showHide(element_id) {
+                if (document.getElementById(element_id)) { 
+                    var obj = document.getElementById(element_id); 
+                    if (obj.style.display != "block") { 
+                        obj.style.display = "block";
+                    }
+                    else obj.style.display = "none";
+                }
+                else alert("Элемент с id: " + element_id + " не найден!"); 
+            }   
+        </script>
+</body>
+</html>

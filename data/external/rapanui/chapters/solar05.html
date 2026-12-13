@@ -1,0 +1,166 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" 
+  "http://www.w3.org/TR/html4/strict.dtd"><html>
+<head>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon"/>
+<meta http-equiv="Content-Type" content="text/html; charset='utf-8'" >
+<title>
+Rapa Nui Corpus
+</title>
+<script src="http://code.jquery.com/jquery-latest.js"></script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-30089955-2', 'auto');
+  ga('send', 'pageview');
+</script>
+<style type="text/css">
+.row {cursor:pointer}
+h1 {font-family: Courier New, monospace}
+h3 {font-size:20px; font-family: Georgia, serif}
+h4 {font-family: Georgia, serif}
+p {font-family: Georgia, serif}
+A:link {color: black} 
+A:visited  {text-decoration: none;
+ color: black}
+A:active  {text-decoration: none;
+ color: black}
+A:hover  {text-decoration: none;
+ color: black;
+ cursor:pointer}
+.text{
+border: 2px solid #d2dfed;}
+.text td{
+border: 2px solid #d2dfed;
+}
+table{
+border-collapse: collapse;
+width:100%}
+td{
+padding: 8px;
+text-align: justify;
+font-family: Georgia, serif}
+.block1{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+position: fixed;
+width: 90%;
+height: 10%;
+top:0;
+left:11%;}
+.block2{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+padding-top: 2%;
+position: fixed;
+height:100%;
+width:8%;
+top:0;
+left:0;
+}
+.block3{
+background: white;
+border: solid 1px white;
+position:absolute;
+top:11%;
+height:88%;
+overflow: auto;
+width:89%;
+left:9%;}
+.reference{
+color: #2e8b57;}
+abbr{
+color:red;
+font-weight:bold;}
+.border {
+border: 2px solid;
+}
+}
+</style>
+</head>
+<body>
+<div class='block1'><h1 align="center">Rapa Nui Corpus</h1></div>
+<div class='block2' style="float:left; padding-left: 10px">
+<img src='logo.png' height=50>
+<h3><a href='http://rapanui.polycorpora.org'>Home</a></h3>
+<h3><a href='text'>Texts</a></h3>
+<h3><a href='search1'>Search</a></h3>
+</div><div class='block3' style="padding-left: 10px; padding-right: 10px">
+<p><b><a href='solar'>List of texts</a></b>
+<h3 align='center'><i>Te poki Rapanui.</i> El Niño pascuense.</h3>
+<h3 align='center'><i>Erima Pene.</i> Parte Quinta.</h3>
+<h4 align='center'>Jose Ignacio Vives Solar 1923 Te poki Rapanui. Santiago de Chile p. 40-49</h4>
+<table class="text" align='justify'>
+<tr><td><b>1</b></td><td>103) He Papaete oirerahi e Tahiti, henoho etahi tagnata to ignoa ko Martini tagnata hanhaa inea kaikino</td><td>103) En Papeete capital de Tahiti vivía un comerciante extranjero que se llamaba Martini y era muy rico pero muy mezquino</td></tr>
+<tr><td><b>2</b></td><td>Anahojo ki te puré, ina kaihahao ite moni kiroto ki te pahu he hoto ai pito pito ivi he popo ai pito pito pito ivi</td><td>Cuando iba a la misa en vez de depositar dinero en el cajón hechaba botones de hueso</td></tr>
+<tr><td><b>3</b></td><td>He oro matua etahi raa etataraá kukiroai anga rake rake te anga era kite Atua ina ko haka too too anga haka meemé kite Atua</td><td>El cura un día predicando dijo que eso era cosa mala porque a Dios no se podía engañar y que</td></tr>
+<tr><td><b>4</b></td><td>Evai rooma ite Atua etahi inea kikino moona ihaha o era koe, ite pitopito kiroto ki te puhu iira kuohoromaiai kia "pito pito a Martini"</td><td>El dejaría en vergüenza al farsante que hechaba botones en la alcancía. Entonces se oyó una voz que decía: —Martini fué!</td></tr>
+<tr><td><b>5</b></td><td>Ananake tagnata kuriroai arunga ki aia kueroai mairoto, mai te haré puré matae haré puré</td><td>Toda la gente entonces miró a éste, que tuvo que salir de la iglesia avergonzado</td></tr>
+<tr><td><b>6</b></td><td>Irá tenga vie, tenga poki kuohoroai a inua a te haretoa e hako a;</td><td>Después los chiquillos y las mujeres pasaban por su tienda cantando:</td></tr>
+<tr><td><b>7</b></td><td>Ete fatué "pitopito a Martini"</td><td>—Dios dijo: Martini, botón de hueso</td></tr>
+<tr><td><b>8</b></td><td>Aia, kutereroai ki te etahi iraá, ana mate ito ona hakatna, etoo naveve hoki</td><td>Y el hombre tuvo que irse a otra isla donde murió de pobre</td></tr>
+<tr><td><b></b></td><td>* * *</td><td>* * *</td></tr>
+<tr><td><b>9</b></td><td>104) PETANIA he motu tu puakimai ki Rapa Nui</td><td>104) Pircaín es la isla más vecina a Pascua</td></tr>
+<tr><td><b>10</b></td><td>Henua iti Rapa Nui e peira a ina he pupú mai te miro</td><td>Aunque es más chica que Pascua y también pasan muy pocos buques,</td></tr>
+<tr><td><b>11</b></td><td>Te tagnata enoho á e koa noa o te mé keukeu henua</td><td>sus habitantes viven muy felices porque son trabajadores</td></tr>
+<tr><td><b>12</b></td><td>Hokaroai ite miro ira totomaiai, momiro moanga mo te hare riva riva e mote poe poe hoki;</td><td>Han plantado muchos árboles de los que sacan maderas con las que hacen bonitas casas y botes;</td></tr>
+<tr><td><b>13</b></td><td>peaha arina hoki he anga etahi miro hoki moea mo haré hoki, kuti hearoa etahi he nua.</td><td>talvéz más tarde harán una goleta grande para ir a pasear a otras islas.</td></tr>
+<tr><td><b>14</b></td><td>Eite poá ananake ana hoki ki te anga;</td><td>En la mañana todos tienen que salir al trabajo de la isla;</td></tr>
+<tr><td><b>15</b></td><td>mooka ite miro haka takataka moanga hoki ite ana e ite ara, hake heu ite menemá</td><td>plantar bosques, hacer pircas, arreglar caminos y limpiar el cementerio</td></tr>
+<tr><td><b>16</b></td><td>Eiti ahi ahi e hoho ite ra ana kumararapu</td><td>En la tarde cada uno trabaja en sus camotes.</td></tr>
+<tr><td><b>17</b></td><td>E ana pu mai te miro e mote tabana haka riva riva itarua mé, mo hake here, e koka kai torua taua</td><td>Cuando pasa buque, el jefe es el único que hace los cambios para todos, y así no se hacen mal unos con otros</td></tr>
+<tr><td><b>18</b></td><td>Haka hereroai ite niu, ite anani, ite maika tanaki e te etahi hoki hurukai e too mai ite cahu, tope ava ava paka, e te etahi hoki mee hanga</td><td>Venden cocos, naranjas, plátanos secos y sacan ropa, jabón, tabaco oloroso y las demás cosas que necesitan</td></tr>
+<tr><td><b>19</b></td><td>A Rapa Nui hoki, kuoko á kite etahi hurukai ite miro hoki, e ite raa te tagnata haka rongo he hoki rouauroai kite me hoka, peirá ana hoki anaato ite hare riva riva, e oho haka riva</td><td>En Pascua se produce toda clase de frutas y árboles y el día que los pascuenses entiendan que deben plantar y cuidar las plantaciones, podrán también tener bonitas casas y andar muy elegantes</td></tr>
+<tr><td><b></b></td><td>* * *</td><td>* * *</td></tr>
+<tr><td><b>20</b></td><td>105) Kutikearoai etahi tagnata irunga ite heuna iraá anatapu te poki, he oka etahi mo koi ta anani, te tapotapo, te niu; kuokaroai ite miro pupú, ite mirotahiti, ite ukalitu hoki, ite etahi tau anai te engognoro o te poki, ina he hakaere, ite mamoi moanga ite kai, he vaai ite hoi poki vahine</td><td>105) Había en una isla un hombre que cada vez que le nacía un hijo, sembraba algunas semillas de naranjos, chirimoyas, cocos, y plantaba algunas acacias, lilas del paraíso, y eucaliptus y cada año cuando era el día de la fiesta del niño en vez de comprar cordero para hacer banquete le regalaba una potranca</td></tr>
+<tr><td><b>21</b></td><td>Te etahi hoki tagnata kukataroai moona, kukiroai niva niva, peirá ana hoki e kaikino ote taenga ite gnorognoro otaana poki tu tagnata era i katono a inoho irá</td><td>La demás gente se burlaba de este hombre y decía que era un tonto y un mezquino porque no le hacía fiestas a sus hijos, pero el hombre se sonreía y callaba</td></tr>
+<tr><td><b>22</b></td><td>Nui nui era hoki te poki era, peira a te miro hoki, kuhuaroai te mokoi</td><td>Cuando estuvieron grandes los niños, los árboles también habían crecido y daban frutos</td></tr>
+<tr><td><b>23</b></td><td>Peiroá te poki niu nui era, vaaró ananga ite haré etahi hoki poe poe kotou miro era, peiraá te mokoi kai, peiraá anatoe mo haka here mote kahu mo haka riva</td><td>Cada uno pudo hacer una casa y un bote con la madera; tenían mucha fruta para comer y la que sobraba la vendían y andaban elegantes</td></tr>
+<tr><td><b>24</b></td><td>Peira á te hoi poki vahine kutupua taana o te poki</td><td>Además como las potrancas habían tenido hijos,</td></tr>
+<tr><td><b>25</b></td><td>Oona á etahi te rau te hoi kuriroá pehe ono, te poki o te tahi tagnata hoki, kuoho a movere tauere aana</td><td>eran dueños de cientos de caballos y fueron tan ricos que los hijos de la otra gente tenían que ser sirvientes de ellos</td></tr>
+<tr><td><b></b></td><td>* * *</td><td>* * *</td></tr>
+<tr><td><b>26</b></td><td>106) TE UKENIU EYRAUD kutumoroai etahi tagnata arani, etahi ara putupu akiromai a Rapa Nui, kuiroai ina he tagnata o Rapa Nui kaima a ite Atua, peiraá kaimoa a tuau ite manau ote etahi e kumanauroai mohomai inei mohaka ina á</td><td>106) Eugenio Eiraud fué un francés que en un viaje pasó por Pascua y vió que la gente aquí no conocía a Dios ni sabía los deberes que todo hombre tiene para con sus semejantes y concibió el proyecto de venir a vivir aquí para enseñarlos</td></tr>
+<tr><td><b>27</b></td><td>Kuhokiroai ki Tahiti, kuhaka oro maturoai kukiroai moohomai ki te epikopo</td><td>Se fué a Tahití y entró en la orden de los padres del Sagrado Corazón y pidió permiso al obispo para venirse aquí. Después de mucho trabajo consiguió que los superiores y el obispo,</td></tr>
+<tr><td><b>28</b></td><td>Irahi te ohipa ite ani hana moo homai kiné, kuohoroai kirunga kite miro ki Rapa Nui</td><td>le concedieran el permiso y se embarcó en una goleta para Pascua</td></tr>
+<tr><td><b></b></td><td>* * *</td><td>* * *</td></tr>
+<tr><td><b>29</b></td><td>A Irehamatai te tagnata ite riva riva, Ukeníu iha piai ite pure e ite maureo riva riva</td><td>La gente al principio lo recibió bien y Eugenio empezó a enseñarles a rezar y trabajar</td></tr>
+<tr><td><b>30</b></td><td>Iraá kenini hamatai ite anga ite hare oone y Apina</td><td>y el mismo se puso a edificar una casa de barro cerca de Apiña</td></tr>
+<tr><td><b>31</b></td><td>Irá te tagnata o Anga Roa heete te kokoma moona o te kiote kimai ine koanga rake rake, kuohoroai kuhaka marereroai ite hare kuhikohiroai itona kahu</td><td>Pero algunos pascuenses de Anga Roa se enojaron con él porque les predicaba que no hiciesen cosas malas y le rompieron la casa, le quitaron su ropa</td></tr>
+<tr><td><b>32</b></td><td>Kuhangaroai motegnai ia ia koohoroomaiai te tagnata o Apina hakaoraroai ia ia</td><td>y lo habrían muerto si los habitantes de Apina no lo hubiesen defendido</td></tr>
+<tr><td><b>33</b></td><td>Paerengaroai ina he kahu, ina he kaurima moanga aana, kuohoroai kiroto ki te ana ananoho o Apina kukairoai ite auke, e ite kumara, e ite uhi, e te me ivai ki aia</td><td>Pobre y desnudo tuvo que seguir viviendo en la cueva que hay en Apina, comiendo luche, camotes y lo que le llevaban por caridad. Pero no por eso dejaba de enseñar y predicar a la gente que fuese buena y daba gracias a Dios porque le mandaba esos sufrimientos</td></tr>
+<tr><td><b>34</b></td><td>Etahi raá kupuromaiai te miro, kuturoai i aia kumaeroai ia</td><td>Un día pasó una goleta, y lo recogió y lo llevó a Chile</td></tr>
+<tr><td><b>35</b></td><td>Kuhaakiroai ite anga ia anga irunga ia ia ina hegnaro ia ia ite rapanui e heaki ki te epikopó haka unga ina etahi matua o Ipolito te ignoa, ki Rapa Nui</td><td>A pesar de todo lo que había padecido, él no olvidó a los pascuenses y consiguió del vicario de Tahiti que lo mandase de nuevo con el padre Hipólito</td></tr>
+<tr><td><b>36</b></td><td>I te raá itomaiai ku riva riva ai te tagnata, mearahi te mée ite rima iai mo te tagnata;</td><td>Esta vez fueron mejor recibidos por la gente, pues traían muchos regalos para los pascuenses</td></tr>
+<tr><td><b>37</b></td><td>kakaturoai ite liare puré ki Anga Roa etai.</td><td>e hicieron la Iglesia que había cerca de la playa de Anga Roa.</td></tr>
+<tr><td><b>38</b></td><td>Ukeníu y angano ina he gnae gnae tautoru ki a Ipolito, peirá á maaguiuiroai materoai ite puré enga ki te Atua, mate han matemaitai kanoho te tagnata e kukoa</td><td>Eugenio siguió trabajando sin descanso ayudando a Hipólito, hasta que cayó enfermo y murió rezando a Dios para que los pascuenses fueran buenos y felices</td></tr>
+<tr><td><b>39</b></td><td>Kuohokutaroai ite ahu o Anga Roa, e epikopó o Tahití, hakamanumai etahi ahu aurí maitake ino haka irunga ia ia</td><td>Fué enterrado en el cementerio de Anga Roa y el Vicario de Tahiti, mandó una hermosa reja para que rodease su sepultura</td></tr>
+<tr><td><b>40</b></td><td>Ko Ukeniú te tagnata te oro matua ite iuromai ki, nei, kuangaroai, kuhaka maitakiroai ite rapanui e ira te rapanui o te mata mua i ite ai i haka topa ai ite raua manau iremaiai ite hapao hanga</td><td>Eugenio fué el primer misionero que vino a Pascua y trabajó y sufrió mucho por los pascuenses; así pues éstos tienen la obligación de honrar su memoria y respetar y cuidar su tumba</td></tr>
+<tr><td><b>41</b></td><td>I OTI</td><td>FIN</td></tr>
+</table>
+</div>
+﻿<script type="text/javascript">
+            function showHide(element_id) {
+                if (document.getElementById(element_id)) { 
+                    var obj = document.getElementById(element_id); 
+                    if (obj.style.display != "block") { 
+                        obj.style.display = "block";
+                    }
+                    else obj.style.display = "none";
+                }
+                else alert("Элемент с id: " + element_id + " не найден!"); 
+            }   
+        </script>
+</body>
+</html>

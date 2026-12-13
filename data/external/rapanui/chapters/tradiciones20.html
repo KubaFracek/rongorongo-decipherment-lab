@@ -1,0 +1,151 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" 
+  "http://www.w3.org/TR/html4/strict.dtd"><html>
+<head>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon"/>
+<meta http-equiv="Content-Type" content="text/html; charset='utf-8'" >
+<title>
+Rapa Nui Corpus
+</title>
+<script src="http://code.jquery.com/jquery-latest.js"></script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-30089955-2', 'auto');
+  ga('send', 'pageview');
+</script>
+<style type="text/css">
+.row {cursor:pointer}
+h1 {font-family: Courier New, monospace}
+h3 {font-size:20px; font-family: Georgia, serif}
+h4 {font-family: Georgia, serif}
+p {font-family: Georgia, serif}
+A:link {color: black} 
+A:visited  {text-decoration: none;
+ color: black}
+A:active  {text-decoration: none;
+ color: black}
+A:hover  {text-decoration: none;
+ color: black;
+ cursor:pointer}
+.text{
+border: 2px solid #d2dfed;}
+.text td{
+border: 2px solid #d2dfed;
+}
+table{
+border-collapse: collapse;
+width:100%}
+td{
+padding: 8px;
+text-align: justify;
+font-family: Georgia, serif}
+.block1{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+position: fixed;
+width: 90%;
+height: 10%;
+top:0;
+left:11%;}
+.block2{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+padding-top: 2%;
+position: fixed;
+height:100%;
+width:8%;
+top:0;
+left:0;
+}
+.block3{
+background: white;
+border: solid 1px white;
+position:absolute;
+top:11%;
+height:88%;
+overflow: auto;
+width:89%;
+left:9%;}
+.reference{
+color: #2e8b57;}
+abbr{
+color:red;
+font-weight:bold;}
+.border {
+border: 2px solid;
+}
+}
+</style>
+</head>
+<body>
+<div class='block1'><h1 align="center">Rapa Nui Corpus</h1></div>
+<div class='block2' style="float:left; padding-left: 10px">
+<img src='logo.png' height=50>
+<h3><a href='http://rapanui.polycorpora.org'>Home</a></h3>
+<h3><a href='text'>Texts</a></h3>
+<h3><a href='search1'>Search</a></h3>
+</div><div class='block3' style="padding-left: 10px; padding-right: 10px">
+<p><b><a href='englert1'>List of texts</a></b>
+<h3 align='center'>La caída de los moai ma'ea <abbr title="Agregamos a la tradición referida por A. Teao esta versión de Juan Araki que no trae nada de nuevo. La fantasia ha adornado con más detalles la supuesta causa de la caída de los “moai”">(1)</abbr></h3>
+<h4 align='center'>Referido por <a href='autores#JuanAraki'>Juan Araki</a></h4>
+<h4 align='center'>Sebastian Englert 1939 Tradiciones de la Isla de Pascua. Universidad de Chile, p. 83-84</h4>
+<table class="text" align='justify'>
+<tr><td><b>1</b></td><td>He-turu tou taŋata era etahi ka-tapa-ró ki tai</td><td>Un hombre bajó (a la playa) hasta llegar al mar</td></tr>
+<tr><td><b>2</b></td><td>He-to’o-mai i te kupeŋa, he-turu, he-rere kihaho ki tai</td><td>Tomó al bajar una red y saltó en el agua</td></tr>
+<tr><td><b>3</b></td><td>He-ruku iroto i te pú ura, he-uru kiroto</td><td>Se sumergió y entró en un hoyo en que había una langosta</td></tr>
+<tr><td><b>4</b></td><td>He-hakaroŋo te taŋata era irito i te pú, ku-haro aruŋa</td><td>El hombre sintió en el hoyo como la langosta le tiró de arriba</td></tr>
+<tr><td><b>5</b></td><td>He-huri, he-û’i-atu</td><td>Se dió vuelta para mirar</td></tr>
+<tr><td><b>6</b></td><td>I-ka-û’i-atu-ena ko te ura iruŋa, he-ea-mai kihaho</td><td>Al ver la langosta que estaba arriba, salió</td></tr>
+<tr><td><b>7</b></td><td>He-oho-atu, he-tomo kiuta, he-kî ki te ŋaŋata erua:</td><td>Se fué a la playa y dijo a dos hombres:</td></tr>
+<tr><td><b>8</b></td><td>“Koho-mai tâtou ki rere!”</td><td>“¡Vamos todos a entrar en el mar!”</td></tr>
+<tr><td><b>9</b></td><td>He-rere atotoru, he-tu’u ki te kona pú era</td><td>Los tres saltaron adentro y llegaron a ese hoyo,</td></tr>
+<tr><td><b>10</b></td><td>He-ruku atotoru</td><td>sumergiéndose los tres</td></tr>
+<tr><td><b>11</b></td><td>He-û’i-atu ku-turu-mai-á te ura mai ruŋa o te pú</td><td>Vieron que la langosta había bajado de la parte alta del hoyo</td></tr>
+<tr><td><b>12</b></td><td>He-iri-atu te rima atotoru, he-aaru, he-ma’u-mai kihaho, he-hakakau kiuta ka-tomo-ró</td><td>Los tres extendieron las manos, agarraron la langosta, la llevaron afuera y transportaron nadando hasta la playa</td></tr>
+<tr><td><b>13</b></td><td>He-iri kimu’a ki te hare</td><td>Fueron a la casa,</td></tr>
+<tr><td><b>14</b></td><td>He-ta’o he-kai</td><td>cocieron la langosta y la comieron</td></tr>
+<tr><td><b>15</b></td><td>Kotetu ko te ura, rarape nui</td><td>Era grande la langosta, de grande abdomen</td></tr>
+<tr><td><b>16</b></td><td>He-kai, he-oti</td><td>La comieron y terminaron con ella</td></tr>
+<tr><td><b>17</b></td><td>He-topa-mai te ruau ká umu mo te taŋata aŋa moai, he-kî:</td><td>Cuando una vieja que era cocinera para los trabajadores de los moai llegó de arriba, dijo:</td></tr>
+<tr><td><b>18</b></td><td>“A ura ké, kotetu ko te ura rarape nui</td><td>“Ah, ¡qué langosta! Langosta grande, de grande abdomen</td></tr>
+<tr><td><b>19</b></td><td>Hokohía korua i-kai-ai i a tetu i te ura rarape nui?</td><td>¿Entre cuántos habéis comido la langosta grande?</td></tr>
+<tr><td><b>20</b></td><td>Kai toe korua etahi va’e maaku!”</td><td>No habeís dejado ni una pierna para mí”</td></tr>
+<tr><td><b>21</b></td><td>He-hoki te ruau, he-raŋi aruŋa a te raŋi:</td><td>Al volver, exclamó la vieja hacia el cielo:</td></tr>
+<tr><td><b>22</b></td><td>“Ka-hihiŋa korua ko ŋa kope!”</td><td>“¡Caed vosotros, muchachos!”</td></tr>
+<tr><td><b>23</b></td><td>He-hihiŋa te moai kiraro</td><td>Los moai cayeron en el suelo</td></tr>
+<tr><td><b>24</b></td><td>He-hú te tokerau, te ui-ra, te patiri he-heruru i te pó</td><td>El viento sopló, hubo relámpagos y los truenos estallaron en la noche</td></tr>
+<tr><td><b>25</b></td><td>I te rua raá ku-hihiŋa-á te moai</td><td>Al día siguiente habían caído los moai</td></tr>
+<tr><td><b>26</b></td><td>He-marere te pukuraŋa, he-oho</td><td>Se dispersaron los artesanos</td></tr>
+<tr><td><b>27</b></td><td>Ko Te Tokaŋa te moai maúŋa</td><td>Te Tokaŋa <abbr title="">(2)</abbr> era el último moai</td></tr>
+<tr><td><b>28</b></td><td>Ina kai aŋa-hakaou i te moai</td><td>No hicieron más moai</td></tr>
+</table>
+<p>(1) Agregamos a la tradición referida por A. Teao esta versión de Juan Araki que no trae nada de nuevo. La fantasia ha adornado con más detalles la supuesta causa de la caída de los “moai”.</p>
+<p>(2) Sin duda un error; según la versión de Arturo Teao el moai Te Tokanga era uno de los primeros que hicieron.</p>
+</div>
+﻿<script type="text/javascript">
+            function showHide(element_id) {
+                if (document.getElementById(element_id)) { 
+                    var obj = document.getElementById(element_id); 
+                    if (obj.style.display != "block") { 
+                        obj.style.display = "block";
+                    }
+                    else obj.style.display = "none";
+                }
+                else alert("Элемент с id: " + element_id + " не найден!"); 
+            }   
+        </script>
+</body>
+</html>

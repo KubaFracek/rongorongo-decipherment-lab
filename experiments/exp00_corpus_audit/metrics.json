@@ -1,0 +1,894 @@
+{
+  "rongorongo_corpus": {
+    "n_tablets_unified": 26,
+    "n_tablets_ceipp": 25,
+    "n_tablets_rtop": 26,
+    "n_lines_total": 314,
+    "total_raw_events": 15292,
+    "overall_ligature_glyph_rate": 0.4534,
+    "overall_damaged_event_rate": 0.1172,
+    "inventories": {
+      "intact": {
+        "k_80": 466,
+        "k_90": 1045,
+        "k_95": 1581,
+        "k_98": 1902,
+        "k_99": 2009,
+        "total_types": 2116,
+        "total_tokens": 10716,
+        "hapax_types": 1250
+      },
+      "decomposed": {
+        "k_80": 101,
+        "k_90": 179,
+        "k_95": 276,
+        "k_98": 404,
+        "k_99": 488,
+        "total_types": 631,
+        "total_tokens": 14325,
+        "hapax_types": 169
+      },
+      "reduced_core": {
+        "k_80": 80,
+        "k_90": 132,
+        "k_95": 193,
+        "k_98": 270,
+        "k_99": 319,
+        "total_types": 427,
+        "total_tokens": 14325,
+        "hapax_types": 74
+      },
+      "reduced_p52": {
+        "k_80": 32,
+        "k_90": 55,
+        "k_95": 79,
+        "k_98": 120,
+        "k_99": 152,
+        "total_types": 250,
+        "total_tokens": 15958,
+        "hapax_types": 57
+      }
+    },
+    "top15_decomposed": [
+      [
+        "001",
+        787
+      ],
+      [
+        "076",
+        668
+      ],
+      [
+        "002",
+        447
+      ],
+      [
+        "003",
+        431
+      ],
+      [
+        "004",
+        423
+      ],
+      [
+        "600",
+        346
+      ],
+      [
+        "006",
+        340
+      ],
+      [
+        "022",
+        318
+      ],
+      [
+        "200",
+        313
+      ],
+      [
+        "010",
+        295
+      ],
+      [
+        "700",
+        282
+      ],
+      [
+        "005",
+        215
+      ],
+      [
+        "009",
+        200
+      ],
+      [
+        "007",
+        172
+      ],
+      [
+        "430",
+        164
+      ]
+    ],
+    "top15_reduced_p52": [
+      [
+        "200",
+        1941
+      ],
+      [
+        "400",
+        1879
+      ],
+      [
+        "001",
+        846
+      ],
+      [
+        "076",
+        749
+      ],
+      [
+        "006",
+        510
+      ],
+      [
+        "002",
+        499
+      ],
+      [
+        "004",
+        492
+      ],
+      [
+        "003",
+        464
+      ],
+      [
+        "022",
+        438
+      ],
+      [
+        "010",
+        435
+      ],
+      [
+        "070",
+        422
+      ],
+      [
+        "005",
+        376
+      ],
+      [
+        "700",
+        289
+      ],
+      [
+        "280",
+        287
+      ],
+      [
+        "007",
+        270
+      ]
+    ],
+    "tablet_stats": {
+      "A": {
+        "name": "Tahua",
+        "source": "CEIPP_XML",
+        "n_lines": 16,
+        "n_intact_tokens": 1347,
+        "n_decomposed_glyphs": 1785,
+        "n_reduced_p52": 1975,
+        "unique_intact": 504,
+        "unique_decomposed": 290,
+        "unique_reduced_core": 243,
+        "unique_reduced_p52": 130,
+        "ligature_glyph_rate": 0.4655,
+        "damaged_event_rate": 0.0212,
+        "rtop_decomposed_count": 1826
+      },
+      "B": {
+        "name": "Aruku-Kurenga",
+        "source": "CEIPP_XML",
+        "n_lines": 22,
+        "n_intact_tokens": 936,
+        "n_decomposed_glyphs": 1258,
+        "n_reduced_p52": 1399,
+        "unique_intact": 403,
+        "unique_decomposed": 236,
+        "unique_reduced_core": 203,
+        "unique_reduced_p52": 118,
+        "ligature_glyph_rate": 0.4768,
+        "damaged_event_rate": 0.0307,
+        "rtop_decomposed_count": 1277
+      },
+      "C": {
+        "name": "Mamari",
+        "source": "CEIPP_XML",
+        "n_lines": 28,
+        "n_intact_tokens": 762,
+        "n_decomposed_glyphs": 979,
+        "n_reduced_p52": 1101,
+        "unique_intact": 278,
+        "unique_decomposed": 185,
+        "unique_reduced_core": 157,
+        "unique_reduced_p52": 95,
+        "ligature_glyph_rate": 0.4214,
+        "damaged_event_rate": 0.0541,
+        "rtop_decomposed_count": 979
+      },
+      "D": {
+        "name": "\u00c9chancr\u00e9e",
+        "source": "CEIPP_XML",
+        "n_lines": 14,
+        "n_intact_tokens": 179,
+        "n_decomposed_glyphs": 234,
+        "n_reduced_p52": 271,
+        "unique_intact": 104,
+        "unique_decomposed": 89,
+        "unique_reduced_core": 83,
+        "unique_reduced_p52": 51,
+        "ligature_glyph_rate": 0.3816,
+        "damaged_event_rate": 0.2615,
+        "rtop_decomposed_count": 240
+      },
+      "E": {
+        "name": "Keiti",
+        "source": "CEIPP_XML",
+        "n_lines": 17,
+        "n_intact_tokens": 646,
+        "n_decomposed_glyphs": 877,
+        "n_reduced_p52": 983,
+        "unique_intact": 256,
+        "unique_decomposed": 161,
+        "unique_reduced_core": 136,
+        "unique_reduced_p52": 84,
+        "ligature_glyph_rate": 0.5034,
+        "damaged_event_rate": 0.0722,
+        "rtop_decomposed_count": 875
+      },
+      "F": {
+        "name": "Chauvet Fragment",
+        "source": "CEIPP_XML",
+        "n_lines": 10,
+        "n_intact_tokens": 41,
+        "n_decomposed_glyphs": 45,
+        "n_reduced_p52": 50,
+        "unique_intact": 30,
+        "unique_decomposed": 30,
+        "unique_reduced_core": 29,
+        "unique_reduced_p52": 22,
+        "ligature_glyph_rate": 0.1481,
+        "damaged_event_rate": 0.7037,
+        "rtop_decomposed_count": 37
+      },
+      "G": {
+        "name": "Small Santiago",
+        "source": "CEIPP_XML",
+        "n_lines": 16,
+        "n_intact_tokens": 484,
+        "n_decomposed_glyphs": 693,
+        "n_reduced_p52": 753,
+        "unique_intact": 234,
+        "unique_decomposed": 160,
+        "unique_reduced_core": 144,
+        "unique_reduced_p52": 93,
+        "ligature_glyph_rate": 0.5287,
+        "damaged_event_rate": 0.0503,
+        "rtop_decomposed_count": 696
+      },
+      "H": {
+        "name": "Great Santiago",
+        "source": "CEIPP_XML",
+        "n_lines": 24,
+        "n_intact_tokens": 1202,
+        "n_decomposed_glyphs": 1581,
+        "n_reduced_p52": 1785,
+        "unique_intact": 466,
+        "unique_decomposed": 262,
+        "unique_reduced_core": 212,
+        "unique_reduced_p52": 122,
+        "ligature_glyph_rate": 0.4444,
+        "damaged_event_rate": 0.083,
+        "rtop_decomposed_count": 1566
+      },
+      "I": {
+        "name": "Santiago Staff",
+        "source": "CEIPP_XML",
+        "n_lines": 14,
+        "n_intact_tokens": 1619,
+        "n_decomposed_glyphs": 2280,
+        "n_reduced_p52": 2475,
+        "unique_intact": 483,
+        "unique_decomposed": 277,
+        "unique_reduced_core": 226,
+        "unique_reduced_p52": 137,
+        "ligature_glyph_rate": 0.5348,
+        "damaged_event_rate": 0.0983,
+        "rtop_decomposed_count": 2338
+      },
+      "J": {
+        "name": "Reimiro 1",
+        "source": "CEIPP_XML",
+        "n_lines": 1,
+        "n_intact_tokens": 1,
+        "n_decomposed_glyphs": 2,
+        "n_reduced_p52": 3,
+        "unique_intact": 1,
+        "unique_decomposed": 2,
+        "unique_reduced_core": 2,
+        "unique_reduced_p52": 3,
+        "ligature_glyph_rate": 1.0,
+        "damaged_event_rate": 0.0,
+        "rtop_decomposed_count": 2
+      },
+      "K": {
+        "name": "Small London",
+        "source": "CEIPP_XML",
+        "n_lines": 10,
+        "n_intact_tokens": 142,
+        "n_decomposed_glyphs": 215,
+        "n_reduced_p52": 242,
+        "unique_intact": 84,
+        "unique_decomposed": 76,
+        "unique_reduced_core": 70,
+        "unique_reduced_p52": 49,
+        "ligature_glyph_rate": 0.4664,
+        "damaged_event_rate": 0.1978,
+        "rtop_decomposed_count": 218
+      },
+      "L": {
+        "name": "Reimiro 2",
+        "source": "CEIPP_XML",
+        "n_lines": 1,
+        "n_intact_tokens": 43,
+        "n_decomposed_glyphs": 49,
+        "n_reduced_p52": 57,
+        "unique_intact": 29,
+        "unique_decomposed": 31,
+        "unique_reduced_core": 29,
+        "unique_reduced_p52": 26,
+        "ligature_glyph_rate": 0.2449,
+        "damaged_event_rate": 0.1429,
+        "rtop_decomposed_count": 51
+      },
+      "M": {
+        "name": "Great Vienna",
+        "source": "CEIPP_XML",
+        "n_lines": 9,
+        "n_intact_tokens": 45,
+        "n_decomposed_glyphs": 48,
+        "n_reduced_p52": 51,
+        "unique_intact": 25,
+        "unique_decomposed": 26,
+        "unique_reduced_core": 26,
+        "unique_reduced_p52": 22,
+        "ligature_glyph_rate": 0.0879,
+        "damaged_event_rate": 0.7692,
+        "rtop_decomposed_count": 57
+      },
+      "N": {
+        "name": "Small Vienna",
+        "source": "CEIPP_XML",
+        "n_lines": 10,
+        "n_intact_tokens": 162,
+        "n_decomposed_glyphs": 231,
+        "n_reduced_p52": 257,
+        "unique_intact": 99,
+        "unique_decomposed": 81,
+        "unique_reduced_core": 71,
+        "unique_reduced_p52": 49,
+        "ligature_glyph_rate": 0.4853,
+        "damaged_event_rate": 0.2243,
+        "rtop_decomposed_count": 234
+      },
+      "O": {
+        "name": "Boomerang",
+        "source": "CEIPP_XML",
+        "n_lines": 7,
+        "n_intact_tokens": 78,
+        "n_decomposed_glyphs": 90,
+        "n_reduced_p52": 96,
+        "unique_intact": 50,
+        "unique_decomposed": 48,
+        "unique_reduced_core": 47,
+        "unique_reduced_p52": 40,
+        "ligature_glyph_rate": 0.1701,
+        "damaged_event_rate": 0.5986,
+        "rtop_decomposed_count": 136
+      },
+      "P": {
+        "name": "Great St.Petersburg",
+        "source": "CEIPP_XML",
+        "n_lines": 22,
+        "n_intact_tokens": 1150,
+        "n_decomposed_glyphs": 1546,
+        "n_reduced_p52": 1744,
+        "unique_intact": 477,
+        "unique_decomposed": 265,
+        "unique_reduced_core": 216,
+        "unique_reduced_p52": 115,
+        "ligature_glyph_rate": 0.4661,
+        "damaged_event_rate": 0.0742,
+        "rtop_decomposed_count": 1562
+      },
+      "Q": {
+        "name": "Small St.Petersburg",
+        "source": "CEIPP_XML",
+        "n_lines": 18,
+        "n_intact_tokens": 684,
+        "n_decomposed_glyphs": 896,
+        "n_reduced_p52": 1009,
+        "unique_intact": 309,
+        "unique_decomposed": 193,
+        "unique_reduced_core": 162,
+        "unique_reduced_p52": 91,
+        "ligature_glyph_rate": 0.4232,
+        "damaged_event_rate": 0.2184,
+        "rtop_decomposed_count": 902
+      },
+      "R": {
+        "name": "Atua-Mata-Riri",
+        "source": "CEIPP_XML",
+        "n_lines": 17,
+        "n_intact_tokens": 356,
+        "n_decomposed_glyphs": 450,
+        "n_reduced_p52": 508,
+        "unique_intact": 159,
+        "unique_decomposed": 117,
+        "unique_reduced_core": 109,
+        "unique_reduced_p52": 73,
+        "ligature_glyph_rate": 0.3679,
+        "damaged_event_rate": 0.1423,
+        "rtop_decomposed_count": 459
+      },
+      "S": {
+        "name": "Great Washington",
+        "source": "CEIPP_XML",
+        "n_lines": 17,
+        "n_intact_tokens": 589,
+        "n_decomposed_glyphs": 758,
+        "n_reduced_p52": 870,
+        "unique_intact": 243,
+        "unique_decomposed": 166,
+        "unique_reduced_core": 145,
+        "unique_reduced_p52": 92,
+        "ligature_glyph_rate": 0.3975,
+        "damaged_event_rate": 0.2027,
+        "rtop_decomposed_count": 811
+      },
+      "T": {
+        "name": "Honolulu 1",
+        "source": "CEIPP_XML",
+        "n_lines": 11,
+        "n_intact_tokens": 110,
+        "n_decomposed_glyphs": 145,
+        "n_reduced_p52": 157,
+        "unique_intact": 74,
+        "unique_decomposed": 61,
+        "unique_reduced_core": 55,
+        "unique_reduced_p52": 40,
+        "ligature_glyph_rate": 0.37,
+        "damaged_event_rate": 0.345,
+        "rtop_decomposed_count": 154
+      },
+      "U": {
+        "name": "Honolulu 2",
+        "source": "CEIPP_XML",
+        "n_lines": 4,
+        "n_intact_tokens": 18,
+        "n_decomposed_glyphs": 22,
+        "n_reduced_p52": 23,
+        "unique_intact": 17,
+        "unique_decomposed": 17,
+        "unique_reduced_core": 17,
+        "unique_reduced_p52": 16,
+        "ligature_glyph_rate": 0.1636,
+        "damaged_event_rate": 0.7091,
+        "rtop_decomposed_count": 41
+      },
+      "V": {
+        "name": "Honolulu 3",
+        "source": "CEIPP_XML",
+        "n_lines": 2,
+        "n_intact_tokens": 20,
+        "n_decomposed_glyphs": 26,
+        "n_reduced_p52": 27,
+        "unique_intact": 14,
+        "unique_decomposed": 15,
+        "unique_reduced_core": 14,
+        "unique_reduced_p52": 14,
+        "ligature_glyph_rate": 0.3929,
+        "damaged_event_rate": 0.2857,
+        "rtop_decomposed_count": 28
+      },
+      "W": {
+        "name": "Honolulu 4",
+        "source": "CEIPP_XML",
+        "n_lines": 4,
+        "n_intact_tokens": 0,
+        "n_decomposed_glyphs": 0,
+        "n_reduced_p52": 0,
+        "unique_intact": 0,
+        "unique_decomposed": 0,
+        "unique_reduced_core": 0,
+        "unique_reduced_p52": 0,
+        "ligature_glyph_rate": 0.0,
+        "damaged_event_rate": 1.0,
+        "rtop_decomposed_count": 3
+      },
+      "X": {
+        "name": "Tangata Manu",
+        "source": "CEIPP_XML",
+        "n_lines": 7,
+        "n_intact_tokens": 23,
+        "n_decomposed_glyphs": 24,
+        "n_reduced_p52": 26,
+        "unique_intact": 17,
+        "unique_decomposed": 18,
+        "unique_reduced_core": 17,
+        "unique_reduced_p52": 16,
+        "ligature_glyph_rate": 0.0476,
+        "damaged_event_rate": 0.6429,
+        "rtop_decomposed_count": 29
+      },
+      "Y": {
+        "name": "Snuff Box",
+        "source": "CEIPP_XML",
+        "n_lines": 13,
+        "n_intact_tokens": 79,
+        "n_decomposed_glyphs": 91,
+        "n_reduced_p52": 96,
+        "unique_intact": 44,
+        "unique_decomposed": 41,
+        "unique_reduced_core": 40,
+        "unique_reduced_p52": 31,
+        "ligature_glyph_rate": 0.2286,
+        "damaged_event_rate": 0.381,
+        "rtop_decomposed_count": 0
+      },
+      "Z": {
+        "name": "Poike",
+        "source": "rongorongo.top_API_v1",
+        "n_lines": 0,
+        "n_intact_tokens": 0,
+        "n_decomposed_glyphs": 0,
+        "n_reduced_p52": 0,
+        "unique_intact": 0,
+        "unique_decomposed": 0,
+        "unique_reduced_core": 0,
+        "unique_reduced_p52": 0,
+        "ligature_glyph_rate": 0.0,
+        "damaged_event_rate": 0.0,
+        "rtop_decomposed_count": 0
+      }
+    },
+    "major_cross_tablet_5gram_overlaps": {
+      "H-P": {
+        "shared_5grams": 220,
+        "overlap_min": 0.1433
+      },
+      "H-Q": {
+        "shared_5grams": 213,
+        "overlap_min": 0.2418
+      },
+      "P-Q": {
+        "shared_5grams": 125,
+        "overlap_min": 0.1419
+      },
+      "G-K": {
+        "shared_5grams": 83,
+        "overlap_min": 0.3952
+      },
+      "B-G": {
+        "shared_5grams": 9,
+        "overlap_min": 0.0133
+      },
+      "B-H": {
+        "shared_5grams": 9,
+        "overlap_min": 0.0072
+      },
+      "B-K": {
+        "shared_5grams": 9,
+        "overlap_min": 0.0429
+      },
+      "A-Q": {
+        "shared_5grams": 8,
+        "overlap_min": 0.0091
+      },
+      "A-H": {
+        "shared_5grams": 7,
+        "overlap_min": 0.0045
+      },
+      "A-P": {
+        "shared_5grams": 7,
+        "overlap_min": 0.0046
+      },
+      "E-H": {
+        "shared_5grams": 5,
+        "overlap_min": 0.006
+      }
+    }
+  },
+  "splits": {
+    "frozen_stage": "Stage A (exp00) \u2014 BEFORE any phonetic decoding",
+    "explore_tablets": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "J",
+      "K",
+      "L",
+      "M",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "W",
+      "Z"
+    ],
+    "holdout_tablets": [
+      "C",
+      "I",
+      "N",
+      "O",
+      "V",
+      "X",
+      "Y"
+    ],
+    "explore_decomposed_glyphs": 10604,
+    "holdout_decomposed_glyphs": 3721,
+    "holdout_fraction": 0.2598,
+    "cross_split_5gram_overlap": 0.0014,
+    "parallel_clusters_protected": {
+      "HPQ_GreatTradition": [
+        "H",
+        "P",
+        "Q"
+      ],
+      "GK_SmallSantiago": [
+        "G",
+        "K"
+      ]
+    },
+    "holdout_anchors_reserved": {
+      "C_Mamari": "Lunar calendar Ca6-Ca9 + independent ritual prose",
+      "I_SantiagoStaff": "Triadic/delimited structure + longest single inscription"
+    }
+  },
+  "rapanui_corpus": {
+    "n_chapters": 95,
+    "n_lines": 3046,
+    "n_words_clean_native": 37493,
+    "n_syllables_no_glottal": 68186,
+    "unique_cv_syllables_no_glottal": 49,
+    "unique_cv_syllables_with_glottal": 54,
+    "dictionary_headwords": 1783,
+    "dictionary_example_phrases": 1819,
+    "books": {
+      "ariki": {
+        "n_lines": 66,
+        "n_words": 905
+      },
+      "costumbres": {
+        "n_lines": 993,
+        "n_words": 12073
+      },
+      "ethnology": {
+        "n_lines": 717,
+        "n_words": 7861
+      },
+      "solar": {
+        "n_lines": 239,
+        "n_words": 2984
+      },
+      "tradiciones": {
+        "n_lines": 1031,
+        "n_words": 8098
+      }
+    },
+    "chant_hits": {
+      "atua_matariri": false,
+      "he_timo_te_akoako": true,
+      "apai": true,
+      "nga_ara_rongorongo": true
+    },
+    "top20_rapanui_syllables": [
+      [
+        "a",
+        7394
+      ],
+      [
+        "i",
+        6339
+      ],
+      [
+        "te",
+        5357
+      ],
+      [
+        "he",
+        3597
+      ],
+      [
+        "o",
+        3345
+      ],
+      [
+        "ki",
+        3059
+      ],
+      [
+        "ma",
+        2812
+      ],
+      [
+        "ta",
+        2583
+      ],
+      [
+        "u",
+        2563
+      ],
+      [
+        "e",
+        2442
+      ],
+      [
+        "ka",
+        2285
+      ],
+      [
+        "ha",
+        2178
+      ],
+      [
+        "ra",
+        1759
+      ],
+      [
+        "tu",
+        1653
+      ],
+      [
+        "na",
+        1576
+      ],
+      [
+        "ko",
+        1558
+      ],
+      [
+        "ho",
+        1476
+      ],
+      [
+        "ro",
+        1258
+      ],
+      [
+        "to",
+        1213
+      ],
+      [
+        "mo",
+        1075
+      ]
+    ],
+    "top20_rapanui_words": [
+      [
+        "te",
+        4716
+      ],
+      [
+        "he",
+        3331
+      ],
+      [
+        "i",
+        1767
+      ],
+      [
+        "a",
+        1571
+      ],
+      [
+        "ki",
+        1559
+      ],
+      [
+        "o",
+        1135
+      ],
+      [
+        "mai",
+        958
+      ],
+      [
+        "e",
+        542
+      ],
+      [
+        "mo",
+        434
+      ],
+      [
+        "ana",
+        431
+      ],
+      [
+        "ko",
+        422
+      ],
+      [
+        "oho",
+        405
+      ],
+      [
+        "ka",
+        367
+      ],
+      [
+        "poki",
+        325
+      ],
+      [
+        "ta",
+        325
+      ],
+      [
+        "kai",
+        313
+      ],
+      [
+        "era",
+        289
+      ],
+      [
+        "ata",
+        282
+      ],
+      [
+        "ariki",
+        269
+      ],
+      [
+        "matua",
+        265
+      ]
+    ]
+  },
+  "comparanda": {
+    "polynesian": {
+      "maori_udhr": {
+        "n_syllables": 6747,
+        "n_types": 51
+      },
+      "tahitian_udhr": {
+        "n_syllables": 6835,
+        "n_types": 45
+      },
+      "hawaiian_udhr": {
+        "n_syllables": 5021,
+        "n_types": 43
+      },
+      "samoan_udhr": {
+        "n_syllables": 5563,
+        "n_types": 46
+      },
+      "hawaiian_wiki": {
+        "n_syllables": 3377,
+        "n_types": 38
+      }
+    },
+    "non_polynesian": {}
+  }
+}

@@ -1,0 +1,2365 @@
+{
+  "part1_artifact_falsification": {
+    "RR_p52_Prose_FWD -> RN_Chant": {
+      "name": "RR_p52_Prose_FWD -> RN_Chant",
+      "K": 49,
+      "train_coverage": 0.8819,
+      "test_coverage": 0.8816,
+      "train_seq_gain": -0.0893,
+      "train_fwd_minus_rev": 0.2801,
+      "train_kl": 0.1779,
+      "holdout_seq_gain": -0.0861,
+      "holdout_seq_gain_rev": -0.3446,
+      "holdout_fwd_minus_rev": 0.2586,
+      "holdout_z_seq_gain": 0.82,
+      "holdout_z_fwd_minus_rev": 3.12,
+      "restart_consensus_all": 0.1823,
+      "restart_consensus_top20": 0.27,
+      "gt_recovery_all": null,
+      "gt_recovery_top20": null,
+      "passes_all_gates": false,
+      "top_mapping": [
+        {
+          "cipher": "200",
+          "best_syl": "a",
+          "consensus_syl": "a",
+          "consensus_frac": 0.67,
+          "train_freq": 0.1494
+        },
+        {
+          "cipher": "400",
+          "best_syl": "i",
+          "consensus_syl": "i",
+          "consensus_frac": 0.67,
+          "train_freq": 0.1341
+        },
+        {
+          "cipher": "001",
+          "best_syl": "o",
+          "consensus_syl": "o",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0647
+        },
+        {
+          "cipher": "003",
+          "best_syl": "ma",
+          "consensus_syl": "ma",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0391
+        },
+        {
+          "cipher": "004",
+          "best_syl": "ko",
+          "consensus_syl": "ma",
+          "consensus_frac": 0.5,
+          "train_freq": 0.0387
+        },
+        {
+          "cipher": "006",
+          "best_syl": "ki",
+          "consensus_syl": "ki",
+          "consensus_frac": 0.33,
+          "train_freq": 0.036
+        },
+        {
+          "cipher": "002",
+          "best_syl": "ta",
+          "consensus_syl": "ta",
+          "consensus_frac": 0.5,
+          "train_freq": 0.0359
+        },
+        {
+          "cipher": "022",
+          "best_syl": "e",
+          "consensus_syl": "e",
+          "consensus_frac": 0.83,
+          "train_freq": 0.0343
+        },
+        {
+          "cipher": "010",
+          "best_syl": "ka",
+          "consensus_syl": "ka",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0303
+        },
+        {
+          "cipher": "005",
+          "best_syl": "u",
+          "consensus_syl": "u",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0288
+        },
+        {
+          "cipher": "070",
+          "best_syl": "mo",
+          "consensus_syl": "ku",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0219
+        },
+        {
+          "cipher": "007",
+          "best_syl": "te",
+          "consensus_syl": "te",
+          "consensus_frac": 0.5,
+          "train_freq": 0.0218
+        },
+        {
+          "cipher": "280",
+          "best_syl": "to",
+          "consensus_syl": "to",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0206
+        },
+        {
+          "cipher": "009",
+          "best_syl": "ro",
+          "consensus_syl": "ro",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0196
+        },
+        {
+          "cipher": "700",
+          "best_syl": "re",
+          "consensus_syl": "ha",
+          "consensus_frac": 0.33,
+          "train_freq": 0.019
+        },
+        {
+          "cipher": "050",
+          "best_syl": "Ga",
+          "consensus_syl": "Ga",
+          "consensus_frac": 0.5,
+          "train_freq": 0.018
+        },
+        {
+          "cipher": "060",
+          "best_syl": "na",
+          "consensus_syl": "na",
+          "consensus_frac": 0.83,
+          "train_freq": 0.0173
+        },
+        {
+          "cipher": "062",
+          "best_syl": "ho",
+          "consensus_syl": "ho",
+          "consensus_frac": 0.5,
+          "train_freq": 0.0172
+        },
+        {
+          "cipher": "076",
+          "best_syl": "va",
+          "consensus_syl": "va",
+          "consensus_frac": 0.5,
+          "train_freq": 0.0172
+        },
+        {
+          "cipher": "008",
+          "best_syl": "ra",
+          "consensus_syl": "ra",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0163
+        },
+        {
+          "cipher": "040",
+          "best_syl": "ti",
+          "consensus_syl": "ti",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0145
+        },
+        {
+          "cipher": "430",
+          "best_syl": "ri",
+          "consensus_syl": "ri",
+          "consensus_frac": 0.5,
+          "train_freq": 0.014
+        },
+        {
+          "cipher": "020",
+          "best_syl": "ha",
+          "consensus_syl": "pa",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0135
+        },
+        {
+          "cipher": "074",
+          "best_syl": "ru",
+          "consensus_syl": "pu",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0107
+        },
+        {
+          "cipher": "064",
+          "best_syl": "pe",
+          "consensus_syl": "pe",
+          "consensus_frac": 0.17,
+          "train_freq": 0.0105
+        }
+      ]
+    },
+    "RR_p52_Prose_REV -> RN_Chant": {
+      "name": "RR_p52_Prose_REV -> RN_Chant",
+      "K": 49,
+      "train_coverage": 0.8819,
+      "test_coverage": 0.8816,
+      "train_seq_gain": -0.049,
+      "train_fwd_minus_rev": 0.2937,
+      "train_kl": 0.2001,
+      "holdout_seq_gain": -0.1164,
+      "holdout_seq_gain_rev": -0.2868,
+      "holdout_fwd_minus_rev": 0.1703,
+      "holdout_z_seq_gain": 0.76,
+      "holdout_z_fwd_minus_rev": 2.35,
+      "restart_consensus_all": 0.1469,
+      "restart_consensus_top20": 0.2233,
+      "gt_recovery_all": null,
+      "gt_recovery_top20": null,
+      "passes_all_gates": false,
+      "top_mapping": [
+        {
+          "cipher": "200",
+          "best_syl": "a",
+          "consensus_syl": "i",
+          "consensus_frac": 0.67,
+          "train_freq": 0.1494
+        },
+        {
+          "cipher": "400",
+          "best_syl": "i",
+          "consensus_syl": "a",
+          "consensus_frac": 0.67,
+          "train_freq": 0.1341
+        },
+        {
+          "cipher": "001",
+          "best_syl": "ta",
+          "consensus_syl": "o",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0647
+        },
+        {
+          "cipher": "003",
+          "best_syl": "e",
+          "consensus_syl": "e",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0391
+        },
+        {
+          "cipher": "004",
+          "best_syl": "ki",
+          "consensus_syl": "ki",
+          "consensus_frac": 0.5,
+          "train_freq": 0.0387
+        },
+        {
+          "cipher": "006",
+          "best_syl": "u",
+          "consensus_syl": "ma",
+          "consensus_frac": 0.5,
+          "train_freq": 0.036
+        },
+        {
+          "cipher": "002",
+          "best_syl": "o",
+          "consensus_syl": "ko",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0359
+        },
+        {
+          "cipher": "022",
+          "best_syl": "ka",
+          "consensus_syl": "ta",
+          "consensus_frac": 0.5,
+          "train_freq": 0.0343
+        },
+        {
+          "cipher": "010",
+          "best_syl": "hi",
+          "consensus_syl": "hi",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0303
+        },
+        {
+          "cipher": "005",
+          "best_syl": "ro",
+          "consensus_syl": "ro",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0288
+        },
+        {
+          "cipher": "070",
+          "best_syl": "ma",
+          "consensus_syl": "ru",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0219
+        },
+        {
+          "cipher": "007",
+          "best_syl": "va",
+          "consensus_syl": "pu",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0218
+        },
+        {
+          "cipher": "280",
+          "best_syl": "Ga",
+          "consensus_syl": "ho",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0206
+        },
+        {
+          "cipher": "009",
+          "best_syl": "na",
+          "consensus_syl": "na",
+          "consensus_frac": 0.5,
+          "train_freq": 0.0196
+        },
+        {
+          "cipher": "700",
+          "best_syl": "ha",
+          "consensus_syl": "tu",
+          "consensus_frac": 0.33,
+          "train_freq": 0.019
+        },
+        {
+          "cipher": "050",
+          "best_syl": "ko",
+          "consensus_syl": "mo",
+          "consensus_frac": 0.33,
+          "train_freq": 0.018
+        },
+        {
+          "cipher": "060",
+          "best_syl": "nu",
+          "consensus_syl": "nu",
+          "consensus_frac": 0.5,
+          "train_freq": 0.0173
+        },
+        {
+          "cipher": "076",
+          "best_syl": "tu",
+          "consensus_syl": "ra",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0172
+        },
+        {
+          "cipher": "062",
+          "best_syl": "mo",
+          "consensus_syl": "to",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0172
+        },
+        {
+          "cipher": "008",
+          "best_syl": "ru",
+          "consensus_syl": "ha",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0163
+        },
+        {
+          "cipher": "040",
+          "best_syl": "ti",
+          "consensus_syl": "Ge",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0145
+        },
+        {
+          "cipher": "430",
+          "best_syl": "pa",
+          "consensus_syl": "ri",
+          "consensus_frac": 0.17,
+          "train_freq": 0.014
+        },
+        {
+          "cipher": "020",
+          "best_syl": "ra",
+          "consensus_syl": "hu",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0135
+        },
+        {
+          "cipher": "074",
+          "best_syl": "ri",
+          "consensus_syl": "ku",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0107
+        },
+        {
+          "cipher": "064",
+          "best_syl": "po",
+          "consensus_syl": "po",
+          "consensus_frac": 0.5,
+          "train_freq": 0.0105
+        }
+      ]
+    },
+    "RR_p52_Prose_FWD -> LinearB": {
+      "name": "RR_p52_Prose_FWD -> LinearB",
+      "K": 49,
+      "train_coverage": 0.8819,
+      "test_coverage": 0.8816,
+      "train_seq_gain": -0.0774,
+      "train_fwd_minus_rev": 0.2878,
+      "train_kl": 0.43,
+      "holdout_seq_gain": -0.1015,
+      "holdout_seq_gain_rev": -0.3518,
+      "holdout_fwd_minus_rev": 0.2502,
+      "holdout_z_seq_gain": 4.29,
+      "holdout_z_fwd_minus_rev": 3.64,
+      "restart_consensus_all": 0.0558,
+      "restart_consensus_top20": 0.0567,
+      "gt_recovery_all": null,
+      "gt_recovery_top20": null,
+      "passes_all_gates": false,
+      "top_mapping": [
+        {
+          "cipher": "200",
+          "best_syl": "a",
+          "consensus_syl": "a",
+          "consensus_frac": 0.33,
+          "train_freq": 0.1494
+        },
+        {
+          "cipher": "400",
+          "best_syl": "e",
+          "consensus_syl": "ta",
+          "consensus_frac": 0.33,
+          "train_freq": 0.1341
+        },
+        {
+          "cipher": "001",
+          "best_syl": "ta",
+          "consensus_syl": "to",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0647
+        },
+        {
+          "cipher": "003",
+          "best_syl": "wo",
+          "consensus_syl": "wo",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0391
+        },
+        {
+          "cipher": "004",
+          "best_syl": "ke",
+          "consensus_syl": "ro",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0387
+        },
+        {
+          "cipher": "006",
+          "best_syl": "pa",
+          "consensus_syl": "pa",
+          "consensus_frac": 0.33,
+          "train_freq": 0.036
+        },
+        {
+          "cipher": "002",
+          "best_syl": "to",
+          "consensus_syl": "ke",
+          "consensus_frac": 0.17,
+          "train_freq": 0.0359
+        },
+        {
+          "cipher": "022",
+          "best_syl": "ro",
+          "consensus_syl": "e",
+          "consensus_frac": 0.17,
+          "train_freq": 0.0343
+        },
+        {
+          "cipher": "010",
+          "best_syl": "ka",
+          "consensus_syl": "ra",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0303
+        },
+        {
+          "cipher": "005",
+          "best_syl": "na",
+          "consensus_syl": "no",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0288
+        },
+        {
+          "cipher": "070",
+          "best_syl": "ne",
+          "consensus_syl": "wo",
+          "consensus_frac": 0.17,
+          "train_freq": 0.0219
+        },
+        {
+          "cipher": "007",
+          "best_syl": "ra",
+          "consensus_syl": "wa",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0218
+        },
+        {
+          "cipher": "280",
+          "best_syl": "qo",
+          "consensus_syl": "u",
+          "consensus_frac": 0.17,
+          "train_freq": 0.0206
+        },
+        {
+          "cipher": "009",
+          "best_syl": "no",
+          "consensus_syl": "re",
+          "consensus_frac": 0.17,
+          "train_freq": 0.0196
+        },
+        {
+          "cipher": "700",
+          "best_syl": "we",
+          "consensus_syl": "we",
+          "consensus_frac": 0.33,
+          "train_freq": 0.019
+        },
+        {
+          "cipher": "050",
+          "best_syl": "u",
+          "consensus_syl": "wa",
+          "consensus_frac": 0.17,
+          "train_freq": 0.018
+        },
+        {
+          "cipher": "060",
+          "best_syl": "pi",
+          "consensus_syl": "da",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0173
+        },
+        {
+          "cipher": "062",
+          "best_syl": "o",
+          "consensus_syl": "po",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0172
+        },
+        {
+          "cipher": "076",
+          "best_syl": "de",
+          "consensus_syl": "we",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0172
+        },
+        {
+          "cipher": "008",
+          "best_syl": "ko",
+          "consensus_syl": "ko",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0163
+        },
+        {
+          "cipher": "040",
+          "best_syl": "ni",
+          "consensus_syl": "pu",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0145
+        },
+        {
+          "cipher": "430",
+          "best_syl": "qe",
+          "consensus_syl": "ja",
+          "consensus_frac": 0.33,
+          "train_freq": 0.014
+        },
+        {
+          "cipher": "020",
+          "best_syl": "ri",
+          "consensus_syl": "o",
+          "consensus_frac": 0.17,
+          "train_freq": 0.0135
+        },
+        {
+          "cipher": "074",
+          "best_syl": "ja",
+          "consensus_syl": "si",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0107
+        },
+        {
+          "cipher": "064",
+          "best_syl": "re",
+          "consensus_syl": "qo",
+          "consensus_frac": 0.17,
+          "train_freq": 0.0105
+        }
+      ]
+    },
+    "RR_dec_Prose_FWD -> RN_Chant": {
+      "name": "RR_dec_Prose_FWD -> RN_Chant",
+      "K": 49,
+      "train_coverage": 0.6309,
+      "test_coverage": 0.6713,
+      "train_seq_gain": 0.2172,
+      "train_fwd_minus_rev": 0.3494,
+      "train_kl": 0.6389,
+      "holdout_seq_gain": 0.0275,
+      "holdout_seq_gain_rev": -0.1193,
+      "holdout_fwd_minus_rev": 0.1467,
+      "holdout_z_seq_gain": 1.18,
+      "holdout_z_fwd_minus_rev": 1.21,
+      "restart_consensus_all": 0.0871,
+      "restart_consensus_top20": 0.1333,
+      "gt_recovery_all": null,
+      "gt_recovery_top20": null,
+      "passes_all_gates": false,
+      "top_mapping": [
+        {
+          "cipher": "001",
+          "best_syl": "a",
+          "consensus_syl": "a",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0942
+        },
+        {
+          "cipher": "003",
+          "best_syl": "o",
+          "consensus_syl": "i",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0568
+        },
+        {
+          "cipher": "004",
+          "best_syl": "i",
+          "consensus_syl": "i",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0544
+        },
+        {
+          "cipher": "002",
+          "best_syl": "e",
+          "consensus_syl": "o",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0504
+        },
+        {
+          "cipher": "022",
+          "best_syl": "ko",
+          "consensus_syl": "ko",
+          "consensus_frac": 0.33,
+          "train_freq": 0.041
+        },
+        {
+          "cipher": "200",
+          "best_syl": "u",
+          "consensus_syl": "o",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0401
+        },
+        {
+          "cipher": "600",
+          "best_syl": "ta",
+          "consensus_syl": "u",
+          "consensus_frac": 0.17,
+          "train_freq": 0.0398
+        },
+        {
+          "cipher": "006",
+          "best_syl": "ro",
+          "consensus_syl": "ka",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0366
+        },
+        {
+          "cipher": "010",
+          "best_syl": "Ge",
+          "consensus_syl": "Ge",
+          "consensus_frac": 0.83,
+          "train_freq": 0.0329
+        },
+        {
+          "cipher": "700",
+          "best_syl": "ki",
+          "consensus_syl": "ko",
+          "consensus_frac": 0.33,
+          "train_freq": 0.029
+        },
+        {
+          "cipher": "005",
+          "best_syl": "ma",
+          "consensus_syl": "ma",
+          "consensus_frac": 0.33,
+          "train_freq": 0.026
+        },
+        {
+          "cipher": "009",
+          "best_syl": "ka",
+          "consensus_syl": "na",
+          "consensus_frac": 0.5,
+          "train_freq": 0.0251
+        },
+        {
+          "cipher": "007",
+          "best_syl": "Ga",
+          "consensus_syl": "ku",
+          "consensus_frac": 0.17,
+          "train_freq": 0.0224
+        },
+        {
+          "cipher": "380",
+          "best_syl": "ru",
+          "consensus_syl": "ru",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0181
+        },
+        {
+          "cipher": "050",
+          "best_syl": "re",
+          "consensus_syl": "ra",
+          "consensus_frac": 0.17,
+          "train_freq": 0.0179
+        },
+        {
+          "cipher": "008",
+          "best_syl": "na",
+          "consensus_syl": "u",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0173
+        },
+        {
+          "cipher": "076",
+          "best_syl": "ke",
+          "consensus_syl": "to",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0169
+        },
+        {
+          "cipher": "020",
+          "best_syl": "vo",
+          "consensus_syl": "ti",
+          "consensus_frac": 0.17,
+          "train_freq": 0.0169
+        },
+        {
+          "cipher": "074",
+          "best_syl": "Go",
+          "consensus_syl": "hi",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0167
+        },
+        {
+          "cipher": "430",
+          "best_syl": "ra",
+          "consensus_syl": "pi",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0166
+        },
+        {
+          "cipher": "065",
+          "best_syl": "hi",
+          "consensus_syl": "nu",
+          "consensus_frac": 0.17,
+          "train_freq": 0.0155
+        },
+        {
+          "cipher": "300",
+          "best_syl": "Gu",
+          "consensus_syl": "vo",
+          "consensus_frac": 0.5,
+          "train_freq": 0.0155
+        },
+        {
+          "cipher": "064",
+          "best_syl": "te",
+          "consensus_syl": "te",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0151
+        },
+        {
+          "cipher": "040",
+          "best_syl": "pa",
+          "consensus_syl": "mi",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0146
+        },
+        {
+          "cipher": "063",
+          "best_syl": "ri",
+          "consensus_syl": "ri",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0145
+        }
+      ]
+    },
+    "RR_emp_Prose_FWD -> RN_Chant": {
+      "name": "RR_emp_Prose_FWD -> RN_Chant",
+      "K": 49,
+      "train_coverage": 0.7468,
+      "test_coverage": 0.7607,
+      "train_seq_gain": -0.0673,
+      "train_fwd_minus_rev": 0.2051,
+      "train_kl": 0.384,
+      "holdout_seq_gain": -0.1033,
+      "holdout_seq_gain_rev": -0.1655,
+      "holdout_fwd_minus_rev": 0.0622,
+      "holdout_z_seq_gain": 0.66,
+      "holdout_z_fwd_minus_rev": 0.69,
+      "restart_consensus_all": 0.1116,
+      "restart_consensus_top20": 0.1633,
+      "gt_recovery_all": null,
+      "gt_recovery_top20": null,
+      "passes_all_gates": false,
+      "top_mapping": [
+        {
+          "cipher": "001",
+          "best_syl": "i",
+          "consensus_syl": "a",
+          "consensus_frac": 0.83,
+          "train_freq": 0.0796
+        },
+        {
+          "cipher": "010",
+          "best_syl": "a",
+          "consensus_syl": "i",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0735
+        },
+        {
+          "cipher": "200",
+          "best_syl": "e",
+          "consensus_syl": "e",
+          "consensus_frac": 0.67,
+          "train_freq": 0.057
+        },
+        {
+          "cipher": "002",
+          "best_syl": "ta",
+          "consensus_syl": "ma",
+          "consensus_frac": 0.5,
+          "train_freq": 0.0503
+        },
+        {
+          "cipher": "003",
+          "best_syl": "o",
+          "consensus_syl": "o",
+          "consensus_frac": 0.33,
+          "train_freq": 0.048
+        },
+        {
+          "cipher": "004",
+          "best_syl": "hi",
+          "consensus_syl": "ma",
+          "consensus_frac": 0.17,
+          "train_freq": 0.046
+        },
+        {
+          "cipher": "400",
+          "best_syl": "ra",
+          "consensus_syl": "ta",
+          "consensus_frac": 0.5,
+          "train_freq": 0.0419
+        },
+        {
+          "cipher": "006",
+          "best_syl": "ro",
+          "consensus_syl": "ro",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0393
+        },
+        {
+          "cipher": "700",
+          "best_syl": "to",
+          "consensus_syl": "ka",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0362
+        },
+        {
+          "cipher": "022",
+          "best_syl": "ki",
+          "consensus_syl": "ki",
+          "consensus_frac": 0.5,
+          "train_freq": 0.035
+        },
+        {
+          "cipher": "280",
+          "best_syl": "ma",
+          "consensus_syl": "u",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0323
+        },
+        {
+          "cipher": "005",
+          "best_syl": "u",
+          "consensus_syl": "ra",
+          "consensus_frac": 0.17,
+          "train_freq": 0.022
+        },
+        {
+          "cipher": "008",
+          "best_syl": "ka",
+          "consensus_syl": "mo",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0216
+        },
+        {
+          "cipher": "009",
+          "best_syl": "ko",
+          "consensus_syl": "na",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0212
+        },
+        {
+          "cipher": "076",
+          "best_syl": "va",
+          "consensus_syl": "va",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0203
+        },
+        {
+          "cipher": "007",
+          "best_syl": "tu",
+          "consensus_syl": "Ga",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0189
+        },
+        {
+          "cipher": "430",
+          "best_syl": "ri",
+          "consensus_syl": "ri",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0186
+        },
+        {
+          "cipher": "093",
+          "best_syl": "ne",
+          "consensus_syl": "ro",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0176
+        },
+        {
+          "cipher": "034",
+          "best_syl": "mo",
+          "consensus_syl": "hi",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0165
+        },
+        {
+          "cipher": "050",
+          "best_syl": "ho",
+          "consensus_syl": "ho",
+          "consensus_frac": 0.5,
+          "train_freq": 0.0165
+        },
+        {
+          "cipher": "048",
+          "best_syl": "ha",
+          "consensus_syl": "re",
+          "consensus_frac": 0.17,
+          "train_freq": 0.0158
+        },
+        {
+          "cipher": "070",
+          "best_syl": "te",
+          "consensus_syl": "no",
+          "consensus_frac": 0.17,
+          "train_freq": 0.0148
+        },
+        {
+          "cipher": "020",
+          "best_syl": "pi",
+          "consensus_syl": "pa",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0143
+        },
+        {
+          "cipher": "254",
+          "best_syl": "na",
+          "consensus_syl": "ku",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0139
+        },
+        {
+          "cipher": "065",
+          "best_syl": "pa",
+          "consensus_syl": "po",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0131
+        }
+      ]
+    },
+    "RR_LigatureInt -> LinearB_Greek": {
+      "name": "RR_LigatureInt -> LinearB_Greek",
+      "K": 49,
+      "test_coverage": 0.5901,
+      "train_seq_gain": 0.4264,
+      "holdout_seq_gain": -0.0682,
+      "holdout_fwd_minus_rev": 0.7966,
+      "holdout_z_seq_gain": 2.38,
+      "holdout_z_fwd_minus_rev": 3.5,
+      "restart_consensus_top20": 0.0733,
+      "gt_recovery_top20": null,
+      "passes_all_gates": false
+    }
+  },
+  "part2_allograph_noise_sweep": [
+    {
+      "name": "AlloSplit_0pct",
+      "K": 49,
+      "train_coverage": 1.0,
+      "test_coverage": 0.9992,
+      "train_seq_gain": 0.4001,
+      "train_fwd_minus_rev": 0.9511,
+      "train_kl": 0.0687,
+      "holdout_seq_gain": 0.3985,
+      "holdout_seq_gain_rev": -0.6813,
+      "holdout_fwd_minus_rev": 1.0798,
+      "holdout_z_seq_gain": 3.11,
+      "holdout_z_fwd_minus_rev": 9.32,
+      "restart_consensus_all": 0.4218,
+      "restart_consensus_top20": 0.4433,
+      "gt_recovery_all": 0.8367,
+      "gt_recovery_top20": 1.0,
+      "passes_all_gates": true,
+      "top_mapping": [
+        {
+          "cipher": "a",
+          "best_syl": "a",
+          "consensus_syl": "a",
+          "consensus_frac": 0.83,
+          "train_freq": 0.1241
+        },
+        {
+          "cipher": "i",
+          "best_syl": "i",
+          "consensus_syl": "i",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0958
+        },
+        {
+          "cipher": "te",
+          "best_syl": "te",
+          "consensus_syl": "te",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0691
+        },
+        {
+          "cipher": "he",
+          "best_syl": "he",
+          "consensus_syl": "he",
+          "consensus_frac": 0.83,
+          "train_freq": 0.0625
+        },
+        {
+          "cipher": "ki",
+          "best_syl": "ki",
+          "consensus_syl": "ki",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0518
+        },
+        {
+          "cipher": "ma",
+          "best_syl": "ma",
+          "consensus_syl": "ma",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0485
+        },
+        {
+          "cipher": "o",
+          "best_syl": "o",
+          "consensus_syl": "o",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0484
+        },
+        {
+          "cipher": "u",
+          "best_syl": "u",
+          "consensus_syl": "u",
+          "consensus_frac": 0.83,
+          "train_freq": 0.0375
+        },
+        {
+          "cipher": "ha",
+          "best_syl": "ha",
+          "consensus_syl": "ha",
+          "consensus_frac": 0.67,
+          "train_freq": 0.032
+        },
+        {
+          "cipher": "e",
+          "best_syl": "e",
+          "consensus_syl": "e",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0316
+        },
+        {
+          "cipher": "ka",
+          "best_syl": "ka",
+          "consensus_syl": "ka",
+          "consensus_frac": 0.67,
+          "train_freq": 0.031
+        },
+        {
+          "cipher": "ta",
+          "best_syl": "ta",
+          "consensus_syl": "ta",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0304
+        },
+        {
+          "cipher": "tu",
+          "best_syl": "tu",
+          "consensus_syl": "tu",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0272
+        },
+        {
+          "cipher": "ho",
+          "best_syl": "ho",
+          "consensus_syl": "ho",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0263
+        },
+        {
+          "cipher": "ko",
+          "best_syl": "ko",
+          "consensus_syl": "ko",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0254
+        },
+        {
+          "cipher": "ra",
+          "best_syl": "ra",
+          "consensus_syl": "ra",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0248
+        },
+        {
+          "cipher": "ri",
+          "best_syl": "ri",
+          "consensus_syl": "ri",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0192
+        },
+        {
+          "cipher": "na",
+          "best_syl": "na",
+          "consensus_syl": "na",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0172
+        },
+        {
+          "cipher": "ke",
+          "best_syl": "ke",
+          "consensus_syl": "ke",
+          "consensus_frac": 0.67,
+          "train_freq": 0.017
+        },
+        {
+          "cipher": "ro",
+          "best_syl": "ro",
+          "consensus_syl": "ro",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0155
+        },
+        {
+          "cipher": "va",
+          "best_syl": "va",
+          "consensus_syl": "va",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0154
+        },
+        {
+          "cipher": "hi",
+          "best_syl": "hi",
+          "consensus_syl": "hi",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0144
+        },
+        {
+          "cipher": "re",
+          "best_syl": "re",
+          "consensus_syl": "re",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0137
+        },
+        {
+          "cipher": "to",
+          "best_syl": "to",
+          "consensus_syl": "to",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0129
+        },
+        {
+          "cipher": "ru",
+          "best_syl": "ru",
+          "consensus_syl": "ru",
+          "consensus_frac": 0.67,
+          "train_freq": 0.012
+        }
+      ],
+      "split_rate": 0.0,
+      "base_syl_recovery_top20": 1.0
+    },
+    {
+      "name": "AlloSplit_15pct",
+      "K": 49,
+      "train_coverage": 0.9428,
+      "test_coverage": 0.942,
+      "train_seq_gain": 0.211,
+      "train_fwd_minus_rev": 0.7795,
+      "train_kl": 0.1573,
+      "holdout_seq_gain": 0.1799,
+      "holdout_seq_gain_rev": -0.6604,
+      "holdout_fwd_minus_rev": 0.8402,
+      "holdout_z_seq_gain": 2.92,
+      "holdout_z_fwd_minus_rev": 8.36,
+      "restart_consensus_all": 0.5592,
+      "restart_consensus_top20": 0.74,
+      "gt_recovery_all": 0.6531,
+      "gt_recovery_top20": 0.9,
+      "passes_all_gates": false,
+      "top_mapping": [
+        {
+          "cipher": "a",
+          "best_syl": "a",
+          "consensus_syl": "a",
+          "consensus_frac": 1.0,
+          "train_freq": 0.1127
+        },
+        {
+          "cipher": "i",
+          "best_syl": "i",
+          "consensus_syl": "i",
+          "consensus_frac": 0.83,
+          "train_freq": 0.0854
+        },
+        {
+          "cipher": "te",
+          "best_syl": "te",
+          "consensus_syl": "te",
+          "consensus_frac": 1.0,
+          "train_freq": 0.0631
+        },
+        {
+          "cipher": "he",
+          "best_syl": "he",
+          "consensus_syl": "he",
+          "consensus_frac": 0.83,
+          "train_freq": 0.0561
+        },
+        {
+          "cipher": "ki",
+          "best_syl": "ki",
+          "consensus_syl": "ki",
+          "consensus_frac": 0.83,
+          "train_freq": 0.0467
+        },
+        {
+          "cipher": "o",
+          "best_syl": "o",
+          "consensus_syl": "o",
+          "consensus_frac": 0.83,
+          "train_freq": 0.0433
+        },
+        {
+          "cipher": "ma",
+          "best_syl": "ma",
+          "consensus_syl": "ma",
+          "consensus_frac": 0.83,
+          "train_freq": 0.0431
+        },
+        {
+          "cipher": "u",
+          "best_syl": "u",
+          "consensus_syl": "u",
+          "consensus_frac": 1.0,
+          "train_freq": 0.0335
+        },
+        {
+          "cipher": "ha",
+          "best_syl": "ha",
+          "consensus_syl": "ha",
+          "consensus_frac": 1.0,
+          "train_freq": 0.0294
+        },
+        {
+          "cipher": "ka",
+          "best_syl": "ka",
+          "consensus_syl": "ka",
+          "consensus_frac": 1.0,
+          "train_freq": 0.028
+        },
+        {
+          "cipher": "e",
+          "best_syl": "e",
+          "consensus_syl": "e",
+          "consensus_frac": 0.83,
+          "train_freq": 0.0274
+        },
+        {
+          "cipher": "ta",
+          "best_syl": "ta",
+          "consensus_syl": "ta",
+          "consensus_frac": 1.0,
+          "train_freq": 0.0272
+        },
+        {
+          "cipher": "tu",
+          "best_syl": "tu",
+          "consensus_syl": "tu",
+          "consensus_frac": 0.83,
+          "train_freq": 0.0251
+        },
+        {
+          "cipher": "ho",
+          "best_syl": "ho",
+          "consensus_syl": "ho",
+          "consensus_frac": 0.83,
+          "train_freq": 0.0239
+        },
+        {
+          "cipher": "ko",
+          "best_syl": "ko",
+          "consensus_syl": "ko",
+          "consensus_frac": 0.83,
+          "train_freq": 0.0226
+        },
+        {
+          "cipher": "ra",
+          "best_syl": "ra",
+          "consensus_syl": "ra",
+          "consensus_frac": 0.83,
+          "train_freq": 0.0217
+        },
+        {
+          "cipher": "a_v2",
+          "best_syl": "Ga",
+          "consensus_syl": "Ga",
+          "consensus_frac": 0.83,
+          "train_freq": 0.0189
+        },
+        {
+          "cipher": "ri",
+          "best_syl": "ri",
+          "consensus_syl": "ri",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0174
+        },
+        {
+          "cipher": "i_v2",
+          "best_syl": "hu",
+          "consensus_syl": "hu",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0162
+        },
+        {
+          "cipher": "ke",
+          "best_syl": "ke",
+          "consensus_syl": "ke",
+          "consensus_frac": 0.83,
+          "train_freq": 0.0154
+        },
+        {
+          "cipher": "na",
+          "best_syl": "na",
+          "consensus_syl": "na",
+          "consensus_frac": 1.0,
+          "train_freq": 0.0146
+        },
+        {
+          "cipher": "va",
+          "best_syl": "va",
+          "consensus_syl": "va",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0138
+        },
+        {
+          "cipher": "ro",
+          "best_syl": "ro",
+          "consensus_syl": "ro",
+          "consensus_frac": 0.83,
+          "train_freq": 0.0135
+        },
+        {
+          "cipher": "re",
+          "best_syl": "re",
+          "consensus_syl": "re",
+          "consensus_frac": 0.83,
+          "train_freq": 0.0125
+        },
+        {
+          "cipher": "hi",
+          "best_syl": "hi",
+          "consensus_syl": "hi",
+          "consensus_frac": 1.0,
+          "train_freq": 0.0124
+        }
+      ],
+      "split_rate": 0.15,
+      "base_syl_recovery_top20": 0.9
+    },
+    {
+      "name": "AlloSplit_30pct",
+      "K": 49,
+      "train_coverage": 0.9151,
+      "test_coverage": 0.9124,
+      "train_seq_gain": 0.0488,
+      "train_fwd_minus_rev": 0.5963,
+      "train_kl": 0.2878,
+      "holdout_seq_gain": -0.068,
+      "holdout_seq_gain_rev": -0.6413,
+      "holdout_fwd_minus_rev": 0.5733,
+      "holdout_z_seq_gain": 2.31,
+      "holdout_z_fwd_minus_rev": 7.32,
+      "restart_consensus_all": 0.2966,
+      "restart_consensus_top20": 0.4267,
+      "gt_recovery_all": 0.5102,
+      "gt_recovery_top20": 0.7,
+      "passes_all_gates": false,
+      "top_mapping": [
+        {
+          "cipher": "a",
+          "best_syl": "a",
+          "consensus_syl": "a",
+          "consensus_frac": 1.0,
+          "train_freq": 0.0945
+        },
+        {
+          "cipher": "i",
+          "best_syl": "i",
+          "consensus_syl": "i",
+          "consensus_frac": 1.0,
+          "train_freq": 0.0731
+        },
+        {
+          "cipher": "te",
+          "best_syl": "te",
+          "consensus_syl": "te",
+          "consensus_frac": 1.0,
+          "train_freq": 0.0531
+        },
+        {
+          "cipher": "he",
+          "best_syl": "he",
+          "consensus_syl": "he",
+          "consensus_frac": 0.83,
+          "train_freq": 0.0475
+        },
+        {
+          "cipher": "ki",
+          "best_syl": "ki",
+          "consensus_syl": "ki",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0414
+        },
+        {
+          "cipher": "a_v2",
+          "best_syl": "ka",
+          "consensus_syl": "e",
+          "consensus_frac": 0.5,
+          "train_freq": 0.0411
+        },
+        {
+          "cipher": "o",
+          "best_syl": "o",
+          "consensus_syl": "o",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0367
+        },
+        {
+          "cipher": "ma",
+          "best_syl": "ma",
+          "consensus_syl": "ma",
+          "consensus_frac": 0.83,
+          "train_freq": 0.0347
+        },
+        {
+          "cipher": "i_v2",
+          "best_syl": "ku",
+          "consensus_syl": "ra",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0316
+        },
+        {
+          "cipher": "u",
+          "best_syl": "u",
+          "consensus_syl": "u",
+          "consensus_frac": 0.5,
+          "train_freq": 0.0288
+        },
+        {
+          "cipher": "ha",
+          "best_syl": "ha",
+          "consensus_syl": "ha",
+          "consensus_frac": 0.5,
+          "train_freq": 0.025
+        },
+        {
+          "cipher": "ka",
+          "best_syl": "re",
+          "consensus_syl": "ka",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0249
+        },
+        {
+          "cipher": "ta",
+          "best_syl": "ta",
+          "consensus_syl": "ta",
+          "consensus_frac": 1.0,
+          "train_freq": 0.0243
+        },
+        {
+          "cipher": "e",
+          "best_syl": "e",
+          "consensus_syl": "u",
+          "consensus_frac": 0.5,
+          "train_freq": 0.0227
+        },
+        {
+          "cipher": "te_v2",
+          "best_syl": "na",
+          "consensus_syl": "na",
+          "consensus_frac": 0.5,
+          "train_freq": 0.0225
+        },
+        {
+          "cipher": "tu",
+          "best_syl": "tu",
+          "consensus_syl": "tu",
+          "consensus_frac": 0.5,
+          "train_freq": 0.0215
+        },
+        {
+          "cipher": "he_v2",
+          "best_syl": "mo",
+          "consensus_syl": "mo",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0208
+        },
+        {
+          "cipher": "ho",
+          "best_syl": "ho",
+          "consensus_syl": "ho",
+          "consensus_frac": 0.5,
+          "train_freq": 0.0204
+        },
+        {
+          "cipher": "ko",
+          "best_syl": "ko",
+          "consensus_syl": "ko",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0198
+        },
+        {
+          "cipher": "ma_v2",
+          "best_syl": "pa",
+          "consensus_syl": "to",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0182
+        },
+        {
+          "cipher": "ra",
+          "best_syl": "ra",
+          "consensus_syl": "ra",
+          "consensus_frac": 0.33,
+          "train_freq": 0.018
+        },
+        {
+          "cipher": "o_v2",
+          "best_syl": "no",
+          "consensus_syl": "no",
+          "consensus_frac": 0.5,
+          "train_freq": 0.0162
+        },
+        {
+          "cipher": "ki_v2",
+          "best_syl": "ti",
+          "consensus_syl": "ti",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0151
+        },
+        {
+          "cipher": "ri",
+          "best_syl": "ri",
+          "consensus_syl": "ri",
+          "consensus_frac": 0.5,
+          "train_freq": 0.0151
+        },
+        {
+          "cipher": "ke",
+          "best_syl": "ke",
+          "consensus_syl": "ke",
+          "consensus_frac": 0.5,
+          "train_freq": 0.0134
+        }
+      ],
+      "split_rate": 0.3,
+      "base_syl_recovery_top20": 0.7
+    },
+    {
+      "name": "AlloSplit_45pct",
+      "K": 49,
+      "train_coverage": 0.9007,
+      "test_coverage": 0.9033,
+      "train_seq_gain": -0.1661,
+      "train_fwd_minus_rev": 0.4327,
+      "train_kl": 0.3363,
+      "holdout_seq_gain": -0.2641,
+      "holdout_seq_gain_rev": -0.6931,
+      "holdout_fwd_minus_rev": 0.429,
+      "holdout_z_seq_gain": 1.56,
+      "holdout_z_fwd_minus_rev": 5.68,
+      "restart_consensus_all": 0.1524,
+      "restart_consensus_top20": 0.1833,
+      "gt_recovery_all": 0.0612,
+      "gt_recovery_top20": 0.1,
+      "passes_all_gates": false,
+      "top_mapping": [
+        {
+          "cipher": "a",
+          "best_syl": "a",
+          "consensus_syl": "a",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0751
+        },
+        {
+          "cipher": "a_v2",
+          "best_syl": "he",
+          "consensus_syl": "e",
+          "consensus_frac": 0.5,
+          "train_freq": 0.0627
+        },
+        {
+          "cipher": "i",
+          "best_syl": "i",
+          "consensus_syl": "i",
+          "consensus_frac": 0.5,
+          "train_freq": 0.0579
+        },
+        {
+          "cipher": "i_v2",
+          "best_syl": "ki",
+          "consensus_syl": "ki",
+          "consensus_frac": 0.5,
+          "train_freq": 0.0485
+        },
+        {
+          "cipher": "te",
+          "best_syl": "ta",
+          "consensus_syl": "ta",
+          "consensus_frac": 0.5,
+          "train_freq": 0.0409
+        },
+        {
+          "cipher": "he",
+          "best_syl": "o",
+          "consensus_syl": "he",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0378
+        },
+        {
+          "cipher": "te_v2",
+          "best_syl": "ra",
+          "consensus_syl": "ra",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0358
+        },
+        {
+          "cipher": "he_v2",
+          "best_syl": "mo",
+          "consensus_syl": "ko",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0316
+        },
+        {
+          "cipher": "ki",
+          "best_syl": "e",
+          "consensus_syl": "ra",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0314
+        },
+        {
+          "cipher": "o",
+          "best_syl": "te",
+          "consensus_syl": "o",
+          "consensus_frac": 0.17,
+          "train_freq": 0.0287
+        },
+        {
+          "cipher": "ma",
+          "best_syl": "ri",
+          "consensus_syl": "ri",
+          "consensus_frac": 0.5,
+          "train_freq": 0.0277
+        },
+        {
+          "cipher": "ma_v2",
+          "best_syl": "u",
+          "consensus_syl": "u",
+          "consensus_frac": 0.5,
+          "train_freq": 0.0261
+        },
+        {
+          "cipher": "ki_v2",
+          "best_syl": "re",
+          "consensus_syl": "re",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0261
+        },
+        {
+          "cipher": "o_v2",
+          "best_syl": "na",
+          "consensus_syl": "na",
+          "consensus_frac": 0.5,
+          "train_freq": 0.025
+        },
+        {
+          "cipher": "u",
+          "best_syl": "ma",
+          "consensus_syl": "o",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0235
+        },
+        {
+          "cipher": "ha",
+          "best_syl": "ro",
+          "consensus_syl": "ro",
+          "consensus_frac": 0.5,
+          "train_freq": 0.0204
+        },
+        {
+          "cipher": "ka",
+          "best_syl": "to",
+          "consensus_syl": "to",
+          "consensus_frac": 0.5,
+          "train_freq": 0.0201
+        },
+        {
+          "cipher": "ta",
+          "best_syl": "hi",
+          "consensus_syl": "ta",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0191
+        },
+        {
+          "cipher": "u_v2",
+          "best_syl": "ti",
+          "consensus_syl": "pa",
+          "consensus_frac": 0.17,
+          "train_freq": 0.0182
+        },
+        {
+          "cipher": "e",
+          "best_syl": "Ga",
+          "consensus_syl": "ru",
+          "consensus_frac": 0.5,
+          "train_freq": 0.0179
+        },
+        {
+          "cipher": "tu",
+          "best_syl": "tu",
+          "consensus_syl": "ma",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0173
+        },
+        {
+          "cipher": "e_v2",
+          "best_syl": "ka",
+          "consensus_syl": "ka",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0172
+        },
+        {
+          "cipher": "ko",
+          "best_syl": "ha",
+          "consensus_syl": "tu",
+          "consensus_frac": 0.17,
+          "train_freq": 0.0171
+        },
+        {
+          "cipher": "ra",
+          "best_syl": "no",
+          "consensus_syl": "no",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0152
+        },
+        {
+          "cipher": "ha_v2",
+          "best_syl": "ku",
+          "consensus_syl": "no",
+          "consensus_frac": 0.17,
+          "train_freq": 0.0151
+        }
+      ],
+      "split_rate": 0.45,
+      "base_syl_recovery_top20": 0.1
+    },
+    {
+      "name": "AlloSplit_60pct",
+      "K": 49,
+      "train_coverage": 0.7822,
+      "test_coverage": 0.782,
+      "train_seq_gain": -0.164,
+      "train_fwd_minus_rev": 0.318,
+      "train_kl": 0.5071,
+      "holdout_seq_gain": -0.266,
+      "holdout_seq_gain_rev": -0.4826,
+      "holdout_fwd_minus_rev": 0.2166,
+      "holdout_z_seq_gain": 1.83,
+      "holdout_z_fwd_minus_rev": 2.93,
+      "restart_consensus_all": 0.0816,
+      "restart_consensus_top20": 0.11,
+      "gt_recovery_all": 0.0204,
+      "gt_recovery_top20": 0.05,
+      "passes_all_gates": false,
+      "top_mapping": [
+        {
+          "cipher": "a_v2",
+          "best_syl": "a",
+          "consensus_syl": "a",
+          "consensus_frac": 0.83,
+          "train_freq": 0.0629
+        },
+        {
+          "cipher": "a",
+          "best_syl": "he",
+          "consensus_syl": "he",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0629
+        },
+        {
+          "cipher": "i_v2",
+          "best_syl": "i",
+          "consensus_syl": "i",
+          "consensus_frac": 0.5,
+          "train_freq": 0.0491
+        },
+        {
+          "cipher": "i",
+          "best_syl": "ta",
+          "consensus_syl": "o",
+          "consensus_frac": 0.5,
+          "train_freq": 0.049
+        },
+        {
+          "cipher": "te_v2",
+          "best_syl": "u",
+          "consensus_syl": "e",
+          "consensus_frac": 0.17,
+          "train_freq": 0.0353
+        },
+        {
+          "cipher": "te",
+          "best_syl": "ma",
+          "consensus_syl": "u",
+          "consensus_frac": 0.17,
+          "train_freq": 0.0338
+        },
+        {
+          "cipher": "a_v3",
+          "best_syl": "te",
+          "consensus_syl": "te",
+          "consensus_frac": 0.5,
+          "train_freq": 0.0328
+        },
+        {
+          "cipher": "he",
+          "best_syl": "ki",
+          "consensus_syl": "te",
+          "consensus_frac": 0.17,
+          "train_freq": 0.0312
+        },
+        {
+          "cipher": "he_v2",
+          "best_syl": "e",
+          "consensus_syl": "he",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0311
+        },
+        {
+          "cipher": "ki",
+          "best_syl": "ko",
+          "consensus_syl": "ma",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0272
+        },
+        {
+          "cipher": "ma_v2",
+          "best_syl": "ka",
+          "consensus_syl": "Ge",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0269
+        },
+        {
+          "cipher": "ki_v2",
+          "best_syl": "to",
+          "consensus_syl": "to",
+          "consensus_frac": 0.33,
+          "train_freq": 0.025
+        },
+        {
+          "cipher": "o_v2",
+          "best_syl": "ra",
+          "consensus_syl": "ro",
+          "consensus_frac": 0.17,
+          "train_freq": 0.0245
+        },
+        {
+          "cipher": "i_v3",
+          "best_syl": "tu",
+          "consensus_syl": "tu",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0245
+        },
+        {
+          "cipher": "o",
+          "best_syl": "o",
+          "consensus_syl": "ki",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0242
+        },
+        {
+          "cipher": "ma",
+          "best_syl": "nu",
+          "consensus_syl": "nu",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0227
+        },
+        {
+          "cipher": "u",
+          "best_syl": "mo",
+          "consensus_syl": "pu",
+          "consensus_frac": 0.17,
+          "train_freq": 0.0194
+        },
+        {
+          "cipher": "te_v3",
+          "best_syl": "pu",
+          "consensus_syl": "ha",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0193
+        },
+        {
+          "cipher": "e_v2",
+          "best_syl": "ku",
+          "consensus_syl": "ku",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0181
+        },
+        {
+          "cipher": "he_v3",
+          "best_syl": "re",
+          "consensus_syl": "re",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0176
+        },
+        {
+          "cipher": "ka",
+          "best_syl": "Gu",
+          "consensus_syl": "ni",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0176
+        },
+        {
+          "cipher": "u_v2",
+          "best_syl": "ho",
+          "consensus_syl": "ra",
+          "consensus_frac": 0.17,
+          "train_freq": 0.0176
+        },
+        {
+          "cipher": "ha",
+          "best_syl": "pe",
+          "consensus_syl": "pe",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0171
+        },
+        {
+          "cipher": "ta",
+          "best_syl": "Ge",
+          "consensus_syl": "Ge",
+          "consensus_frac": 0.5,
+          "train_freq": 0.0164
+        },
+        {
+          "cipher": "e",
+          "best_syl": "va",
+          "consensus_syl": "ne",
+          "consensus_frac": 0.17,
+          "train_freq": 0.0152
+        }
+      ],
+      "split_rate": 0.6,
+      "base_syl_recovery_top20": 0.15
+    },
+    {
+      "name": "AlloSplit_75pct",
+      "K": 49,
+      "train_coverage": 0.7835,
+      "test_coverage": 0.7761,
+      "train_seq_gain": -0.1614,
+      "train_fwd_minus_rev": 0.3634,
+      "train_kl": 0.4493,
+      "holdout_seq_gain": -0.2521,
+      "holdout_seq_gain_rev": -0.5321,
+      "holdout_fwd_minus_rev": 0.2801,
+      "holdout_z_seq_gain": 1.83,
+      "holdout_z_fwd_minus_rev": 4.02,
+      "restart_consensus_all": 0.1701,
+      "restart_consensus_top20": 0.1933,
+      "gt_recovery_all": 0.0,
+      "gt_recovery_top20": 0.0,
+      "passes_all_gates": false,
+      "top_mapping": [
+        {
+          "cipher": "a_v2",
+          "best_syl": "a",
+          "consensus_syl": "a",
+          "consensus_frac": 0.67,
+          "train_freq": 0.078
+        },
+        {
+          "cipher": "i_v2",
+          "best_syl": "i",
+          "consensus_syl": "i",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0595
+        },
+        {
+          "cipher": "te_v2",
+          "best_syl": "te",
+          "consensus_syl": "te",
+          "consensus_frac": 0.5,
+          "train_freq": 0.0449
+        },
+        {
+          "cipher": "a_v3",
+          "best_syl": "ko",
+          "consensus_syl": "ko",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0406
+        },
+        {
+          "cipher": "a",
+          "best_syl": "e",
+          "consensus_syl": "o",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0398
+        },
+        {
+          "cipher": "he_v2",
+          "best_syl": "he",
+          "consensus_syl": "he",
+          "consensus_frac": 0.5,
+          "train_freq": 0.0389
+        },
+        {
+          "cipher": "i_v3",
+          "best_syl": "mo",
+          "consensus_syl": "e",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0336
+        },
+        {
+          "cipher": "ma_v2",
+          "best_syl": "ra",
+          "consensus_syl": "ra",
+          "consensus_frac": 0.67,
+          "train_freq": 0.0325
+        },
+        {
+          "cipher": "ki_v2",
+          "best_syl": "ki",
+          "consensus_syl": "ki",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0324
+        },
+        {
+          "cipher": "o_v2",
+          "best_syl": "o",
+          "consensus_syl": "ko",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0314
+        },
+        {
+          "cipher": "i",
+          "best_syl": "ro",
+          "consensus_syl": "ro",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0292
+        },
+        {
+          "cipher": "te_v3",
+          "best_syl": "ta",
+          "consensus_syl": "ta",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0237
+        },
+        {
+          "cipher": "u_v2",
+          "best_syl": "ka",
+          "consensus_syl": "ka",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0235
+        },
+        {
+          "cipher": "he_v3",
+          "best_syl": "ri",
+          "consensus_syl": "na",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0218
+        },
+        {
+          "cipher": "e_v2",
+          "best_syl": "ku",
+          "consensus_syl": "tu",
+          "consensus_frac": 0.17,
+          "train_freq": 0.0212
+        },
+        {
+          "cipher": "te",
+          "best_syl": "to",
+          "consensus_syl": "mo",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0196
+        },
+        {
+          "cipher": "he",
+          "best_syl": "na",
+          "consensus_syl": "ku",
+          "consensus_frac": 0.5,
+          "train_freq": 0.0191
+        },
+        {
+          "cipher": "ha_v2",
+          "best_syl": "pe",
+          "consensus_syl": "no",
+          "consensus_frac": 0.5,
+          "train_freq": 0.019
+        },
+        {
+          "cipher": "ta_v2",
+          "best_syl": "pa",
+          "consensus_syl": "Ga",
+          "consensus_frac": 0.17,
+          "train_freq": 0.0177
+        },
+        {
+          "cipher": "ka_v2",
+          "best_syl": "Ga",
+          "consensus_syl": "ha",
+          "consensus_frac": 0.5,
+          "train_freq": 0.0176
+        },
+        {
+          "cipher": "ho_v2",
+          "best_syl": "ho",
+          "consensus_syl": "u",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0175
+        },
+        {
+          "cipher": "ki_v3",
+          "best_syl": "tu",
+          "consensus_syl": "hu",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0172
+        },
+        {
+          "cipher": "o_v3",
+          "best_syl": "ha",
+          "consensus_syl": "va",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0165
+        },
+        {
+          "cipher": "ki",
+          "best_syl": "hu",
+          "consensus_syl": "hu",
+          "consensus_frac": 0.33,
+          "train_freq": 0.0165
+        },
+        {
+          "cipher": "ra_v2",
+          "best_syl": "ma",
+          "consensus_syl": "ro",
+          "consensus_frac": 0.33,
+          "train_freq": 0.016
+        }
+      ],
+      "split_rate": 0.75,
+      "base_syl_recovery_top20": 0.3
+    }
+  ],
+  "part3_anchored_phase_transition": {
+    "unsep_logo_50pct": [
+      {
+        "k_anchors": 0,
+        "n_free_cv": 21,
+        "free_cv_recovery": 0.381,
+        "free_cv_consensus": 0.0984,
+        "holdout_fwd_minus_rev": 1.4337
+      },
+      {
+        "k_anchors": 3,
+        "n_free_cv": 18,
+        "free_cv_recovery": 0.1667,
+        "free_cv_consensus": 0.2815,
+        "holdout_fwd_minus_rev": 1.3749
+      },
+      {
+        "k_anchors": 6,
+        "n_free_cv": 15,
+        "free_cv_recovery": 0.2,
+        "free_cv_consensus": 0.2489,
+        "holdout_fwd_minus_rev": 1.3615
+      },
+      {
+        "k_anchors": 10,
+        "n_free_cv": 11,
+        "free_cv_recovery": 0.0909,
+        "free_cv_consensus": 0.3152,
+        "holdout_fwd_minus_rev": 0.8408
+      },
+      {
+        "k_anchors": 15,
+        "n_free_cv": 6,
+        "free_cv_recovery": 0.1667,
+        "free_cv_consensus": 0.2,
+        "holdout_fwd_minus_rev": 0.7846
+      },
+      {
+        "k_anchors": 20,
+        "n_free_cv": 1,
+        "free_cv_recovery": 0.0,
+        "free_cv_consensus": 0.4667,
+        "holdout_fwd_minus_rev": 0.828
+      }
+    ],
+    "sep_logo_50pct": [
+      {
+        "k_anchors": 0,
+        "n_free_cv_top30": 30,
+        "free_cv_recovery": 0.3667,
+        "free_cv_consensus": 0.1333,
+        "holdout_fwd_minus_rev": 0.9561
+      },
+      {
+        "k_anchors": 3,
+        "n_free_cv_top30": 27,
+        "free_cv_recovery": 0.0741,
+        "free_cv_consensus": 0.4444,
+        "holdout_fwd_minus_rev": 1.0485
+      },
+      {
+        "k_anchors": 6,
+        "n_free_cv_top30": 24,
+        "free_cv_recovery": 0.2083,
+        "free_cv_consensus": 0.525,
+        "holdout_fwd_minus_rev": 0.9272
+      },
+      {
+        "k_anchors": 10,
+        "n_free_cv_top30": 20,
+        "free_cv_recovery": 0.25,
+        "free_cv_consensus": 0.8867,
+        "holdout_fwd_minus_rev": 0.8629
+      },
+      {
+        "k_anchors": 15,
+        "n_free_cv_top30": 15,
+        "free_cv_recovery": 0.3333,
+        "free_cv_consensus": 0.7333,
+        "holdout_fwd_minus_rev": 0.7809
+      },
+      {
+        "k_anchors": 20,
+        "n_free_cv_top30": 10,
+        "free_cv_recovery": 0.2,
+        "free_cv_consensus": 0.7667,
+        "holdout_fwd_minus_rev": 0.8405
+      }
+    ],
+    "unsep_logo_65pct": [
+      {
+        "k_anchors": 0,
+        "n_free_cv": 22,
+        "free_cv_recovery": 0.2727,
+        "free_cv_consensus": 0.1667,
+        "holdout_fwd_minus_rev": 1.6532
+      },
+      {
+        "k_anchors": 3,
+        "n_free_cv": 19,
+        "free_cv_recovery": 0.1053,
+        "free_cv_consensus": 0.4281,
+        "holdout_fwd_minus_rev": 1.5054
+      },
+      {
+        "k_anchors": 6,
+        "n_free_cv": 16,
+        "free_cv_recovery": 0.125,
+        "free_cv_consensus": 0.2917,
+        "holdout_fwd_minus_rev": 0.9894
+      },
+      {
+        "k_anchors": 10,
+        "n_free_cv": 12,
+        "free_cv_recovery": 0.0833,
+        "free_cv_consensus": 0.1444,
+        "holdout_fwd_minus_rev": 0.6454
+      },
+      {
+        "k_anchors": 15,
+        "n_free_cv": 7,
+        "free_cv_recovery": 0.0,
+        "free_cv_consensus": 0.2571,
+        "holdout_fwd_minus_rev": 0.8856
+      },
+      {
+        "k_anchors": 20,
+        "n_free_cv": 2,
+        "free_cv_recovery": 0.0,
+        "free_cv_consensus": 0.2667,
+        "holdout_fwd_minus_rev": 0.8195
+      }
+    ],
+    "sep_logo_65pct": [
+      {
+        "k_anchors": 0,
+        "n_free_cv_top30": 30,
+        "free_cv_recovery": 0.1333,
+        "free_cv_consensus": 0.1178,
+        "holdout_fwd_minus_rev": 0.8461
+      },
+      {
+        "k_anchors": 3,
+        "n_free_cv_top30": 27,
+        "free_cv_recovery": 0.1852,
+        "free_cv_consensus": 0.3012,
+        "holdout_fwd_minus_rev": 1.0385
+      },
+      {
+        "k_anchors": 6,
+        "n_free_cv_top30": 24,
+        "free_cv_recovery": 0.125,
+        "free_cv_consensus": 0.4667,
+        "holdout_fwd_minus_rev": 0.8648
+      },
+      {
+        "k_anchors": 10,
+        "n_free_cv_top30": 20,
+        "free_cv_recovery": 0.15,
+        "free_cv_consensus": 0.6,
+        "holdout_fwd_minus_rev": 0.8301
+      },
+      {
+        "k_anchors": 15,
+        "n_free_cv_top30": 15,
+        "free_cv_recovery": 0.2667,
+        "free_cv_consensus": 0.76,
+        "holdout_fwd_minus_rev": 0.7324
+      },
+      {
+        "k_anchors": 20,
+        "n_free_cv_top30": 10,
+        "free_cv_recovery": 0.3,
+        "free_cv_consensus": 0.9667,
+        "holdout_fwd_minus_rev": 0.7726
+      }
+    ]
+  }
+}

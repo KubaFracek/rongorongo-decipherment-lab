@@ -1,0 +1,166 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" 
+  "http://www.w3.org/TR/html4/strict.dtd"><html>
+<head>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon"/>
+<meta http-equiv="Content-Type" content="text/html; charset='utf-8'" >
+<title>
+Rapa Nui Corpus
+</title>
+<script src="http://code.jquery.com/jquery-latest.js"></script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-30089955-2', 'auto');
+  ga('send', 'pageview');
+</script>
+<style type="text/css">
+.row {cursor:pointer}
+h1 {font-family: Courier New, monospace}
+h3 {font-size:20px; font-family: Georgia, serif}
+h4 {font-family: Georgia, serif}
+p {font-family: Georgia, serif}
+A:link {color: black} 
+A:visited  {text-decoration: none;
+ color: black}
+A:active  {text-decoration: none;
+ color: black}
+A:hover  {text-decoration: none;
+ color: black;
+ cursor:pointer}
+.text{
+border: 2px solid #d2dfed;}
+.text td{
+border: 2px solid #d2dfed;
+}
+table{
+border-collapse: collapse;
+width:100%}
+td{
+padding: 8px;
+text-align: justify;
+font-family: Georgia, serif}
+.block1{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+position: fixed;
+width: 90%;
+height: 10%;
+top:0;
+left:11%;}
+.block2{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+padding-top: 2%;
+position: fixed;
+height:100%;
+width:8%;
+top:0;
+left:0;
+}
+.block3{
+background: white;
+border: solid 1px white;
+position:absolute;
+top:11%;
+height:88%;
+overflow: auto;
+width:89%;
+left:9%;}
+.reference{
+color: #2e8b57;}
+abbr{
+color:red;
+font-weight:bold;}
+.border {
+border: 2px solid;
+}
+}
+</style>
+</head>
+<body>
+<div class='block1'><h1 align="center">Rapa Nui Corpus</h1></div>
+<div class='block2' style="float:left; padding-left: 10px">
+<img src='logo.png' height=50>
+<h3><a href='http://rapanui.polycorpora.org'>Home</a></h3>
+<h3><a href='text'>Texts</a></h3>
+<h3><a href='search1'>Search</a></h3>
+</div><div class='block3' style="padding-left: 10px; padding-right: 10px">
+<p><b><a href='englert1'>List of texts</a></b>
+<h3 align='center'>IX. Sepelio de Hotu Matu'a.</h3>
+<h4 align='center'>Referido por <a href='autores#AtruroTeao'>Arturo Teao</a></h4>
+<h4 align='center'>Sebastian Englert 1939 Tradiciones de la Isla de Pascua. Universidad de Chile, p. 57-58</h4>
+<table class="text" align='justify'>
+<tr><td><b>1</b></td><td>He-to'o-mai te ŋa poki i te raŋo, he-hakaeke i te pâpaku, he tupa i te pâpaku;</td><td>Los hijos (de Hotu Matu’a) tomaron una angarilla, pusieron el muerto encima y lo llevaron;</td></tr>
+<tr><td><b>2</b></td><td>he-oho, he-tu’u ki Akahaŋa</td><td>llegaron a Akahaŋa <abbr title="En rapanui se expresa siempre la doble acción de andar o ir y llegar: he-oho, he-tu'u">(1)</abbr></td></tr>
+<tr><td><b>3</b></td><td>He-keri i te rua, ka-hoa-ró kiraro nui</td><td>Ahí excavaron una fosa muy profunda <abbr title="Literalmente traducido: hasta echarla muy ahajo (la fosa)">(2)</abbr></td></tr>
+<tr><td><b>4</b></td><td>He-paeŋa hai keho, he-hakatopa i te pâpaku, i a Hotu Matu’a kiraro ki te rua</td><td>Revistieron las paredes con piedra pizarra y bajaron el muerto, Hotu Matu’a, en la fosa</td></tr>
+<tr><td><b>5</b></td><td>He-oho-mai te poki atariki ki te puoko, etoru ŋa poki o Hotu Matu’a i te va’e</td><td>El hijo mayor se puso a la cabeza (del muerto), los (otros) tres hijos de Hotu Matu’a a los pies</td></tr>
+<tr><td><b>6</b></td><td>He-tanu hai oone, ko te oone ko te me’e rakerake kaka’i</td><td>Cubrieron el cadáver con tierra, tierra con cosa muy afilada <abbr title="Piedras obsidianas, matá">(3)</abbr></td></tr>
+<tr><td><b>7</b></td><td>He puoko ina kai tanu hai me’e rakerake;</td><td>La cabeza no la cubrieron con esa cosa mala <abbr title="Quiere dcir: cortante">(4)</abbr>,</td></tr>
+<tr><td><b>8</b></td><td>hai one i-tanu-ai;</td><td>sino con arena;</td></tr>
+<tr><td><b>9</b></td><td>o te poki atariki i-tanu-ai hai one</td><td>el hijo mayor la cubrió con arena</td></tr>
+<tr><td><b>10</b></td><td>He-haŋa ko te poki atariki mo hore o te puoko, mo toke</td><td>Pues, el hijo mayor deseaba cortar y robarse la cabeza</td></tr>
+<tr><td><b>11</b></td><td>He-oti te tanu</td><td>Al terminar de cubrirse la fosa,</td></tr>
+<tr><td><b>12</b></td><td>He-pó</td><td>llegó la noche</td></tr>
+<tr><td><b>13</b></td><td>He-tiaki e ráûa, e te ŋa poki</td><td>Ellos, los hijos, vigilaron la fosa</td></tr>
+<tr><td><b>14</b></td><td>He-kî te poki atariki ki te poki ra’e:</td><td>Pero el hijo mayor dijo al primero (de sus tres hermanos):</td></tr>
+<tr><td><b>15</b></td><td>“Ka-oho koe, ka-haúru!”</td><td>“¡Vete (no más) a dormir!”</td></tr>
+<tr><td><b>16</b></td><td>He-oho te poki ra’e, he-haúru</td><td>Se fué el primero a dormir</td></tr>
+<tr><td><b>17</b></td><td>He-kî-hakaou ki te rua poki:</td><td>Entonces dijo al segundo:</td></tr>
+<tr><td><b>18</b></td><td>“Ka-oho koe, ka-haúru!”</td><td>“¡Vete a dormir!”</td></tr>
+<tr><td><b>19</b></td><td>He-oho, he-haúru</td><td>Se fué a dormir</td></tr>
+<tr><td><b>20</b></td><td>He-kî ki te toru poki:</td><td>(finalmente) dijo al tercero:</td></tr>
+<tr><td><b>21</b></td><td>“Ka-oho, koe, ka-haúru!”</td><td>“¡Vete a dormir!”</td></tr>
+<tr><td><b>22</b></td><td>He-oho, he-haúru</td><td>Se fué a dormir</td></tr>
+<tr><td><b>23</b></td><td>He-noho te poki atariki hokotahi-nó</td><td>Se quedó el hijo mayor solo</td></tr>
+<tr><td><b>24</b></td><td>He-popohaŋa, he-mâtaki, he-hore-mai i te puoko, he-tanu-hakaou i te rua</td><td>Al llegar la madrugada, abrió la fosa, cortó la cabeza y cubrió nuevamente la fosa</td></tr>
+<tr><td><b>25</b></td><td>He-ea te poki atariki, he-to’o-mai i te puoko, he-tere, he ma’u i te puoko, he-na’a</td><td>Saliendo de la fosa <abbr title="Este será probablemente el significado de “he-ea”; después de bajar a la tumba y cortar la cabeza, salió o subió del fondo de la tumba">(5)</abbr>, tomó la cabeza, se fué corriendo, llevó la cabeza y la escondió</td></tr>
+<tr><td><b>26</b></td><td>He-tu’u ki te tahi raá, he-û’i ko te takaúre; ku-muîa-á te takaúre</td><td>Algún día más tarde vió moscas que habian venido en enjambre <abbr title="Cubriendo la cabeza de putrición">(6)</abbr></td></tr>
+<tr><td><b>27</b></td><td>He-ma’u ki te tahi kona; te raá, he-hoki, he-û’i, ku-muîa-á te takaúre</td><td>Entonces llevó la cabeza a otro lugar; otro día volvió y vió que (nuevamente) había un enjambre de moscas</td></tr>
+<tr><td><b>28</b></td><td>He-ma’u ki te tahi kona;</td><td>La llevó a otro lugar;</td></tr>
+<tr><td><b>29</b></td><td>he-piro;</td><td></td></tr>
+<tr><td><b>30</b></td><td>he-hakahopu i te puoko, he-tata, he-ma’u-mai ki Patuŋa</td><td>se pudrió la cabeza, la puso en agua, la lavó y la llevó a Patuŋa</td></tr>
+<tr><td><b>31</b></td><td>He-kakaro i te ma’ea, ma’ea oraro;</td><td>Ahí ahuecó una piedra, la de abajo;</td></tr>
+<tr><td><b>32</b></td><td>he-kakaro ite ma’ea oruŋa, mo pu’a</td><td>ahuecó otra, la de arriba, para tapar (la primera)</td></tr>
+<tr><td><b>33</b></td><td>He-viri hai kahu i te puoko, he-haha’o kiroto ki te ma’ea, he-pu’a aruŋa hai rua ma’ea, he-hakarere i te puoko o te Ariki O’Hotu Matu’a imu’a i te hare, ka-moe-nó te puoko</td><td>Envolvió la cabeza con una tela <abbr title="De mahute, probablemente">(7)</abbr>, la puso dentro de la piedra <abbr title="En la cavidad de la piedra de abajo">(8)</abbr>, la tapó arriba con la otra piedra, y así dejó la cabeza del rey Hotu Matu’a (enterrada) delante de la casa; así quedó descansando la cabeza</td></tr>
+<tr><td><b>34</b></td><td>He-oho te poki atariki ki Hiva;</td><td>El hijo mayor se fué al Conteniente <abbr title="Tu’u Maheke, después de sacar la cabeza de su padre, no se quedó mucho tiempo en la isla, sino que volvió al Continente, a Maori">(9)</abbr>,</td></tr>
+<tr><td><b>35</b></td><td>ku-korohua-á;</td><td>envejeció,</td></tr>
+<tr><td><b>36</b></td><td>ku-ŋaro-á, ina kai aŋiaŋi-hakaou e te poki atariki</td><td>quedó olvidado, y no se supo más de él</td></tr>
+</table>
+<p>(1) En rapanui se expresa siempre la doble acción de andar o ir y llegar: he-oho, he-tu'u.</p>
+<p>(2) Literalmente traducido: hasta echarla muy ahajo (la fosa).</p>
+<p>(3) Piedras obsidianas, matá.</p>
+<p>(4) Quiere dcir: cortante.</p>
+<p>(5) Este será probablemente el significado de “he-ea”; después de bajar a la tumba y cortar la cabeza, salió o subió del fondo de la tumba.</p>
+<p>(6) Cubriendo la cabeza de putrición.</p>
+<p>(7) De mahute, probablemente.</p>
+<p>(8) En la cavidad de la piedra de abajo.</p>
+<p>(9) Tu’u Maheke, después de sacar la cabeza de su padre, no se quedó mucho tiempo en la isla, sino que volvió al Continente, a Maori.</p>
+</div>
+﻿<script type="text/javascript">
+            function showHide(element_id) {
+                if (document.getElementById(element_id)) { 
+                    var obj = document.getElementById(element_id); 
+                    if (obj.style.display != "block") { 
+                        obj.style.display = "block";
+                    }
+                    else obj.style.display = "none";
+                }
+                else alert("Элемент с id: " + element_id + " не найден!"); 
+            }   
+        </script>
+</body>
+</html>

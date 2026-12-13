@@ -1,0 +1,215 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" 
+  "http://www.w3.org/TR/html4/strict.dtd"><html>
+<head>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon"/>
+<meta http-equiv="Content-Type" content="text/html; charset='utf-8'" >
+<title>
+Rapa Nui Corpus
+</title>
+<script src="http://code.jquery.com/jquery-latest.js"></script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-30089955-2', 'auto');
+  ga('send', 'pageview');
+</script>
+<style type="text/css">
+.row {cursor:pointer}
+h1 {font-family: Courier New, monospace}
+h3 {font-size:20px; font-family: Georgia, serif}
+h4 {font-family: Georgia, serif}
+p {font-family: Georgia, serif}
+A:link {color: black} 
+A:visited  {text-decoration: none;
+ color: black}
+A:active  {text-decoration: none;
+ color: black}
+A:hover  {text-decoration: none;
+ color: black;
+ cursor:pointer}
+.text{
+border: 2px solid #d2dfed;}
+.text td{
+border: 2px solid #d2dfed;
+}
+table{
+border-collapse: collapse;
+width:100%}
+td{
+padding: 8px;
+text-align: justify;
+font-family: Georgia, serif}
+.block1{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+position: fixed;
+width: 90%;
+height: 10%;
+top:0;
+left:11%;}
+.block2{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+padding-top: 2%;
+position: fixed;
+height:100%;
+width:8%;
+top:0;
+left:0;
+}
+.block3{
+background: white;
+border: solid 1px white;
+position:absolute;
+top:11%;
+height:88%;
+overflow: auto;
+width:89%;
+left:9%;}
+.reference{
+color: #2e8b57;}
+abbr{
+color:red;
+font-weight:bold;}
+.border {
+border: 2px solid;
+}
+}
+</style>
+</head>
+<body>
+<div class='block1'><h1 align="center">Rapa Nui Corpus</h1></div>
+<div class='block2' style="float:left; padding-left: 10px">
+<img src='logo.png' height=50>
+<h3><a href='http://rapanui.polycorpora.org'>Home</a></h3>
+<h3><a href='text'>Texts</a></h3>
+<h3><a href='search1'>Search</a></h3>
+</div><div class='block3' style="padding-left: 10px; padding-right: 10px">
+<p><b><a href='ethnology'>List of texts</a></b>
+<h3 align='center'><i>Hotu-Matua</i></h3>
+<h4 align='center'>Alfred Métraux 1940 Ethnology of Easter Island, Bernice P. Bishop Museum bulletin, 160, Honolulu, p. 58-60</h4>
+<table class="text" align='justify'>
+<tr><td><b>1</b></td><td>He hakaunga mai a Hotu-matua e ono tangata i runga i Te Oraora-miro</td><td>Hotu-matua sent six men on board The Living-wood</td></tr>
+<tr><td><b>2</b></td><td>He oho mai, he rarama i te kona mo noho o te ariki</td><td>They came, they surveyed the land as a home for the king</td></tr>
+<tr><td><b>3</b></td><td>He ki mai Hotu-matua:</td><td>Hotu-matua had said:</td></tr>
+<tr><td><b>4</b></td><td>E ui te kona riva-riva oone mo noho o te ariki</td><td>Look for a beautiful country with sand for the king to live on</td></tr>
+<tr><td><b>5</b></td><td>He oho mai tau nga io era i runga i Te Oraora-miro</td><td>Those six young men came on The Living-wood</td></tr>
+<tr><td><b>6</b></td><td>He tomo a te motu Ki-nga-kope-tutu-vai-a-te-Toanga</td><td>They landed at the island Ki-nga-kope-tutu-vai-a-te-Toanga</td></tr>
+<tr><td><b>7</b></td><td>He rere, he oho mai, he tomo ki Te Pu</td><td>They jumped off, they came on, they landed at Te Pu</td></tr>
+<tr><td><b>8</b></td><td>He iri, he oho, he ea ki Orongo</td><td>They climbed, they came, they reached Orongo</td></tr>
+<tr><td><b>9</b></td><td>He oho mai Orongo, he tuu ki te kona ko Ana-marikuru</td><td>They came on from Orongo, they arrived at the place named Ana-marikuru</td></tr>
+<tr><td><b>10</b></td><td>He tuu, he puke i te uhi</td><td>They stopped, they mounded the soil for yams</td></tr>
+<tr><td><b>11</b></td><td>He oti te puke i te uhi, he uru i te uhi</td><td>[When] the yam mounds were finished, they planted the yams</td></tr>
+<tr><td><b>12</b></td><td>He oti te uru, he oho mai, he rarama</td><td>[When] the planting was finished, they went on to inspect the land</td></tr>
+<tr><td><b>13</b></td><td>He ui ki te rano, he ki:</td><td>They saw the crater, they said:</td></tr>
+<tr><td><b>14</b></td><td>Ko te Poko-uri-a-Haumaka</td><td>It is the Black-pit-of-Haumaka</td></tr>
+<tr><td><b>15</b></td><td>He oho mai, he tuu ki Te Manavai, he tuu ki Hangavaka-o-Tua-poi</td><td>They came on, they arrived at Te Manavai, they arrived at Hangavaka-o-Tuapoi</td></tr>
+<tr><td><b>16</b></td><td>He oho mai ki Oroi, ki Anavaero</td><td>They came on to Oroi, to Anavaero</td></tr>
+<tr><td><b>17</b></td><td>He ui era ki Rungavae, ki Hanga-tetenga</td><td>They looked at Rungavae, at Hanga-tetenga</td></tr>
+<tr><td><b>18</b></td><td>He oho era a ono nga io ki Hanga-ikiri, ki Vai-moai, ki Hanga-mai-hiku, ki Atama</td><td>Those six young men came on to Hanga-ikiri, to Vai-moai, to Hanga-mai-hiku, to Atama</td></tr>
+<tr><td><b>19</b></td><td>He ui Atama, he ki:</td><td>They looked at Atama [and] said:</td></tr>
+<tr><td><b>20</b></td><td>He niuhi tapa kai i motu Motero-hiva</td><td>There are sharks off the sharp point of the island Motero-hiva</td></tr>
+<tr><td><b>21</b></td><td>He oho hakahou ki Hanga-tuhata</td><td>They came on again to Hanga-tuhata</td></tr>
+<tr><td><b>22</b></td><td>He oho hakahou ki Oone-tea</td><td>They came on again to Oone-tea</td></tr>
+<tr><td><b>23</b></td><td>He ki:</td><td>They observed,</td></tr>
+<tr><td><b>24</b></td><td>Ira i te kona mo te ariki mo noho</td><td>There is the land for the king to live on</td></tr>
+<tr><td><b>25</b></td><td>He ki mai tetahi nga io era:</td><td>One of those six young men said:</td></tr>
+<tr><td><b>26</b></td><td>"Ina kona rakerake"</td><td>"No, it is a bad land"</td></tr>
+<tr><td><b>27</b></td><td>Matu ki kimi, ki oho"</td><td>Let us search, let us go"</td></tr>
+<tr><td><b>28</b></td><td>He oho ki Anahavea, ki Tonga-riki, ki Hanga-nui, ki Te Hakarava, ki Potu-te-rangi-te-hukingaheru, ki Ana-te-ava-nui, ki ahu Rikiriki, ki Kavakava-kioe, ki Kiriroa, ki Te Haha-o-te-kauae, ki Maunga Parehe, ki Vai-mahaki, ki Kohau-hati, ki Mahatua</td><td>They came to Ana-havea, to Tonga-riki, to Hanga-nui, to Te Hakarava, to Potu-te-rangi-te-hukingaheru, to Ana-te-ava-nui, to the ahu Rikiriki, to Kavakava-kioe, to Kiriroa, to Te Hahao-te-kauae, to Mount Parehe, to Vai-mahaki, to Kohau-hati, to Mahatua,</td></tr>
+<tr><td><b>29</b></td><td>He ui mai ki te oone o Taharoa</td><td>They saw the sand of Taharoa</td></tr>
+<tr><td><b>30</b></td><td>He ki hakahou:</td><td>One said again:</td></tr>
+<tr><td><b>31</b></td><td>Ira ai te kona mo noho o te ariki</td><td>Here is the land for the king to stay,</td></tr>
+<tr><td><b>32</b></td><td>He ki:</td><td>They said:</td></tr>
+<tr><td><b>33</b></td><td>Kona tae riva</td><td>The land is no good</td></tr>
+<tr><td><b>34</b></td><td>He oho hakahou mai ki Mauku-roa, ki Ngarau-hiva, ki Vai-mangeo, ki Hatu-o-puna, ki Hanga-o-miti, ki Hanga-o-honu, ki Hanga-ko-uri, ki Punapau, ki Puna-reretakea, ki Punga-ahoa, ki Hanga-kihikihi</td><td>They came on again to Mauku-roa, to Ngarau-hiva, to Vai-mangeo, to Hatu-o-puna, to Hanga-o-miti, to Hanga-o-honu, to Hanga-ko-uri, to Punapau, to Puna-rere-takea, to Punga-ahoa, to Hanga-kihikihi</td></tr>
+<tr><td><b>35</b></td><td>He tikea hakahou te oone o Ovahe</td><td>They saw again the sand of Ovahe</td></tr>
+<tr><td><b>36</b></td><td>He ki:</td><td>They said:</td></tr>
+<tr><td><b>37</b></td><td>I te kona mo te ariki</td><td>Here is the country for the king</td></tr>
+<tr><td><b>38</b></td><td>He ki hakahou mai tau tetahi nga io era:</td><td>One of the young men said again:</td></tr>
+<tr><td><b>39</b></td><td>Ina</td><td>No</td></tr>
+<tr><td><b>40</b></td><td>He ui hakahou, he vari, he oho, he tikea Anakena, he ki:</td><td>They looked again, they turned the point [of Kouo], they came, they saw Anakena, they said:</td></tr>
+<tr><td><b>41</b></td><td>Inei te ariki ana noho kona rivariva</td><td>Here the king will live in a fine place</td></tr>
+<tr><td><b>42</b></td><td>He tikea te honu i runga i te oone, he moe roa</td><td>They saw a turtle on the sand, it was asleep</td></tr>
+<tr><td><b>43</b></td><td>He oho mai tau nga io era a ono, he tuu ki tau honu era, he aaru, he pua mai te honu hai kapeu, he mate etahi</td><td>Those six young men came on, they arrived at the turtle, they seized it, the turtle struck with its flipper, one was wounded</td></tr>
+<tr><td><b>44</b></td><td>He tupatupa, he tere atu te honu, he tupatupa mai i tau honu tangata</td><td>They carried, the turtle escaped, they carried a man instead of a turtle</td></tr>
+<tr><td><b>45</b></td><td>He oo ki roto ki te ana, ki Ihu-arero, te ingoa o te ana</td><td>They entered a cave, Ihu-arero is the name of the cave</td></tr>
+<tr><td><b>46</b></td><td>He hakamoe i roto i te ana</td><td>They laid down [the wounded man] in the cave</td></tr>
+<tr><td><b>47</b></td><td>He noho e rima, he tiaki katahi raa, karua raa, katoru raa</td><td>The five stayed, they kept watch one day, two days, three days</td></tr>
+<tr><td><b>48</b></td><td>He ngongorovaa tetahi nga io, he ki:</td><td>One of the young men became bored, he said:</td></tr>
+<tr><td><b>49</b></td><td>Pehe korua ki oho ro tatou ka hakarere atu te mee na?</td><td>How would you that we go on and leave this person?</td></tr>
+<tr><td><b>50</b></td><td>He too mai i te pipihereko;</td><td>They made cairns;</td></tr>
+<tr><td><b>51</b></td><td>he hakatuutuu i te haha o te ana</td><td>they set them up at the mouth of the cave</td></tr>
+<tr><td><b>52</b></td><td>He ki te pipi-hereko, a ririma pipi-hereko:</td><td>They said to the cairns, to the five cairns:</td></tr>
+<tr><td><b>53</b></td><td>"Ana ui mai te kope era, ka rere te korua reo a ririma korua</td><td>"If the young man asks you questions, tell [him] lies you five</td></tr>
+<tr><td><b>54</b></td><td>Ana ui hakahou, mai ai te korua reo ka ki rua no"</td><td>If he asks you questions again, tell [him] only lies"</td></tr>
+<tr><td><b>55</b></td><td>He hakarere, he ea mai, he oho roa avai tau nga io era</td><td>They left him, they came out, they went away these young men</td></tr>
+<tr><td><b>56</b></td><td>He tuu ki Rapanga-rei, a Ira, a Raparenga, a Kuukuu, a Ringiringi, a Tavatava-ahu-atava</td><td>They arrived at Rapanga-rei, Ira, Raparenga, Kuukuu, Ringiringi, Tavatava-ahu-atava</td></tr>
+<tr><td><b>57</b></td><td>He oho, he tuu ki Mataveri</td><td>They went on, they arrived at Mataveri</td></tr>
+<tr><td><b>58</b></td><td>He piri hakahou mai etahi kope pirivaenga no mai</td><td>They met a young man in the middle of their way</td></tr>
+<tr><td><b>59</b></td><td>He rite hakahou e ono</td><td>Again they were six</td></tr>
+<tr><td><b>60</b></td><td>He iri, he tuu ki tau uhi era</td><td>They ascended and arrived at the yams</td></tr>
+<tr><td><b>61</b></td><td>He ku roroa hakahou e te mauku, ku riku ana, ku tupu hakahou ana te mauku</td><td>The grass was high again, it was full of weeds, the grass had grown again</td></tr>
+<tr><td><b>62</b></td><td>He ki hakahou tau nga io era:</td><td>Those young men again said:</td></tr>
+<tr><td><b>63</b></td><td>Kainga kino, kahukahu o hera (he ra)</td><td>Bad land, covered with weeds there [?]</td></tr>
+<tr><td><b>64</b></td><td>He oho, he tuu ki Orongo, he ui ko te vaka o Hotu-matua</td><td>They left, they arrived at Orongo, they saw the canoe of Hotu-matua</td></tr>
+<tr><td><b>65</b></td><td>Erua vaka, o Tuu-ko-ihu te rua</td><td>There were two canoes, the second one was that of Tuu-ko-ihu</td></tr>
+<tr><td><b>66</b></td><td>He ui mai a Hotu-matua:</td><td>Hotu-matua asked:</td></tr>
+<tr><td><b>67</b></td><td>Pehea uta te kainga ena?</td><td>How is the interior of that land?</td></tr>
+<tr><td><b>68</b></td><td>He rangi atu tau nga io era:</td><td>Those young men answered:</td></tr>
+<tr><td><b>69</b></td><td>Kainga kino, kahukahu o he ra, mai te unu, mai te unu, mai te vere, mai te vere</td><td>The land is bad, there are too many weeds [?], if it is cleaned it would be cleaned, if it is weeded, it would be weeded</td></tr>
+<tr><td><b>70</b></td><td>He rangi hakahou mai Hotu-matua:</td><td>Hotu-matua shouted again:</td></tr>
+<tr><td><b>71</b></td><td>Kainga kino hoki;</td><td>It is a bad land;</td></tr>
+<tr><td><b>72</b></td><td>tai papaku, ka rivariva;</td><td>when the tide is low, it is good;</td></tr>
+<tr><td><b>73</b></td><td>tai ua ka okooko</td><td>when the tide is high, it is covered</td></tr>
+<tr><td><b>74</b></td><td>He ki tetahi nga io era:</td><td>One of the young men said:</td></tr>
+<tr><td><b>75</b></td><td>Mo he ra koe i rangi ai kia Hotu-matua oira ka rangi ro mai Hotu-matua i te vananga rakerake mo tatou</td><td>Why did you shout that bad news to Hotu-matua, because of that Hotu-matua will plan something bad for us</td></tr>
+<tr><td><b>76</b></td><td>He oho te vaka o Hotu-matua a te rara mataou, he oho hoki te vaka o Tuu-ko-ihu te rara maui</td><td>The canoe of Hotu-matua went to the left, the canoe of Tuu-ko-ihu went to the right</td></tr>
+<tr><td><b>77</b></td><td>He oho mai te vaka ou, Hotu-matua e</td><td>Your canoe comes, o Hotu-matua</td></tr>
+<tr><td><b>78</b></td><td>He tuu mai ki Vai-mahaki o haho, he ui mai ki te vaka o Tuu-ko-ihu ka tu ki Veronga-te-toremo tupuaki ana mo tomo ki Anakena</td><td>[Hotu-matua] arrived outside of the headland of Vai-mahaki, he saw the canoe of Tuu-ko-ihu arriving at Veronga-te-toremo about to land at Anakena</td></tr>
+<tr><td><b>79</b></td><td>He ki mai te reo o Hotu-matua mai runga mai toona vaka ki te vaka o Tuu-ko-ihu:</td><td>The voice of Hotu-matua cried from his canoe to the boat of Tuu-ko-ihu:</td></tr>
+<tr><td><b>80</b></td><td>Ka hakamau te konekone, ka hakamau te konekone</td><td>Stay your paddles, stay your paddles</td></tr>
+<tr><td><b>81</b></td><td>He oho mai tau vaka era o Hotu-matua, he tomo rae ki Hiramoko</td><td>The canoe of Hotu-matua came on [and] landed first at Hiramoko</td></tr>
+<tr><td><b>82</b></td><td>E tomo ana, he poreko ro ana te poki ko Tuu-ma-heke</td><td>As it was landing, there was born the child Tuu-ma-heke</td></tr>
+<tr><td><b>83</b></td><td>He oho rua mai te vaka o Tuu-ko-ihu, he tomo rua a Hanga-o-hio</td><td>The boat of Tuu-ko-ihu also came on, [and] landed also at Hanga-o-hio</td></tr>
+<tr><td><b>84</b></td><td>He poreko ko Ava-reipua, tamahahine</td><td>There was born Ava-reipua, a girl</td></tr>
+<tr><td><b>85</b></td><td>He oho atu te rongo a Hotu-matua ki a Tuu-ko-ihu mo nanangi o te pito mo hakahiti i te ata o te ariki o Tuu-maheke</td><td>The messenger of Hotu-matua went to Tuu-ko-ihu to have him cut the navel cord and produce a charm for the prince, Tuu-ma-heke</td></tr>
+<tr><td><b>86</b></td><td>He oho mai a Tuu-ko-ihu</td><td>Tuu-ko-ihu came</td></tr>
+<tr><td><b>87</b></td><td>He hakahiti, he oho mai i te ata o te ariki he tuu ki runga ki te ariki ki a Tuu-maheke</td><td>He conducted the ritual and the halo of royalty surmounted the prince, Tuu-ma-heke</td></tr>
+<tr><td><b>88</b></td><td>He hahau i te pito</td><td>He tied the navel cord</td></tr>
+<tr><td><b>89</b></td><td>He oho mai te tangata, he nanangi i te pito</td><td>The man came, he bit off the cord</td></tr>
+<tr><td><b>90</b></td><td>He hoki Tuu-ko-ihu, he hahau i te pito o te ariki tama-hahine ko Ava-reipua</td><td>Tuu-ko-ihu returned, he tied the navel cord of the chiefess, Ava-reipua</td></tr>
+<tr><td><b>91</b></td><td>He nanangi, he oti</td><td>He bit it, he finished</td></tr>
+<tr><td><b>92</b></td><td>He tomo te tangata, he rotu, he noho</td><td>The people landed, they gathered, they stayed</td></tr>
+<tr><td><b>93</b></td><td>He tomo rua te tangata o Hotu-matua, he noho i Hira-moko</td><td>The people of Hotu-matua also landed, [and] stayed at Hira-moko</td></tr>
+<tr><td><b>94</b></td><td>He oho mai irunga i te vaka te tangata, te moa, te kuri, te kekeipu, te paihenga, te huri maika, te mahute, te hauhau, te ti, te toro-miro, te marikuru, te makoi, te naunau, te ipu, te uhi, maika pukapuka, maika korotea, maika hihi, maika onahoa, maika pahu</td><td>There came on the canoe the man, the fowl, the cat, the turtle, the dog, the banana plant, the paper mulberry, the hibiscus, the ti, the toro-miro, the makoi, the sandalwood, the gourd, the yam, pukapuka banana, korotea banana, hihi banana, onahoa banana, pahu banana</td></tr>
+<tr><td><b>95</b></td><td>Ka rau, ka rau te tangata, te mahingo, ku oho ro mai ai ki te kainga i runga i te vaka</td><td>Hundreds and hundreds were the people, the mahingo [?] who came to the land on the canoe</td></tr>
+</table>
+</div>
+﻿<script type="text/javascript">
+            function showHide(element_id) {
+                if (document.getElementById(element_id)) { 
+                    var obj = document.getElementById(element_id); 
+                    if (obj.style.display != "block") { 
+                        obj.style.display = "block";
+                    }
+                    else obj.style.display = "none";
+                }
+                else alert("Элемент с id: " + element_id + " не найден!"); 
+            }   
+        </script>
+</body>
+</html>

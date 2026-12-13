@@ -1,0 +1,151 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" 
+  "http://www.w3.org/TR/html4/strict.dtd"><html>
+<head>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon"/>
+<meta http-equiv="Content-Type" content="text/html; charset='utf-8'" >
+<title>
+Rapa Nui Corpus
+</title>
+<script src="http://code.jquery.com/jquery-latest.js"></script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-30089955-2', 'auto');
+  ga('send', 'pageview');
+</script>
+<style type="text/css">
+.row {cursor:pointer}
+h1 {font-family: Courier New, monospace}
+h3 {font-size:20px; font-family: Georgia, serif}
+h4 {font-family: Georgia, serif}
+p {font-family: Georgia, serif}
+A:link {color: black} 
+A:visited  {text-decoration: none;
+ color: black}
+A:active  {text-decoration: none;
+ color: black}
+A:hover  {text-decoration: none;
+ color: black;
+ cursor:pointer}
+.text{
+border: 2px solid #d2dfed;}
+.text td{
+border: 2px solid #d2dfed;
+}
+table{
+border-collapse: collapse;
+width:100%}
+td{
+padding: 8px;
+text-align: justify;
+font-family: Georgia, serif}
+.block1{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+position: fixed;
+width: 90%;
+height: 10%;
+top:0;
+left:11%;}
+.block2{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+padding-top: 2%;
+position: fixed;
+height:100%;
+width:8%;
+top:0;
+left:0;
+}
+.block3{
+background: white;
+border: solid 1px white;
+position:absolute;
+top:11%;
+height:88%;
+overflow: auto;
+width:89%;
+left:9%;}
+.reference{
+color: #2e8b57;}
+abbr{
+color:red;
+font-weight:bold;}
+.border {
+border: 2px solid;
+}
+}
+</style>
+</head>
+<body>
+<div class='block1'><h1 align="center">Rapa Nui Corpus</h1></div>
+<div class='block2' style="float:left; padding-left: 10px">
+<img src='logo.png' height=50>
+<h3><a href='http://rapanui.polycorpora.org'>Home</a></h3>
+<h3><a href='text'>Texts</a></h3>
+<h3><a href='search1'>Search</a></h3>
+</div><div class='block3' style="padding-left: 10px; padding-right: 10px">
+<p><b><a href='englert2'>List of texts</a> <a href='costumbres08or'>Original</a></b>
+<h3 align='center'>8. He poreko o te poki. <i>Nacimiento de un niño.</i></h3>
+<h4 align='center'>Referido por la señora <a href='autores#VictoriaRapahaŋo'>Victoria Rapahaŋo</a></h4>
+<h4 align='center'>Sebastian Englert 1939 He huru Rapanui, costumbres de la Isla de Pascua // Revista chilena de Historia y Geografía, №86, p. 193-195</h4>
+<table class="text" align='justify'>
+<tr><td><b>1</b></td><td>Ana tu’u kite rima marama te vîe tupu o te poki atariki, he-ká i te umu ra’e o te paeŋa tamaaroa;</td><td>Cuando una mujer llega al quinto mes de su primer embarazo, se hace el curanto “umu ra’e” de la familia del padre;</td></tr>
+<tr><td><b>2</b></td><td>he-ká tako’a te paeŋa tamahaine</td><td>lo hace también la familia de la madre</td></tr>
+<tr><td><b>3</b></td><td>Te umu o te paeŋa tamaaroa mo te paeŋa tamahaine;</td><td>El curanto de la familia del padre es para la familia de la madre;</td></tr>
+<tr><td><b>4</b></td><td>te umu o te paeŋa vahine mo te paeŋa tamaaroa</td><td>el de la familia de la madre es para la del padre</td></tr>
+<tr><td><b>5</b></td><td>Ana ká te umu ra’e, he-tiaŋi i te moa;</td><td>Al hace el “umu ra’e” matan pollos</td></tr>
+<tr><td><b>6</b></td><td>he-to’o-mai i te kokoma o te moa etahi, he-hakate’e, he-haha’o kiroto ki te moa, he-ta’o</td><td>Sacan las tripas de un pollo, las limpian y ponen dentro del pollo para coceslo</td></tr>
+<tr><td><b>7</b></td><td>Ki maoa te umu, he-tari, he-to’omai i te moa kokoma, hema’u ki te hanautama</td><td>Al abrir el curanto, sacan el pollo cocido con tripas y lo llevan donde la mujer en cinta</td></tr>
+<tr><td><b>8</b></td><td>Hekai te hanautama</td><td>Ella lo come</td></tr>
+<tr><td><b>9</b></td><td>Te taki moa he-ma’u ki te matu’a o te hanautama</td><td>Los otros pollos los llevan a los padres de la mujer en cinta</td></tr>
+<tr><td><b>10</b></td><td>Te umu ra’e he-maoa i te popo-haŋa;</td><td>El “umu ra’e” lo abren en la madrugada;</td></tr>
+<tr><td><b>11</b></td><td>he-pu’a-hakaou i te taûeve o nene’i ete kive, o kai e te taka’ure, ete ŋa poki, o mate-ró te poki</td><td>lo tapan otra vez con una capa de hojas que no lo ensucien los ratones, no coman de ahí las moscas, los niños, para que no muera pronto el niño</td></tr>
+<tr><td><b>12</b></td><td>He-topa te poki</td><td>Nace el niño</td></tr>
+<tr><td><b>13</b></td><td>He-ká i te umu topa</td><td>Hacen el “umu topa”</td></tr>
+<tr><td><b>14</b></td><td>He-maoa te umu o te paeŋa tamaaroa ki te paeŋa tamahaine;</td><td>Se abre el “umu” de la familia paterna para la familia materna;</td></tr>
+<tr><td><b>15</b></td><td>he-maoa-mai te umu o te paeŋa tamahahine, he-vaai ki te paeŋa tamaaroa</td><td>se abre el “umu” de la familia materna, lo entregan a la familia materna</td></tr>
+<tr><td><b>16</b></td><td>Ki topa te poki, he-raŋi ki te taŋata hahau pito mo oho-mai mo hahau i te pito</td><td>Al nacer un niño, llaman a un hombre para que venga a amarrar el cordón umbilical</td></tr>
+<tr><td><b>17</b></td><td>He-raŋi tako’a ki te taŋata mo hore o te pito</td><td>Llaman también a un hombre para cortar el cordón umbilical</td></tr>
+<tr><td><b>18</b></td><td>He-vaai te moa etaki, erna Numara ki te taŋata nanaŋi pito</td><td>Un pollo y dos camotes regalan al hombre que corta (con los dientes) el cordón umbilical</td></tr>
+<tr><td><b>19</b></td><td>Te taŋata nanaŋi pito o te poki atariki ina ekó kai i te hare o te matu’a tamahahine;</td><td>El hombre cortador del cordón umbilical del hijo primogénito no puede comer en la casa de la madre;</td></tr>
+<tr><td><b>20</b></td><td>te matu’a tamahahine i na ekó kai i te hare o te taŋata nanaŋi pito</td><td>la madre no puede comer en la casa de ese hombre</td></tr>
+<tr><td><b>21</b></td><td>He-to’o te henua o te pokiete vî’e etahi, he-ma’u, he-hoa kihaho ki te tai</td><td>Una mujer toma la placenta y la lleva para botarla al mar</td></tr>
+<tr><td><b>22</b></td><td>Ana poreko te poki atari’ki tamahahine, he-totohu, toa vî’e era mo ta’e tupu-hakaou o te poki tama’hahine mo ta’e tupu o te poki tamaaroa</td><td>Cuando nace primero una niña, esa mujer pronuncia una maldición para que no vuelva más el embarazo de una niña sino que siga el de un niño</td></tr>
+<tr><td><b>23</b></td><td>He-tupu te rua poki, he-poreko</td><td>Viene el embarazo y nacimiento del segundo hijo</td></tr>
+<tr><td><b>24</b></td><td>He-ká i te umu takapú, he-vaai ki te matu’a o te vî’e</td><td>Ahora hacen el curanto “umu takapú”, lo dan a los padres de la mujer</td></tr>
+<tr><td><b>25</b></td><td>He-ká te umu takapú o te paeŋa tamahahine, he-vaai ki te matu’a o te paeŋa tamaaroa</td><td>Hace también el “umu takapú” la familia de la mujer y lo entregan a la familia del hombre</td></tr>
+<tr><td><b>26</b></td><td>He-to’o-mai i te kaha vai, hekavera i te ma’ea i te ahi</td><td>Toman una calabaza con agua y calientan piedras en el fuego</td></tr>
+<tr><td><b>27</b></td><td>He-hoa i te ma’ea vera kiroto ki te kaha vaimo haka-vera o te vai</td><td>Echan las piedras calientes el agua</td></tr>
+<tr><td><b>28</b></td><td>He-hoa te ma’ea kihaho, he-to’o-mai i te poki, he-hakahopu, he-haka-pakapaka i te poki</td><td>Después botan las piedras, toman al niño, lo bañan y lo secan</td></tr>
+<tr><td><b>29</b></td><td>Heto’o-mai i te ma’uku, he-ihi i te ma’uku, he-ororo</td><td>Toman pasto, lo desmenuzan y los trituran</td></tr>
+<tr><td><b>30</b></td><td>He-to’o-mai he-heriki i te nua kiruŋa ki te ma’uku ororo, he-hakamoe i te poki</td><td>Sacan “nua”, la ponen encima del pasto triturado y acuestan al niño</td></tr>
+</table>
+</div>
+﻿<script type="text/javascript">
+            function showHide(element_id) {
+                if (document.getElementById(element_id)) { 
+                    var obj = document.getElementById(element_id); 
+                    if (obj.style.display != "block") { 
+                        obj.style.display = "block";
+                    }
+                    else obj.style.display = "none";
+                }
+                else alert("Элемент с id: " + element_id + " не найден!"); 
+            }   
+        </script>
+</body>
+</html>

@@ -1,0 +1,136 @@
+{
+  "fetched_at": "2026-12-13T18:37:46Z",
+  "sources": [
+    {
+      "url": "https://rongorongo.top/api/v1/corpus",
+      "path": "rongorongo/rongorongo_top_corpus.json",
+      "status": 200,
+      "bytes": 2863564,
+      "sha256": "9e07ec26317fa917fe03fbd20fc50ee015bb54e65ca4f996aba9c174d0f12113"
+    },
+    {
+      "url": "https://rongorongo.top/api/v1/glyphs",
+      "path": "rongorongo/rongorongo_top_glyphs.json",
+      "status": 200,
+      "bytes": 154793,
+      "sha256": "43dd99dd5ee1adb02e34ce60a367ddbb975815d057bf62eecbcc66cd5fae98fd"
+    },
+    {
+      "url": "https://rongorongo.top/api/v1/ligatures",
+      "path": "rongorongo/rongorongo_top_ligatures.json",
+      "status": 200,
+      "bytes": 355833,
+      "sha256": "4ce5e045b13fdbe92833f8c91f31d94f514524bbdca48344af3521299fd633b8"
+    },
+    {
+      "url": "https://rongorongo.top/api/v1/tablets",
+      "path": "rongorongo/rongorongo_top_tablets.json",
+      "status": 200,
+      "bytes": 8368,
+      "sha256": "d684c9554766b5c50d415319f6518699cd8e0b305172ac7d9857f9a0198a0551"
+    },
+    {
+      "url": "http://kohaumotu.org/Rongorongo/xml/index.html",
+      "path": "rongorongo/kohaumotu_xml_index.html",
+      "status": 200,
+      "bytes": 4570,
+      "sha256": "19bfa9a1af056a79deb378d52d501899cd370de9dc94559dbe343133f4ec4090"
+    },
+    {
+      "url": "http://kohaumotu.org/Rongorongo/xml/corpus.xml",
+      "path": "rongorongo/kohaumotu_corpus.xml",
+      "status": 200,
+      "bytes": 5574003,
+      "sha256": "4aee2361a367fbed5ffba0b77c50e0ef3c055a35ee2499f66a757a903e61e627"
+    },
+    {
+      "url": "http://kohaumotu.org/Rongorongo/xml/A.xml",
+      "path": "rongorongo/kohaumotu_A.xml",
+      "status": 200,
+      "bytes": 662737,
+      "sha256": "c6a3c7c3ca758b72c49f9a7344edc489c15bb028294cf321e7e65268d31ad888"
+    },
+    {
+      "url": "https://rapanui.polycorpora.org/text",
+      "path": "rapanui/polycorpora_index.html",
+      "error": "HTTPSConnectionPool(host='rapanui.polycorpora.org', port=443): Max retries exceeded with url: /text (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)')))"
+    },
+    {
+      "url": "http://kohaumotu.org/Rongorongo/Dictionary/index.html",
+      "path": "rapanui/kohaumotu_dict_index.html",
+      "status": 200,
+      "bytes": 6115,
+      "sha256": "f5a2f8ce4046ca6c20f2fd2099cb61d3ced5671bb06c9d2a72ac0283fb4e41d8"
+    },
+    {
+      "url": "https://www.gutenberg.org/cache/epub/48836/pg48836.txt",
+      "path": "polynesian/gutenberg_maori_check.txt",
+      "status": 200,
+      "bytes": 207164,
+      "sha256": "6632cf6c70085952c638cd45135fd4eb25c6ccf5e8360c0b11daffb78d8a9083"
+    },
+    {
+      "url": "https://ty.wikipedia.org/w/api.php?action=query&generator=allpages&gapnamespace=0&gapfrom=A&gaplimit=50&prop=extracts&explaintext=1&exlimit=20&format=json",
+      "path": "polynesian/wiki_tahitian_batch1.json",
+      "status": 200,
+      "bytes": 2912,
+      "sha256": "e20b12d149ac080d1718074d695e45576711ad5f0dc2d74a74f977612a103ee6"
+    },
+    {
+      "url": "https://ty.wikipedia.org/w/api.php?action=query&generator=allpages&gapnamespace=0&gapfrom=K&gaplimit=50&prop=extracts&explaintext=1&exlimit=20&format=json",
+      "path": "polynesian/wiki_tahitian_batch2.json",
+      "status": 200,
+      "bytes": 2906,
+      "sha256": "80307fcf6f51654d9a634f2309e334a226f0b977f9da5ed038c92b2da6dce265"
+    },
+    {
+      "url": "https://ty.wikipedia.org/w/api.php?action=query&generator=allpages&gapnamespace=0&gapfrom=T&gaplimit=50&prop=extracts&explaintext=1&exlimit=20&format=json",
+      "path": "polynesian/wiki_tahitian_batch3.json",
+      "status": 200,
+      "bytes": 2978,
+      "sha256": "6ea17fafc7caad7eacb7d5aa9c16454e0e921d01bd624f60723e47292bf15425"
+    },
+    {
+      "url": "https://haw.wikipedia.org/w/api.php?action=query&generator=allpages&gapnamespace=0&gapfrom=A&gaplimit=50&prop=extracts&explaintext=1&exlimit=20&format=json",
+      "path": "polynesian/wiki_hawaiian_batch1.json",
+      "status": 200,
+      "bytes": 3666,
+      "sha256": "3a7d8d8dc49c1c705c71791411a0555c39dbf7d88e308d48a1811a0b56b8f77c"
+    },
+    {
+      "url": "https://haw.wikipedia.org/w/api.php?action=query&generator=allpages&gapnamespace=0&gapfrom=K&gaplimit=50&prop=extracts&explaintext=1&exlimit=20&format=json",
+      "path": "polynesian/wiki_hawaiian_batch2.json",
+      "status": 200,
+      "bytes": 5860,
+      "sha256": "9a5caf900352fb4f37218841bd30fddcfce65ee1b73468bf664eefff4283a398"
+    },
+    {
+      "url": "https://haw.wikipedia.org/w/api.php?action=query&generator=allpages&gapnamespace=0&gapfrom=T&gaplimit=50&prop=extracts&explaintext=1&exlimit=20&format=json",
+      "path": "polynesian/wiki_hawaiian_batch3.json",
+      "status": 200,
+      "bytes": 3138,
+      "sha256": "d274f98dd1a1724739dbea1c7b917195d10a288abb982adec5bb5962d14b1482"
+    },
+    {
+      "url": "https://mi.wikipedia.org/w/api.php?action=query&generator=allpages&gapnamespace=0&gapfrom=A&gaplimit=50&prop=extracts&explaintext=1&exlimit=20&format=json",
+      "path": "polynesian/wiki_maori_batch1.json",
+      "status": 200,
+      "bytes": 3355,
+      "sha256": "16f40f8a568ff228ea540b4a862da7c774d4b5b1cb63e3f1a12d07a86a093f19"
+    },
+    {
+      "url": "https://mi.wikipedia.org/w/api.php?action=query&generator=allpages&gapnamespace=0&gapfrom=K&gaplimit=50&prop=extracts&explaintext=1&exlimit=20&format=json",
+      "path": "polynesian/wiki_maori_batch2.json",
+      "status": 200,
+      "bytes": 2715,
+      "sha256": "62ef9ee6f5c9810978034df875684d1052002fa17bde8ade1f9cb5c4b4bc544f"
+    },
+    {
+      "url": "https://mi.wikipedia.org/w/api.php?action=query&generator=allpages&gapnamespace=0&gapfrom=T&gaplimit=50&prop=extracts&explaintext=1&exlimit=20&format=json",
+      "path": "polynesian/wiki_maori_batch3.json",
+      "status": 200,
+      "bytes": 2672,
+      "sha256": "45f33e2b78fb9598ce3c6494acb25427aee32b5e8fcd8b3d282d2d9b370202a5"
+    }
+  ]
+}

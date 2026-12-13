@@ -1,0 +1,195 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" 
+  "http://www.w3.org/TR/html4/strict.dtd"><html>
+<head>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon"/>
+<meta http-equiv="Content-Type" content="text/html; charset='utf-8'" >
+<title>
+Rapa Nui Corpus
+</title>
+<script src="http://code.jquery.com/jquery-latest.js"></script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-30089955-2', 'auto');
+  ga('send', 'pageview');
+</script>
+<style type="text/css">
+.row {cursor:pointer}
+h1 {font-family: Courier New, monospace}
+h3 {font-size:20px; font-family: Georgia, serif}
+h4 {font-family: Georgia, serif}
+p {font-family: Georgia, serif}
+A:link {color: black} 
+A:visited  {text-decoration: none;
+ color: black}
+A:active  {text-decoration: none;
+ color: black}
+A:hover  {text-decoration: none;
+ color: black;
+ cursor:pointer}
+.text{
+border: 2px solid #d2dfed;}
+.text td{
+border: 2px solid #d2dfed;
+}
+table{
+border-collapse: collapse;
+width:100%}
+td{
+padding: 8px;
+text-align: justify;
+font-family: Georgia, serif}
+.block1{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+position: fixed;
+width: 90%;
+height: 10%;
+top:0;
+left:11%;}
+.block2{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+padding-top: 2%;
+position: fixed;
+height:100%;
+width:8%;
+top:0;
+left:0;
+}
+.block3{
+background: white;
+border: solid 1px white;
+position:absolute;
+top:11%;
+height:88%;
+overflow: auto;
+width:89%;
+left:9%;}
+.reference{
+color: #2e8b57;}
+abbr{
+color:red;
+font-weight:bold;}
+.border {
+border: 2px solid;
+}
+}
+</style>
+</head>
+<body>
+<div class='block1'><h1 align="center">Rapa Nui Corpus</h1></div>
+<div class='block2' style="float:left; padding-left: 10px">
+<img src='logo.png' height=50>
+<h3><a href='http://rapanui.polycorpora.org'>Home</a></h3>
+<h3><a href='text'>Texts</a></h3>
+<h3><a href='search1'>Search</a></h3>
+</div><div class='block3' style="padding-left: 10px; padding-right: 10px">
+<p><b><a href='englert1'>List of texts</a></b>
+<h3 align='center'>VIII. Ultimos trabajos y Muerte de Hotu Matu'a</h3>
+<h4 align='center'>Referido por <a href='autores#AtruroTeao'>Arturo Teao</a></h4>
+<h4 align='center'>Sebastian Englert 1939 Tradiciones de la Isla de Pascua. Universidad de Chile, p. 53-56</h4>
+<table class="text" align='justify'>
+<tr><td><b>1</b></td><td>He-noho te Ariki tamaaroa Ko Hotu Matu’a i Akahaŋa, ananake te mahiŋo e-aŋa i te vai</td><td>El rey Hotu Matu’a se quedó en Akahaŋa <abbr title="En la costa sur-este, entre Vaihú y Hanga Tetenga">(1)</abbr> con toda su gente para hacer pozos de agua <abbr title="Lit.: para hacer un trabajo (i.e. de excavaciones) de agua">(2)</abbr></td></tr>
+<tr><td><b>2</b></td><td>Te poki ra’e a Hotu Matu’a Ko Tu’u Maheke, te rua poki Ko Miru te Matanui, te toru poki Ko Tu’u te Matanui, te há poki Ko Hotu Iti te Mataiti</td><td>El primer hijo de Hotu Matu’a es Tu’u Maheke, el segundo hijo Miru te Matanui, el tercer hijo Tu’u te Matanui, el cuarto hijo Hotu Iti te Mataiti</td></tr>
+<tr><td><b>3</b></td><td>Ku-korohua-á te Ariki, he-iri ki te rano, he-noho i te rano</td><td>Al haber envejecido, se fué él rey arriba al volcán y quedó allí</td></tr>
+<tr><td><b>4</b></td><td>Te iŋoa o te hare “Ko Te Vare Te Reiŋataki”</td><td>El nombre de la casa era “Ko Te Vare Te Reigataki”</td></tr>
+<tr><td><b>5</b></td><td>He-to’o-mai i te ma’ea hahati, he-hono i te ma’ea hahati, he-kî te Ariki:</td><td>Tomó una piedra que estaba quebrada y compuso la piedra, diciendo:</td></tr>
+<tr><td><b>6</b></td><td>“Ko te ma’ea hono a Hotu Matu’a”</td><td>“La piedra compuesta de Hotu Matu’a” <abbr title="Muestran todavía cerca del Rano Kau esas piedras, puestas una encima de otra">(3)</abbr></td></tr>
+<tr><td><b>7</b></td><td>Aŋa maúŋa</td><td>Era su último trabajo</td></tr>
+<tr><td><b>8</b></td><td>He-mamae te Ariki</td><td>Enfermó el rey</td></tr>
+<tr><td><b>9</b></td><td>He-oho-mai te mahiŋo, ka-rau, ka-rau, ka-piere, ka-piere</td><td>Toda su gente vino (a la casa de él), centenares y miles de personas</td></tr>
+<tr><td><b>10</b></td><td>He-kî te Ariki ki taana ŋa poki:</td><td>El rey dijo a sus hijos:</td></tr>
+<tr><td><b>11</b></td><td>“Ka-oho-mai korua ananake, he-mate au”</td><td>“Venid vosotros todos aquí, yo voy a morir”</td></tr>
+<tr><td><b>12</b></td><td>He-oho-mai te ŋa poki, he-tu’u ki a Hotu Matu’a, he-aroha</td><td>Vinieron los hijos, llegaron donde Hotu Matu’a y lo saludaron</td></tr>
+<tr><td><b>13</b></td><td>He-kî te Ariki:</td><td>El rey preguntó:</td></tr>
+<tr><td><b>14</b></td><td>“Koai koe?”</td><td>“¿Quién eres tú?”</td></tr>
+<tr><td><b>15</b></td><td>He-kî te poki atariki:</td><td>Contestó el hijo mayor:</td></tr>
+<tr><td><b>16</b></td><td>“Koau nei, Ko Tu’u Maheke”</td><td>“Soy yo, Tu’u Maheke”</td></tr>
+<tr><td><b>17</b></td><td>He-kî te Ariki:</td><td>Dijo el rey:</td></tr>
+<tr><td><b>18</b></td><td>“Ina koe ekó rava’a, e te atariki ê!</td><td>“¡Que tengas buena suerte <abbr title="Ina koe ekó rava’a! (sc. te me’e rakarake). ¡No tengas mala suerte, calamidad! Es la fórmula abreviada para desear buena suerte o felicidad.">(4)</abbr>, oh hijo mayor!</td></tr>
+<tr><td><b>19</b></td><td>One nui i Anakena, i toou kaíŋa, koúra nui i to’ou kaíŋa”</td><td>Mucha es la arena en Anakena, en tu tierra, muchos los insectos en tu tierra” <abbr title="El sentido de estas palabras es, sin duda: numerosa como los granos de arena en Anakena, como los insectos, sea tu descendencia">(5)</abbr></td></tr>
+<tr><td><b>20</b></td><td>He-ea te poki atariki kihaho, he-uru te rua poki, Ko Miru te Matanui, he-aroha</td><td>Salió el hijo mayor y entró el segundo hijo, Miru te Matanui, a saludarlo</td></tr>
+<tr><td><b>21</b></td><td>He-kî te Ariki:</td><td>El rey le dijo:</td></tr>
+<tr><td><b>22</b></td><td>“Ina koe ekó rava’a, mo ro’ou o toou mahiŋo”</td><td>“¡Que tengas buena suerte para que cuides tu gente!”</td></tr>
+<tr><td><b>23</b></td><td>He-ea kihaho te rua poki</td><td>Salió el segundo hijo</td></tr>
+<tr><td><b>24</b></td><td>He-uru te tora poki, Ko Tu’u te Matanui, he-aroha</td><td>Entró el tercer hijo, Tu’u te Matanui y saludó</td></tr>
+<tr><td><b>25</b></td><td>He-kî te Ariki:</td><td>El rey le dijo:</td></tr>
+<tr><td><b>26</b></td><td>“Koai koe?”</td><td>“¿Quién eres tu?"</td></tr>
+<tr><td><b>27</b></td><td>He-kî:</td><td>Contestó el hijo:</td></tr>
+<tr><td><b>28</b></td><td>“Koau nei, Ko Tu’u te Matanui a Hotu Matu’a”</td><td>“Soy yo, Tu’u te Matanui, hijo de Hotu Matu’a”</td></tr>
+<tr><td><b>29</b></td><td>He-kî-mai te Ariki:</td><td>Le dijo el rey:</td></tr>
+<tr><td><b>30</b></td><td>“Ina koe ekó rava’a, kikiri nui i Haŋa Tepau, pipi nui i Te Hue”</td><td>“Que tengas buena suerte, muchas piedras hay en Haŋa Tepau, muchos caracoles en Te Hue” <abbr title="Las muchas piedras (chinitas) y caracoles son símbolo de la numerosa descendencia que desea H. Matu’a a su hijo Tu’u te Matanui, establecido en la región de Hanga Tepau que es la costa de Vinapú">(6)</abbr></td></tr>
+<tr><td><b>31</b></td><td>He-ea te poki</td><td>Salió el hijo</td></tr>
+<tr><td><b>32</b></td><td>He-uru te haŋupotu Ko Hotu Iti te Mataiti, he-aroha</td><td>Entró el hijo menor Hotu Iti te Mataiti y lo saludó</td></tr>
+<tr><td><b>33</b></td><td>He-ûi-mai te Ariki:</td><td>Preguntó el rey:</td></tr>
+<tr><td><b>34</b></td><td>“Koai koe?”</td><td>“¿Quién eres tú?”</td></tr>
+<tr><td><b>35</b></td><td>He-kî-atu:</td><td>Le dijo:</td></tr>
+<tr><td><b>36</b></td><td>“Koau, Ko Hotu Iti te Mataiti a Hotu Matu’a”</td><td>“Soy yo, Hotu Iti te Mataiti, hijo de Hotu Matu’a”</td></tr>
+<tr><td><b>37</b></td><td>He-teki, he-hoŋi i te kukumu, ararua paíŋa</td><td>El rey lo abrazó y le dió un beso sobre las mejillas, a ambos lados</td></tr>
+<tr><td><b>38</b></td><td>He-aŋiaŋi e te Ariki poki rivariva, poki hiohio</td><td>Pues el rey sabia que era hijo bueno, hijo fuerte</td></tr>
+<tr><td><b>39</b></td><td>He-kî te Ariki:</td><td>Le dijo:</td></tr>
+<tr><td><b>40</b></td><td>“Ina koe ekó rava’a e Hotu Iti ê, e te Mataiti a Hotu Matu’a ê!</td><td>“¡Que tengas buena suerte, Mataiti, hijo de Hotu Matu'a!</td></tr>
+<tr><td><b>41</b></td><td>He niuhi tapaka’i i Motu Toremo Hiva i to’u kaíŋa”</td><td>Los niuhi se encuentran en Motu Toremo en el Continente, en tu tierra” <abbr title="Niuhi es, según la explicación de los nativos “un pez muy bravo”; tapaka’i, palabra de significado desconocido. H. Matu’a compara a su hijo menor al niuhi, por la valentía. Toremo es un islote en Hiva. Según este islote denominaron un cabo tras del Poike">(7)</abbr></td></tr>
+<tr><td><b>42</b></td><td>He-kî te Ariki:</td><td>Dijo el rey (a sus hijos):</td></tr>
+<tr><td><b>43</b></td><td>“Ka-nonoho-mai korua taaku ŋa poki, i tooku puoko, i tooku va’e, i te kaokao”</td><td>“Quedaos aquí mis hijos, al lado de mi cabeza, de mis pies y de mi costado”</td></tr>
+<tr><td><b>44</b></td><td>He-nonoho</td><td>Se quedaron</td></tr>
+<tr><td><b>45</b></td><td>He-kî te Ariki ki taana maaŋa hâŋai, maaŋa tamaaroa:</td><td>Entonces dijo el rey a su hijo adoptivo:</td></tr>
+<tr><td><b>46</b></td><td>“Ka-oho koe ki Huareva ki te vai mouŋa maaku mo unu</td><td>“¡Vete a Huareva <abbr title="Lugar entre Vaihú y Akahanga donde el rey habría hecho excavaciones para obtener agua de pozo">(8)</abbr> a buscar la última agua para mi, para tomar!</td></tr>
+<tr><td><b>47</b></td><td>Ana unu au i te vai era, he-mate au”</td><td>Cuando yo tome esa agua, moriré”</td></tr>
+<tr><td><b>48</b></td><td>He-oho, he-to’o i te vai, he-uutu i te vai, he-ma’u, he-oho kiroto ki te hare, he-hakarere i te vai</td><td>Fué el niño, sacó agua, la llevó y fué a la casa a dejarla adentro</td></tr>
+<tr><td><b>49</b></td><td>He-kî te Ariki O’Hotu Matu’a:</td><td>Entonces dijo el rey Hotu Matu’a:</td></tr>
+<tr><td><b>50</b></td><td>“Ka-hakaúnu-mai!”</td><td>“¡Dadme de beber!”</td></tr>
+<tr><td><b>51</b></td><td>I hakaunu-era, he-horo i te vai kiroto ki te manava</td><td>Cuando le dieron de beber, tragó el agua</td></tr>
+<tr><td><b>52</b></td><td>He-kî-hakaou te Ariki:</td><td>y dijo nuevamente:</td></tr>
+<tr><td><b>53</b></td><td>“Ka-hakaroŋo-mai tokorua tariŋa ki taaku vanaŋa mouŋa;</td><td>“¡Que escuchen vuestros oídos a mis últimas palabras!</td></tr>
+<tr><td><b>54</b></td><td>he-raŋi au ki Hiva, ki te kaíŋa, ki te Ariki”</td><td>Yo grito ahora hacia el Continente, nuestra tierra, al rey (de allá)”</td></tr>
+<tr><td><b>55</b></td><td>He-kî te ŋa poki ki te mahiŋo ananake</td><td>Los hijos dijeron esto a toda la gente <abbr title="Que H. Matu’a iba a gritar hasta el Continente">(9)</abbr></td></tr>
+<tr><td><b>56</b></td><td>He-raŋi te Ariki ki Hiva:</td><td>El rey gritó hacia el Continente:</td></tr>
+<tr><td><b>57</b></td><td>“E Kuihi, e Kuaha!</td><td>“E Kuihi e Kuaha! <abbr title="No se sabe lo que es Kuihi y Kuaha; posiblemente son espíritus, ¿o, serán nombres del rey en el Continente en Maori?">(10)</abbr></td></tr>
+<tr><td><b>58</b></td><td>Ka-hakao’oa-itiiti-mai koe i te reo o te moa o Ariaŋe!”</td><td>¡Haz cantar un poco el gallo de Ariaŋe!" <abbr title="Ariange será un lugar en Maori; o podría ser este el nombre del Ariki">(11)</abbr></td></tr>
+<tr><td><b>59</b></td><td>He-o’oa-mai te moa, mai Hiva, ka-tu’u-ró-mai te reo o te moa ki te kaíŋa nei:Cantó el gallo, desde el Continente, llegando su voz hasta esta isla:</td></tr>
+<tr><td><b>60</b></td><td>“o’oa take heuheu”“o'oa take heuheu” <abbr title="Asi el quiquiriquí del gallo cuyo cantar se oyó desde el Continente">(12)</abbr></td></tr>
+<tr><td><b>61</b></td><td>He-mate te ArikiMurió el rey</td></tr>
+<tr><td><b>62</b></td><td>Vânaga mouŋa o te Ariki O’Hotu Matu’aEstas eran las últimas palabras del rey Hotu Matu’a</td></tr>
+</table>
+<p>(1) En la costa sur-este, entre Vaihú y Hanga Tetenga.</p>
+<p>(2) Lit.: para hacer un trabajo (i.e. de excavaciones) de agua.</p>
+<p>(3) Muestran todavía cerca del Rano Kau esas piedras, puestas una encima de otra.</p>
+<p>(4) Ina koe ekó rava’a! (sc. te me’e rakarake). ¡No tengas mala suerte, calamidad! Es la fórmula abreviada para desear buena suerte o felicidad.</p>
+<p>(5) El sentido de estas palabras es, sin duda: numerosa como los granos de arena en Anakena, como los insectos, sea tu descendencia.</p>
+<p>(6) Las muchas piedras (chinitas) y caracoles son símbolo de la numerosa descendencia que desea H. Matu’a a su hijo Tu’u te Matanui, establecido en la región de Hanga Tepau que es la costa de Vinapú.</p>
+<p>(7) Niuhi es, según la explicación de los nativos “un pez muy bravo”; tapaka’i, palabra de significado desconocido. H. Matu’a compara a su hijo menor al niuhi, por la valentía. Toremo es un islote en Hiva. Según este islote denominaron un cabo tras del Poike.</p>
+<p>(8) Lugar entre Vaihú y Akahanga donde el rey habría hecho excavaciones para obtener agua de pozo.</p>
+<p>(9) Que H. Matu’a iba a gritar hasta el Continente.</p>
+<p>(10) No se sabe lo que es Kuihi y Kuaha; posiblemente son espíritus, ¿o, serán nombres del rey en el Continente en Maori?</p>
+<p>(11) Ariange será un lugar en Maori; o podría ser este el nombre del Ariki.</p>
+<p>(12) Asi el quiquiriquí del gallo cuyo cantar se oyó desde el Continente.</p>
+</div>
+﻿<script type="text/javascript">
+            function showHide(element_id) {
+                if (document.getElementById(element_id)) { 
+                    var obj = document.getElementById(element_id); 
+                    if (obj.style.display != "block") { 
+                        obj.style.display = "block";
+                    }
+                    else obj.style.display = "none";
+                }
+                else alert("Элемент с id: " + element_id + " не найден!"); 
+            }   
+        </script>
+</body>
+</html>

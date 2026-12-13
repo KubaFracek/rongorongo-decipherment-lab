@@ -1,0 +1,153 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" 
+  "http://www.w3.org/TR/html4/strict.dtd"><html>
+<head>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon"/>
+<meta http-equiv="Content-Type" content="text/html; charset='utf-8'" >
+<title>
+Rapa Nui Corpus
+</title>
+<script src="http://code.jquery.com/jquery-latest.js"></script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-30089955-2', 'auto');
+  ga('send', 'pageview');
+</script>
+<style type="text/css">
+.row {cursor:pointer}
+h1 {font-family: Courier New, monospace}
+h3 {font-size:20px; font-family: Georgia, serif}
+h4 {font-family: Georgia, serif}
+p {font-family: Georgia, serif}
+A:link {color: black} 
+A:visited  {text-decoration: none;
+ color: black}
+A:active  {text-decoration: none;
+ color: black}
+A:hover  {text-decoration: none;
+ color: black;
+ cursor:pointer}
+.text{
+border: 2px solid #d2dfed;}
+.text td{
+border: 2px solid #d2dfed;
+}
+table{
+border-collapse: collapse;
+width:100%}
+td{
+padding: 8px;
+text-align: justify;
+font-family: Georgia, serif}
+.block1{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+position: fixed;
+width: 90%;
+height: 10%;
+top:0;
+left:11%;}
+.block2{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+padding-top: 2%;
+position: fixed;
+height:100%;
+width:8%;
+top:0;
+left:0;
+}
+.block3{
+background: white;
+border: solid 1px white;
+position:absolute;
+top:11%;
+height:88%;
+overflow: auto;
+width:89%;
+left:9%;}
+.reference{
+color: #2e8b57;}
+abbr{
+color:red;
+font-weight:bold;}
+.border {
+border: 2px solid;
+}
+}
+</style>
+</head>
+<body>
+<div class='block1'><h1 align="center">Rapa Nui Corpus</h1></div>
+<div class='block2' style="float:left; padding-left: 10px">
+<img src='logo.png' height=50>
+<h3><a href='http://rapanui.polycorpora.org'>Home</a></h3>
+<h3><a href='text'>Texts</a></h3>
+<h3><a href='search1'>Search</a></h3>
+</div><div class='block3' style="padding-left: 10px; padding-right: 10px">
+<p><b><a href='englert2'>List of texts</a> <a href='costumbres40or'>Original</a></b>
+<h3 align='center'>40. He ivi-matu’a ŋavovo Aruaru Varua. <i>La bruja ŋavovo Aruaru Varua <abbr title="ŋavovo Aruaru Varua era tía bisabuela de Juan Tepano">(1)</abbr>.</i></h3>
+<h4 align='center'>Referido por <a href='autores#JuanTepano'>Juan Tepano</a></h4>
+<h4 align='center'>Sebastian Englert 1939 He huru Rapanui, costumbres de la Isla de Pascua // Revista chilena de Historia y Geografía, №87, p. 216-217</h4>
+<table class="text" align='justify'>
+<tr><td><b>1</b></td><td>Ana moe te taŋata pâpaku iroto i te hare, he-oho-mai te ivi-atua ŋavovo Araaru Varua</td><td>Cuando yace un hombre gravemente enfermo en la casa, viene la bruja ŋavovo Aruaru Varua</td></tr>
+<tr><td><b>2</b></td><td>He-û’i i te mama’e, he-tikea i te mama’e oruŋa o te hakari;</td><td>Ella ve al enfermo y le examina el cuerpo;</td></tr>
+<tr><td><b>3</b></td><td>ta’e he mama’e, he-hahati, e te varua</td><td>no es enfermedad, está quebrantada el alma</td></tr>
+<tr><td><b>4</b></td><td>He-kî te ivi-atua ki te poki, ki te vî’e:</td><td>La bruja dice a los niños <abbr title="A los hijos del enfermo">(2)</abbr> y a la mujer:</td></tr>
+<tr><td><b>5</b></td><td>“Ta’e he mama’e te me’e-nei, he-akuaku</td><td>“Esto no es enfermedad, es el diablo <abbr title="Que ha hecho mal al enfermo">(3)</abbr></td></tr>
+<tr><td><b>6</b></td><td>Anirá au ka-haki-mai i te ahiahi, e-to’o-mai te kupeŋa, e-pu’a kiruŋa ki te hare;</td><td>En la tarde voy a volver acá, voy a traer la red <abbr title="Kupeŋa = red en forma de un gran canasto">(4)</abbr>, y pondré encima de la casa;</td></tr>
+<tr><td><b>7</b></td><td>ananake te kona ana viri haikupeŋa ka-hiohio-ró, ai korua kaea-ró kihaho;</td><td>cuando envuelva bien toda la casa con la red, vosotros saldréis para fuera;</td></tr>
+<tr><td><b>8</b></td><td>ihaho korua ana noho, ka-hakarere-nó i te mama’e iroto i te hare</td><td>estando afuera dejaréis al enfermo solo dentro de la casa</td></tr>
+<tr><td><b>9</b></td><td>E-to’o mai korua i te hukahuka mo ni’o, mo tunu i te akuaku, ana ravaa e-au”</td><td>Tomaréis leña para hacer un buen fuego y quemar al diablo cuando yo lo pille”</td></tr>
+<tr><td><b>10</b></td><td>He-hoki te ivi-atua ki too-na hare, he-noho, he-hakaahiahi</td><td>La bruja vuelve a su casa y queda ahí esperando hasta la tarde</td></tr>
+<tr><td><b>11</b></td><td>I te ahiahi ata he-hoki-mai, he-uru kiroto ki te hare te ivi-atua</td><td>Al oscurecerse ella viene otra vez y entra eñ la casa <abbr title="Después de haber puesto el “kupeŋa” encima">(5)</abbr></td></tr>
+<tr><td><b>12</b></td><td>Ekó hini te nohoŋa, he-û’i-atu, he-tata-mai te akuaku, he-uru-mai te akuaku ki te mama’e;</td><td>No tarda mucho en ver al diablo que se acerca y entra donde el enfermo,</td></tr>
+<tr><td><b>13</b></td><td>he-teki-atu te ivi-atua, he-aaru hiohio, he-neke te eve a te haha, he-raŋi te reo ahao:</td><td>la bruja lo acecha, lo agarra fuertemente y reculando hacia la puerta grita hacia fuera:</td></tr>
+<tr><td><b>14</b></td><td>“E-haho-ê, ka-tutu te ahi, e-hororou te ahi ka-ni’o rakerake!”</td><td>“¡Aló, gente de afuera, encended bien el fuego, ligero, ligero, hasta que arda bien!”</td></tr>
+<tr><td><b>15</b></td><td>Ku-hiohio-ana e-aaru-era te ivi-atua i toona rima;</td><td>La bruja tiene agarrado con mano firme al diablo <abbr title="La construcción de la frase en el texto rapanui es esta: “Está firme (firmemente cogido) ése a quien agarró la bruja con sus manos”">(1)</abbr>;</td></tr>
+<tr><td><b>16</b></td><td>he-hetu te ahi;</td><td>se hace ascua la fogata;</td></tr>
+<tr><td><b>17</b></td><td>he-ma’u, he-hakauru kiroto ki te ahi</td><td>ella lo lleva (al diablo) y lo pone en medio del fuego</td></tr>
+<tr><td><b>18</b></td><td>He-aûaû te reo o te aku-aku, he-taŋi</td><td>El diablo lanza gritos de dolor y llora</td></tr>
+<tr><td><b>19</b></td><td>He-pu’a ananake te taŋata i te ahi kiruŋa ki te akuaku;</td><td>Toda la gente echa fuego <abbr title="Echa la ascua">(2)</abbr> sobre el diablo;</td></tr>
+<tr><td><b>20</b></td><td>ai te ivi-atua e-pu’a-rua-mai-era te rima ki te taŋata</td><td>la bruja ayuda a la gente echando también (ascua) con sus manos <abbr title="Lit.: echa también las manos a los hombres; echar manos, ayudar">(3)</abbr></td></tr>
+<tr><td><b>21</b></td><td>Ana mate, he-mate</td><td>El diablo se muere <abbr title="Lit.: traducido: cuando muere (el diablo), se muere; o sea: al morir, se queda muerto">(4)</abbr></td></tr>
+<tr><td><b>22</b></td><td>He-hakarere</td><td>Lo dejan</td></tr>
+<tr><td><b>23</b></td><td>He-riva te taŋata mama’e</td><td>Se mejora el hombre enfermo</td></tr>
+</table>
+<p>(1) ŋavovo Aruaru Varua era tía bisabuela de Juan Tepano.</p>
+<p>(2) A los hijos del enfermo.</p>
+<p>(3) Que ha hecho mal al enfermo.</p>
+<p>(4) Kupeŋa = red en forma de un gran canasto.</p>
+<p>(5) Después de haber puesto el “kupeŋa” encima.</p>
+<p>(1) La construcción de la frase en el texto rapanui es esta: “Está firme (firmemente cogido) ése a quien agarró la bruja con sus manos”.</p>
+<p>(2) Echa la ascua.</p>
+<p>(3) Lit.: echa también las manos a los hombres; echar manos, ayudar.</p>
+<p>(4) Lit.: traducido: cuando muere (el diablo), se muere; o sea: al morir, se queda muerto.</p>
+</div>
+﻿<script type="text/javascript">
+            function showHide(element_id) {
+                if (document.getElementById(element_id)) { 
+                    var obj = document.getElementById(element_id); 
+                    if (obj.style.display != "block") { 
+                        obj.style.display = "block";
+                    }
+                    else obj.style.display = "none";
+                }
+                else alert("Элемент с id: " + element_id + " не найден!"); 
+            }   
+        </script>
+</body>
+</html>

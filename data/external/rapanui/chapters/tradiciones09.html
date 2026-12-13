@@ -1,0 +1,251 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" 
+  "http://www.w3.org/TR/html4/strict.dtd"><html>
+<head>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon"/>
+<meta http-equiv="Content-Type" content="text/html; charset='utf-8'" >
+<title>
+Rapa Nui Corpus
+</title>
+<script src="http://code.jquery.com/jquery-latest.js"></script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-30089955-2', 'auto');
+  ga('send', 'pageview');
+</script>
+<style type="text/css">
+.row {cursor:pointer}
+h1 {font-family: Courier New, monospace}
+h3 {font-size:20px; font-family: Georgia, serif}
+h4 {font-family: Georgia, serif}
+p {font-family: Georgia, serif}
+A:link {color: black} 
+A:visited  {text-decoration: none;
+ color: black}
+A:active  {text-decoration: none;
+ color: black}
+A:hover  {text-decoration: none;
+ color: black;
+ cursor:pointer}
+.text{
+border: 2px solid #d2dfed;}
+.text td{
+border: 2px solid #d2dfed;
+}
+table{
+border-collapse: collapse;
+width:100%}
+td{
+padding: 8px;
+text-align: justify;
+font-family: Georgia, serif}
+.block1{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+position: fixed;
+width: 90%;
+height: 10%;
+top:0;
+left:11%;}
+.block2{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+padding-top: 2%;
+position: fixed;
+height:100%;
+width:8%;
+top:0;
+left:0;
+}
+.block3{
+background: white;
+border: solid 1px white;
+position:absolute;
+top:11%;
+height:88%;
+overflow: auto;
+width:89%;
+left:9%;}
+.reference{
+color: #2e8b57;}
+abbr{
+color:red;
+font-weight:bold;}
+.border {
+border: 2px solid;
+}
+}
+</style>
+</head>
+<body>
+<div class='block1'><h1 align="center">Rapa Nui Corpus</h1></div>
+<div class='block2' style="float:left; padding-left: 10px">
+<img src='logo.png' height=50>
+<h3><a href='http://rapanui.polycorpora.org'>Home</a></h3>
+<h3><a href='text'>Texts</a></h3>
+<h3><a href='search1'>Search</a></h3>
+</div><div class='block3' style="padding-left: 10px; padding-right: 10px">
+<p><b><a href='englert1'>List of texts</a></b>
+<h3 align='center'>IV. El cultivo de ñames de la tierra natal de Hotu Matu'a</h3>
+<h4 align='center'>Referido por <a href='autores#AtruroTeao'>Arturo Teao</a></h4>
+<h4 align='center'>Sebastian Englert 1939 Tradiciones de la Isla de Pascua. Universidad de Chile, p. 38-43</h4>
+<table class="text" align='justify'>
+<tr><td><b>1</b></td><td>I te raá mo oho-mai o te miro o Hotu Matu’a, he-oho-mai te taŋata Ko Teke te iŋoa he-û’i:</td><td>El día en que iba a venir el barco de Hotu Matu'a vino un hombre, llamado Teke, (al barco) y preguntó:</td></tr>
+<tr><td><b>2</b></td><td>“Ahé te miro o te Ariki ka-oho?”</td><td>“¿Cuándo saldrá el barco?”</td></tr>
+<tr><td><b>3</b></td><td>He-kî te taŋata:</td><td>Le dijeron los hombres:</td></tr>
+<tr><td><b>4</b></td><td>“Apó”</td><td>“Mañana”</td></tr>
+<tr><td><b>5</b></td><td>He-koa Teke, he-kî ki te taŋata:</td><td>Se alegró Teke <abbr title="Porque le quedaba tiempo para ejecutar su plan">(1)</abbr> y dijo a los hombres:</td></tr>
+<tr><td><b>6</b></td><td>“Anirá i te pó he-oho au ki te hare o te Ariki Ko Ma’eha</td><td>“Ahora en la noche voy a la casa del Ariki Ma’eha</td></tr>
+<tr><td><b>7</b></td><td>Ana noho au i te hare o Ma’eha, maaku e-hakavanaŋa ki a Ma’eha, e-oho-atu korua i te pó, e-toke-mai i te uhi;</td><td>Cuando yo esté en la casa de Ma’eha, lo entretengo con conversación y vosotros id en la noche a robar ñames,</td></tr>
+<tr><td><b>8</b></td><td>e-hatihati te uhi, ana toke-mai, e-haka-pi’ipi’i;</td><td>quebrad los ñames, al robarlos, y moledlocon las manos <abbr title="Un pedacito de toda clase de ñames">(2)</abbr>;</td></tr>
+<tr><td><b>9</b></td><td>rua iti, rua nui ana hakapi’ipi’i, ki aŋiaŋi-ai e tatou te iŋoa o te uhi</td><td>de los chicos y de los grandes <abbr title="Los que saquéis de hoyos chicos y hoyos grandes (rua iti, rua nui), quiere decir, todos, sean chicos, sean grandes">(3)</abbr> debéis moler con la mano (unos pedazos), para que sepamos los nombre de los ñames”</td></tr>
+<tr><td><b>10</b></td><td>He-kî te taŋata:</td><td>Dijeron los hombres:</td></tr>
+<tr><td><b>11</b></td><td>“Ku-mao-á”</td><td>“Conforme”</td></tr>
+<tr><td><b>12</b></td><td>He-oho Teke, he-o’o kiroto ki te hare a Ma’eha, he-vanaŋa i te pó</td><td>Teke fué a entrar en la casa de Ma’eha, a conversar en la noche</td></tr>
+<tr><td><b>13</b></td><td>He-oho-mai te mahiŋo toke i te uhi i te pó, rua iti, rua nui, mai te ahiahi i-toke-mai-ai ka-o’o-ró ki te ao nui</td><td>Vino la gente a robar ñames en la noche; robaron todos, chicos y grandes, desde la tarde hasta la medianoche</td></tr>
+<tr><td><b>14</b></td><td>He-hetu ahaho, he-pakapakavina</td><td>Se oyó ruidos afuera, se oyeron chasquidos <abbr title="Al quebrar los hombres los flamea">(4)</abbr></td></tr>
+<tr><td><b>15</b></td><td>He-kî A’Ma’eha ki a Teke:</td><td>Ma’eha dijo a Teke:</td></tr>
+<tr><td><b>16</b></td><td>“He-aha te me’e nei?”</td><td>“¿Qué cosa es ésa?”</td></tr>
+<tr><td><b>17</b></td><td>He-kî Teke:</td><td>Teke dijo:</td></tr>
+<tr><td><b>18</b></td><td>“He va’e taau ooku”</td><td>“Son mis pies” <abbr title="Los que hacen este ruido">(5)</abbr></td></tr>
+<tr><td><b>19</b></td><td>He-o’o ki te ao nui, he-popohaŋa, he-toke</td><td>Llegó la medianoche, llegó la madrugada; ellos seguían robando</td></tr>
+<tr><td><b>20</b></td><td>He-ûi-hakaou A’Ma’eha:</td><td>Otra vez preguntó Ma’eha:</td></tr>
+<tr><td><b>21</b></td><td>“E repa, ka-pó-tahi raá i-hetu”</td><td>“Amigo, es la primera vez <abbr title="pótahi raá = primera noche y día">(6)</abbr> que se oyeron estos ruidos”</td></tr>
+<tr><td><b>22</b></td><td>He-kî Teke:</td><td>Teke dijo:</td></tr>
+<tr><td><b>23</b></td><td>“Koau, taau he va’e ooku”</td><td>“Soy yo, son mis pies”</td></tr>
+<tr><td><b>24</b></td><td>He-otea;</td><td>Llegó la mañana;</td></tr>
+<tr><td><b>25</b></td><td>he-hakamao te taŋata mo uŋa kiruŋa ki te miro;</td><td>los hombres terminaron para llevar (los ñames) al barco;</td></tr>
+<tr><td><b>26</b></td><td>to’o-tahi-á te uhi kiruŋa ki te miro, mo ma’u-mai mo nei mo oka</td><td>llevaron todos los ñames al barco <abbr title="To’o-tahi-á = tomaron todos, sin dejar ninguno, y los llevaron al barco">(7)</abbr>; para traerlos acá (a la isla) y plantarlos</td></tr>
+<tr><td><b>27</b></td><td>He-ea Teke, he-raŋi-mai:</td><td>Teke salió (de la casa) y llamó (a Ma’eha, diciendo):</td></tr>
+<tr><td><b>28</b></td><td>“He-ró koe, ka-ea-mai koe, ku-pae-á to’ou kaíŋa, he-toke e te kori;</td><td>“¡Aló, sal afuera! Está acabada tu plantación; ladrones han robado;</td></tr>
+<tr><td><b>29</b></td><td>ku-pae-á te uhi e te toke, rua iti, rua nui”</td><td>ladrones han acabado con los ñames todos, chicos y grandes!”</td></tr>
+<tr><td><b>30</b></td><td>He-ea-mai Ma’eha</td><td>Salió Ma’eha</td></tr>
+<tr><td><b>31</b></td><td>He-oho kiroto ki te uhi, he-û’i, he-taŋi</td><td>Fué a la plantación de ñames, la vió y lloró</td></tr>
+<tr><td><b>32</b></td><td>He-to’o-mai i te parehe, i te moreŋa uhi mata, he-kî:</td><td>Tomó los pedazos chicos y grandes de los ñames verdes <abbr title="Los pedazos de los ñames, no maduros aún, que los hombres habían dejado como muestras">(8)</abbr> y dijo:</td></tr>
+<tr><td><b>33</b></td><td>“Te uhi nei he hatuke a Ma’eha”</td><td>“Este ñame es el ñame: hatuke de Ma’eha”</td></tr>
+<tr><td><b>34</b></td><td>He-kî-atu A’Teke iroto i te inaŋa:</td><td>Teke dijo en su interior:</td></tr>
+<tr><td><b>35</b></td><td>“He hatuke a Ma’eha, a Teke”</td><td>“El ñame: hatuke de Ma'eha y de Teke” <abbr title="Era de Ma’eha, ahora es de Teke. Así sigue Ma’eha nombrando las 18 clases de ñames que le han sido robadas y Teke repite en su interior el nombre de cada clase para no olvidarlo">(9)</abbr></td></tr>
+<tr><td><b>36</b></td><td>He-kî-hakaou Ma’eha i te iŋoa o te rua moreŋa:</td><td>Dijo Ma’eha el nombre del segundo pedazo:</td></tr>
+<tr><td><b>37</b></td><td>“He Tarakura a Ma’eha”</td><td>“El ñame: tarakura de Ma’eha”</td></tr>
+<tr><td><b>38</b></td><td>He-kî-atu A’Teke iroto i te inaŋa:</td><td>Dijo Teke en su interior:</td></tr>
+<tr><td><b>39</b></td><td>“He Tarakura a Ma’eha, a Teke”</td><td>“El ñame: tarakura de Ma’eha y de Teke”</td></tr>
+<tr><td><b>40</b></td><td>He-kî Ma’eha:</td><td>Dijo Ma’eha:</td></tr>
+<tr><td><b>41</b></td><td>“He pua rau oho uri a Ma’eha”</td><td>“El ñame: pua rau oho uri de Ma’eha”</td></tr>
+<tr><td><b>42</b></td><td>He-kî Teke:</td><td>Dijo Teke:</td></tr>
+<tr><td><b>43</b></td><td>“He pua rau oho uri a Ma’eha, a Teke”</td><td>“El ñame: pua rau oho uri de Ma’eha y de Teke”</td></tr>
+<tr><td><b>44</b></td><td>He-kî Ma’eha:</td><td>Dijo Ma’eha:</td></tr>
+<tr><td><b>45</b></td><td>“He makere a Ma’eha”</td><td>“El ñame: makere de Ma’eha”</td></tr>
+<tr><td><b>46</b></td><td>He-kî Teke:</td><td>Dijo Teke:</td></tr>
+<tr><td><b>47</b></td><td>“He makere a Ma’eha, a Teke”</td><td>“El ñame: makere de Ma’eha y de Teke”</td></tr>
+<tr><td><b>48</b></td><td>He-kî Ma’eha:</td><td>Dijo Ma’eha:</td></tr>
+<tr><td><b>49</b></td><td>“He pâpaki a Ma’eha”</td><td>“El ñame: pâpaki de Ma’eha”</td></tr>
+<tr><td><b>50</b></td><td>He-kî Teke:</td><td>Dijo Teke:</td></tr>
+<tr><td><b>51</b></td><td>“He pâpaki a Ma’eha, a Teke”</td><td>“El ñame: pâpaki de Ma’eha y de Teke”</td></tr>
+<tr><td><b>52</b></td><td>He-kî Ma’eha:</td><td>Dijo Ma’eha:</td></tr>
+<tr><td><b>53</b></td><td>“He vehivehi a Ma’eha”</td><td>“El ñame: vehivehi de Ma’eha”</td></tr>
+<tr><td><b>54</b></td><td>He-kî Teke:</td><td>Dijo Teke:</td></tr>
+<tr><td><b>55</b></td><td>“He vehivehi a Ma’eha, a Teke”</td><td>“El ñame: vehivehi de Ma’eha y de Teke”</td></tr>
+<tr><td><b>56</b></td><td>He-kî Ma’eha:</td><td>Dijo Ma’eha:</td></tr>
+<tr><td><b>57</b></td><td>“He pâpaki uri a Ma’eha”</td><td>“El ñame: pâpaki uri de Ma’eha”</td></tr>
+<tr><td><b>58</b></td><td>He-kî Teke:</td><td>Dijo Teke:</td></tr>
+<tr><td><b>59</b></td><td>“He pâpaki uri a Ma’eha, a Teke”</td><td>“El ñame: pâpaki uri de Ma’eha y de Teke”</td></tr>
+<tr><td><b>60</b></td><td>He-kî Ma’eha:</td><td>Dijo Ma’eha:</td></tr>
+<tr><td><b>61</b></td><td>“He onaku o te takatore a Ma’eha”</td><td>“El ñame: onaku o te takatore de Ma’eha”</td></tr>
+<tr><td><b>62</b></td><td>He-kî Teke:</td><td>Dijo Teke:</td></tr>
+<tr><td><b>63</b></td><td>“He onaku o te takatore a Ma’eha, a Teke”</td><td>“El ñame: onaku o te takatore de Ma’eha y de Teke”</td></tr>
+<tr><td><b>64</b></td><td>He-kî Ma’eha:</td><td>Dijo Ma'eha:</td></tr>
+<tr><td><b>65</b></td><td>“He kunekune a Ma’eha”</td><td>“El ñame: kunekune de Ma’eha”</td></tr>
+<tr><td><b>66</b></td><td>He-kî Teke:</td><td>Dijo Teke:</td></tr>
+<tr><td><b>67</b></td><td>“He kunekune a Ma’eha, a Teke”</td><td>“El ñame: kunekune de Ma’eha y de Teke”</td></tr>
+<tr><td><b>68</b></td><td>He-kî Ma’eha:</td><td>Dijo Ma’eha:</td></tr>
+<tr><td><b>69</b></td><td>“He ravei a Ma’eha”</td><td>“El ñame: ravei de Ma’eha”</td></tr>
+<tr><td><b>70</b></td><td>He-kî Teke:</td><td>Dijo Teke:</td></tr>
+<tr><td><b>71</b></td><td>“He ravei a Ma’eha, a Teke”</td><td>“El ñame: ravei de Ma’eha y de Teke”</td></tr>
+<tr><td><b>72</b></td><td>He-kî Ma’eha:</td><td>Dijo Ma’eha:</td></tr>
+<tr><td><b>73</b></td><td>“He apuka heu a Ma’eha”</td><td>“El ñame: apuka heu de Ma’eha”</td></tr>
+<tr><td><b>74</b></td><td>He-kî Teke:</td><td>Dijo Teke:</td></tr>
+<tr><td><b>75</b></td><td>“He apuka heu a Ma’eha, a Teke”</td><td>“El ñame: apuka heu de Ma’eha y de Teke”</td></tr>
+<tr><td><b>76</b></td><td>He-kî Ma’eha:</td><td>Dijo Ma’eha:</td></tr>
+<tr><td><b>77</b></td><td>“He apuka raurau a Ma’eha”</td><td>“El ñame: apuka raurau de Ma’eha”</td></tr>
+<tr><td><b>78</b></td><td>He-kî Teke:</td><td>Dijo Teke:</td></tr>
+<tr><td><b>79</b></td><td>“He apuka raurau a Ma’eha a Teke”</td><td>“El ñame: apuka raurau de Ma’eha y de Teke”</td></tr>
+<tr><td><b>80</b></td><td>He-kî Ma’eha:</td><td>Dijo Ma’eha:</td></tr>
+<tr><td><b>81</b></td><td>“He pako a Ma’eha”</td><td>“El ñame: pako de Ma’eha”</td></tr>
+<tr><td><b>82</b></td><td>He-kî Teke:</td><td>Dijo Teke:</td></tr>
+<tr><td><b>83</b></td><td>“He pako a Ma’eha, a Teke”</td><td>“El ñame: pako de Ma’eha y de Teke”</td></tr>
+<tr><td><b>84</b></td><td>He-kî Ma’eha:</td><td>Dijo Ma’eha:</td></tr>
+<tr><td><b>85</b></td><td>“He uhi uri a Ma’eha”</td><td>“El ñame uri de Ma’eha”</td></tr>
+<tr><td><b>86</b></td><td>He-kî Teke:</td><td>Dijo Teke:</td></tr>
+<tr><td><b>87</b></td><td>“He-uhi uri a Ma’eha, a Teke”</td><td>“El ñame uri de Ma’eha y de Teke”</td></tr>
+<tr><td><b>88</b></td><td>He-kî Ma’eha:</td><td>Dijo Ma’eha:</td></tr>
+<tr><td><b>89</b></td><td>“He uhi tea a Ma’eha”</td><td>“El ñame: tea de Ma’eha”</td></tr>
+<tr><td><b>90</b></td><td>He-kî Teke:</td><td>Dijo Teke:</td></tr>
+<tr><td><b>91</b></td><td>“He uhi tea a Ma’eha, a Teke”</td><td>“El ñame: tea de Ma’eha y de Teke”</td></tr>
+<tr><td><b>92</b></td><td>He-kî Ma’eha:</td><td>Dijo Ma’eha:</td></tr>
+<tr><td><b>93</b></td><td>“He tupere uri a Ma’eha”</td><td>“El ñame: tupere uri de Ma’eha”</td></tr>
+<tr><td><b>94</b></td><td>He-kî Teke:</td><td>Dijo Teke:</td></tr>
+<tr><td><b>95</b></td><td>“He tupere uri a Ma’eha, a Teke”</td><td>“El ñame: tupere uri de Ma’eha y de Teke”</td></tr>
+<tr><td><b>96</b></td><td>He-kî Ma’eha:</td><td>Dijo Ma’eha:</td></tr>
+<tr><td><b>97</b></td><td>“He tupere tea a Ma’eha”</td><td>“El ñame: tupere tea de Ma’eha”</td></tr>
+<tr><td><b>98</b></td><td>He-kî Teke:</td><td>Dijo Teke:</td></tr>
+<tr><td><b>99</b></td><td>“He tupere tea a Ma’eha, a Teka”</td><td>“El ñame: tupere tea de Ma’eha y de Teke”</td></tr>
+<tr><td><b>100</b></td><td>He-kî Ma’eha:</td><td>Dijo Ma’eha:</td></tr>
+<tr><td><b>101</b></td><td>“He ravi hakurakura a Ma’eha”</td><td>“El ñame: ravi hakurakura de Ma’eha”</td></tr>
+<tr><td><b>102</b></td><td>He-kî Teke:</td><td>Dijo Teke:</td></tr>
+<tr><td><b>103</b></td><td>“He ravi hakurakura a Ma’eha, a Teke”</td><td>“El ñame: ravi hakurakura de Ma’eha y de Teke”</td></tr>
+<tr><td><b>104</b></td><td>He-to’o-mai A’Teke i te moreŋa ananake uhi, he-haha’o kiroto ki te taropa</td><td>Teke tomó todos los pedazos grandes de los ñames y los metió en su cesto</td></tr>
+<tr><td><b>105</b></td><td>Ku-keke-á te raá</td><td>Ya estaba bajando el sol</td></tr>
+<tr><td><b>106</b></td><td>Erua taropa, he-popo-tahi i te moreŋa uhi ki te taropa, ka-tîtika-ró</td><td>Tenía dos cestos y metió todos los pedazos grandes de ñames en sus cestos, llenándolos hasta arriba <abbr title="Literalmente traducido: hasta quedar emparejados (los cestos), es decir, llenos hasta arriba">(10)</abbr></td></tr>
+<tr><td><b>107</b></td><td>He-tui, he-amo, he-oho</td><td>Los llevó, se los echó al hombro y se fué</td></tr>
+<tr><td><b>108</b></td><td>Ku-aŋiaŋi-á i te iŋoa o te uhi e Teke</td><td>Ya sabía Teke el nombre de los ñames</td></tr>
+<tr><td><b>109</b></td><td>He-amo i te taropa ararua, he-oho kimu’a ki te haŋa</td><td>Llevó a cuestas los dos cestos yendo a la bahía</td></tr>
+<tr><td><b>110</b></td><td>Ku-tiaki-mai-á te mahiŋo etahi te ka-uatu mo to’o i a Teke kiruŋa ki te miro</td><td>Unos diez hombres ya estaban esperando pana recibir a Teke a bordo</td></tr>
+<tr><td><b>111</b></td><td>He-iri Teke, he-ea kiruŋa ki te miro, he-koa, he-kakata, he-kî ki te Ariki:</td><td>Teke subió en el barco, se alegró y dijo al rey, riéndose:</td></tr>
+<tr><td><b>112</b></td><td>“Matu, ki-oho ki te kaíŋa rivariva!”</td><td>“¡Vamos ahora a la tierra buena!” <abbr title="A la isla en la cual esperaban vivir mejor que en Maori que, probablemente, creían en el peligro de desaparecer por completo en el mar">(11)</abbr></td></tr>
+<tr><td><b>113</b></td><td>I-oho-mai-era te miro o te Ariki ki te tapa o te raŋi, he-û’i-atu te Ariki Ko Hotu Matu’a, ku-ŋaro-rivariva-á te kaíŋa;</td><td>Cuando el barco había ido hasta el margen del horizonte <abbr title="Hasta desaparecer de vista desde la tierra de Maori">(12)</abbr>, vió el rey Hotu Matu’a que la tierra había completamente desaparecido <abbr title="Hundiéndose en el mar">(13)</abbr>;</td></tr>
+<tr><td><b>114</b></td><td>etahi paíŋa o te kaíŋa i-toe, Ko Maori</td><td>sólo una parte de la tierra había quedado, el país Maori</td></tr>
+<tr><td><b>115</b></td><td>He-taŋi te Ariki mo te mahiŋo heta’e haŋa mo oho-mai kiruŋa ki te miro;</td><td>El rey sentía (pena) por la gente que no quería venir (con él) en el barco;</td></tr>
+<tr><td><b>116</b></td><td>oíra i-taŋi-ai te Ariki, mo te ŋa poki rikiriki</td><td>era por los niños pequeñitos que él rey sentía pena <abbr title="Temiendo por la vida de ellos, a causa de un nuevo cataclismo. Esta parece ser la explicación más adecuada de este texto.">(14)</abbr></td></tr>
+</table>
+<p>(1) Porque le quedaba tiempo para ejecutar su plan.</p>
+<p>(2) Un pedacito de toda clase de ñames.</p>
+<p>(3) Los que saquéis de hoyos chicos y hoyos grandes (rua iti, rua nui), quiere decir, todos, sean chicos, sean grandes.</p>
+<p>(4) Al quebrar los hombres los flamea.</p>
+<p>(5) Los que hacen este ruido.</p>
+<p>(6) pótahi raá = primera noche y día.</p>
+<p>(7) To’o-tahi-á = tomaron todos, sin dejar ninguno, y los llevaron al barco.</p>
+<p>(8) Los pedazos de los ñames, no maduros aún, que los hombres habían dejado como muestras.</p>
+<p>(9) Era de Ma’eha, ahora es de Teke. Así sigue Ma’eha nombrando las 18 clases de ñames que le han sido robadas y Teke repite en su interior el nombre de cada clase para no olvidarlo.</p>
+<p>(10) Literalmente traducido: hasta quedar emparejados (los cestos), es decir, llenos hasta arriba.</p>
+<p>(11) A la isla en la cual esperaban vivir mejor que en Maori que, probablemente, creían en el peligro de desaparecer por completo en el mar.</p>
+<p>(12) Hasta desaparecer de vista desde la tierra de Maori.</p>
+<p>(13) Hundiéndose en el mar.</p>
+<p>(14) Temiendo por la vida de ellos, a causa de un nuevo cataclismo. Esta parece ser la explicación más adecuada de este texto.</p>
+</div>
+﻿<script type="text/javascript">
+            function showHide(element_id) {
+                if (document.getElementById(element_id)) { 
+                    var obj = document.getElementById(element_id); 
+                    if (obj.style.display != "block") { 
+                        obj.style.display = "block";
+                    }
+                    else obj.style.display = "none";
+                }
+                else alert("Элемент с id: " + element_id + " не найден!"); 
+            }   
+        </script>
+</body>
+</html>

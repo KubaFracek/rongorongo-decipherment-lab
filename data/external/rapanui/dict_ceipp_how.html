@@ -1,0 +1,229 @@
+<html>
+<!--#easybanner3-->
+<head>
+
+
+	<title>Rongorongo The Language</title>
+	<meta name="description" content="RONGORONGO: The Language />
+	<meta name="keywords"
+	content="rongorongo, rongo,
+	easter island,
+	ile de paques,
+	isla de pascua,
+	isola di pasqua,
+	osterinsel,
+	hieroglyphs,
+	decipherment,
+	rosetta, rosetta stone,
+	keys, idioma, pascuense, idioma pascuense,
+	lengua pascuan, rapanui, rapa nui, language, rapanui language,
+	pascuan, langue pascuane,Englert, Sebastian Englert"
+	/>
+</head>
+
+<body  bgcolor="#ffffff">
+<a href="../index.html">Home</a>
+&nbsp;&nbsp;&nbsp;
+<a href="index.html">Dictionary introduction</a>
+&nbsp;&nbsp;&nbsp;
+<a href="a.html">Rapanui-English</a>
+&nbsp;&nbsp;&nbsp;
+<!--a href="a.html"-->English-Rapanui<!--/a-->
+&nbsp;&nbsp;&nbsp;
+<!--a href="grammar.html"-->Grammar<!--/a-->
+
+
+<hr />
+<center>
+<h2>How the Rapanui-English Dictionary was Produced</h2>
+<hr />
+
+
+<table width="70%">
+<tr>
+<td>
+<p>At first, the translation of Englert's dictionary was done
+entirely by hand. This process, however, proved so painfully
+time-consuming that it had to be automated. After scanning
+the dictionary out of Englert's
+"<a href="#tierra">La Tierra de Hotu Matu'a</a>,"
+the first task was to train the OCR software to recognize
+the Greek letter eta used by Englert for the nasal velar,
+and to interpret it as "g". The result was saved in Rich
+Text Format. A piece of software was written to strip down
+the RTF files to plain ASCII, but retaining the information
+about the fonts: regular, bold, italics. Dictionary entries
+being in boldface and Rapanui examples in italics, this
+allowed to distinguish between lexical items (boldface),
+their Spanish translations (regular) and the examples
+(italics for the Rapanui text, regular for the Spanish).</p>
+
+<p>At this stage, the dictionary file looked like this:</p>
+
+<pre>
+{\bpa}
+	{rodear. circundar; campo cercado, sitio cerrado. propiedad
+	particular; }
+	{\ii agap&oacute; ku-rere-mai-  te kori kiroto ki tooku pa, }
+	{anoche entr&oacute; un ladr&oacute;n en mi sitio. }
+{\bp }
+	{a veces en lugar de }
+	{\ipe: pah&eacute; }
+	{= }
+	{\ipeh&eacute;. }
+</pre>
+
+<p>Note how the RTF format has been reduced to the barest: \b
+for boldface, \i for italics.</p>
+
+<p>It was evident that there were many mistakes, some due to
+the OCR, but many in the original, and so more software was
+written to trace those mistakes. This software took as input the
+stripped-down RTF file shown above and produced a frequency
+count of all the Rapanui words in it. The output was
+examined for words with a frequency of 1 <sup>__</sup> these
+being likely to be mistakes. This showed that in many cases
+the OCR has missed a space and run two words together, or it
+had inserted a non-existent space. It also showed that, in
+the original, the Greek eta was often missing, replaced with
+a space. Those mistakes in the input file were corrected by
+hand, and the new file was again submitted to the same
+frequency count. After twelve iterations, it became obvious
+that little more could be done automatically.</p>
+
+
+<p>However, one task remained which could be automated. It was
+to check that every word in the Rapanui examples had a
+corresponding entry in the dictionary. It turned out that
+some did not. For instance, you will look in vain for such a
+trivial word as <i>toru</i> "three". The missing entries
+were inserted. The process of matching the words in the
+examples with the dictionary entries had revealed more
+mistakes, which were corrected by hand, and again, the
+resulting file was submitted to the same checking
+algorithm, errors were corrected, and this process was repeated
+until no more errors were detected. A final piece of
+software rewrote the file into a more human-friendly
+format, and split it into one file per letter, looking like
+this:</p>
+
+<pre>
+||pa
+	|=rodear. circundar; campo cercado, sitio cerrado. propiedad
+	particular; 
+	|:i agap&oacute; ku-rere-mai-  te kori kiroto ki tooku pa,
+	|=anoche entr&oacute; un ladr&oacute;n en mi sitio.
+
+	|-rodear. circundar; campo cercado, sitio cerrado. propiedad
+	particular; 
+	|:i agap&oacute; ku-rere-mai-  te kori kiroto ki tooku pa,
+	|-anoche entr&oacute; un ladr&oacute;n en mi sitio.
+
+
+||pa
+	|=a veces en lugar de
+	|:pe: pah&eacute; =  peh&eacute;.
+
+	|-a veces en lugar de
+	|:pe: pah&eacute; =  peh&eacute;.
+
+</pre>
+
+<p>Note how dictionary entries are announced by a double pipe
+<b>||</b>, the Spanish text by <b>|-</b> and the Rapanui by
+<b>|:</b></p>
+
+<p>Note also how the Spanish text is repeated, once
+announced by <b>|=</b>, once by <b>|-</b>. That is where the
+English translation is to be added, overwriting it.</p>
+
+<p>More errors were discovered and corrected during the process
+of inserting the English translation. Sometimes the OCR had
+missed the change to boldface, and what should have been a
+separate entry found itself amidst Spanish translations.</p>
+
+<p>The above excerpt now looked like this:</p>
+
+<pre>
+||pa
+	|=rodear. circundar; campo cercado, sitio cerrado. propiedad
+	particular; 
+	|:i agap&oacute; ku-rere-mai-  te kori kiroto ki tooku pa,
+	|=anoche entr&oacute; un ladr&oacute;n en mi sitio.
+
+	|-to surround; enclosed field; private property; 
+	|:i agap&oacute; ku-rere-mai-  te kori kiroto ki tooku pa,
+	|-last night a thief entered my property. 
+
+||pa
+	|=a veces en lugar de
+	|:pe: pah&eacute; =  peh&eacute;.
+
+	|-sometimes found instead of
+	|:pe: pah&eacute; =  peh&eacute;.
+</pre>
+
+<p>A final piece of software was written to turn this into
+HTML, giving, for the example above:</p>
+
+<pre>
+&lt;LI&gt;
+&lt;B&gt;&lt;a href="#TOP"&gt;pa&lt;/A&gt;,&lt;/B&gt;
+&lt;OL TYPE="1"&gt;
+	&lt;LI&gt;to surround; enclosed field; private property;
+	&lt;I&gt;i agap&amp;oacute; ku-rere-mai-&amp;aacute; te kori kiroto ki tooku pa,
+	&lt;/I&gt;last night a thief entered my property.
+&lt;/LI&gt;
+&lt;LI&gt;sometimes found instead of
+	&lt;I&gt;pe: pah&amp;eacute; =  peh&amp;eacute;.&lt;/I&gt;
+&lt;/LI&gt;
+&lt;/OL&gt;
+</pre>
+
+<p>This program also took care of the headers and links to the
+other URLs, producing ready-to-upload HTML code.</p>
+
+<p>Yet, that was not the end of it. Perusing the dictionary
+through a Web browsers, it was observed that some entries
+were still missing. For instance, the very common word
+<i>roto</i> "inside" was missing. Why had this not be
+reported by the cross-checking programs? Because <i>roto</i>
+has other meanings, such as "lagoon," and was present in the
+dictionary under those meanings.</p>
+
+<p>All software was written in Euphoria, an interpreted
+language for DOS, Windows, and Linux, which allies the power
+of LISP and APL to the ease of BASIC. Although interpreted,
+it executes quite fast. A benchmark test run on its earliest
+available version showed it to execute at best as fast as
+Borland Pascal, at worst 8 times slower.</p>
+
+<p>Should you be interested: <a
+href="http://www.rapideuphoria.com" target="blank">www.rapideuphoria.com</a></p>
+<hr />
+<a name="tierra" />
+<i><b>La Tierra de Hotu Matu'a</b> <sup>__</sup> Historia y Etnologia de la Isla
+de Pascua, Gram&aacute;tica y Diccionario del Antiguo Idioma
+de la Isla.</i> by Padre&nbsp;Sebastian Englert, O.F.M.Cap. Sixth
+edition, Editorial Universitaria, Santiago de Chile, 1993.
+Difficult to obtain, about US$50 in second-hand bookshops.
+Try <a href="http://www.biblio.com" target ="blank">www.biblio.com</a> and
+<a href="http://www.abebooks.com" target="blank">www.abebooks.com</a>
+</td></tr>
+</table>
+
+<hr />
+<h3>
+<a href="../index.html">Home</a>
+&nbsp;&nbsp;&nbsp;
+<a href="index.html">Dictionary introduction</a>
+&nbsp;&nbsp;&nbsp;
+<a href="a.html">Rapanui-English</a>
+&nbsp;&nbsp;&nbsp;
+<!--a href="a.html"-->English-Rapanui<!--/a-->
+&nbsp;&nbsp;&nbsp;
+<!--a href="grammar.html"-->Grammar<!--/a-->
+</h3>
+</center>
+</body>
+</html>

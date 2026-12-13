@@ -1,0 +1,6 @@
+{
+  "experiment": "exp03_anchors_and_priors",
+  "seed": 42,
+  "n_permutations": 500,
+  "pass_gate": "SeqGain_fwd > 0 AND fwd > rev AND z_SeqGain >= 2.5 AND z_fwd_minus_rev >= 2.0"
+}

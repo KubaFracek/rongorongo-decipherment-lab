@@ -1,0 +1,436 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" 
+  "http://www.w3.org/TR/html4/strict.dtd"><html>
+<head>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon"/>
+<meta http-equiv="Content-Type" content="text/html; charset='utf-8'" >
+<title>
+Rapa Nui Corpus
+</title>
+<script src="http://code.jquery.com/jquery-latest.js"></script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-30089955-2', 'auto');
+  ga('send', 'pageview');
+</script>
+<style type="text/css">
+.row {cursor:pointer}
+h1 {font-family: Courier New, monospace}
+h3 {font-size:20px; font-family: Georgia, serif}
+h4 {font-family: Georgia, serif}
+p {font-family: Georgia, serif}
+A:link {color: black} 
+A:visited  {text-decoration: none;
+ color: black}
+A:active  {text-decoration: none;
+ color: black}
+A:hover  {text-decoration: none;
+ color: black;
+ cursor:pointer}
+.text{
+border: 2px solid #d2dfed;}
+.text td{
+border: 2px solid #d2dfed;
+}
+table{
+border-collapse: collapse;
+width:100%}
+td{
+padding: 8px;
+text-align: justify;
+font-family: Georgia, serif}
+.block1{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+position: fixed;
+width: 90%;
+height: 10%;
+top:0;
+left:11%;}
+.block2{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+padding-top: 2%;
+position: fixed;
+height:100%;
+width:8%;
+top:0;
+left:0;
+}
+.block3{
+background: white;
+border: solid 1px white;
+position:absolute;
+top:11%;
+height:88%;
+overflow: auto;
+width:89%;
+left:9%;}
+.reference{
+color: #2e8b57;}
+abbr{
+color:red;
+font-weight:bold;}
+.border {
+border: 2px solid;
+}
+}
+</style>
+</head>
+<body>
+<div class='block1'><h1 align="center">Rapa Nui Corpus</h1></div>
+<div class='block2' style="float:left; padding-left: 10px">
+<img src='logo.png' height=50>
+<h3><a href='http://rapanui.polycorpora.org'>Home</a></h3>
+<h3><a href='text'>Texts</a></h3>
+<h3><a href='search1'>Search</a></h3>
+</div><div class='block3' style="padding-left: 10px; padding-right: 10px">
+<p><b><a href='ethnology'>List of texts</a></b>
+<h3 align='center'><i>The war between Tuu and Hotu-Iti. Part 2.</i></h3>
+<h4 align='center'>Alfred Métraux 1940 Ethnology of Easter Island, Bernice P. Bishop Museum bulletin, 160, Honolulu, p. 76-84</h4>
+<table class="text" align='justify'>
+<tr><td><b>1</b></td><td>He tau te taua a Miru o te Tupahotu ananake mata</td><td>The Miru fought against the Tupahotu and all the tribes participated in the war</td></tr>
+<tr><td><b>2</b></td><td>He kio Tupahotu, he opo ki haho ki te motu ki Marotiri, he opo ki Ana-te-ava-nui</td><td>The Tupahotu were defeated, and part of them fled to the island Marotiri, part to the cave Ana-te-ava-nui</td></tr>
+<tr><td><b>3</b></td><td>He oho te vaka ki te motu</td><td>Canoes went to the island</td></tr>
+<tr><td><b>4</b></td><td>He too mai i te tangata i te nga vie, i te poki he tingaingai</td><td>They seized men, women, and children, and killed them</td></tr>
+<tr><td><b>5</b></td><td>He tari, he oho mai mai haho mai te motu, he tomo ki uta ki Ana-havea, he tuha i te ika tangata ki te tangata</td><td>They took them from the island and landed at Ana-havea They distributed the corpses of the enemies among the people</td></tr>
+<tr><td><b>6</b></td><td>I te po rua o te raa, he hoki hakahou, he too mai i te tangata, i te vie, i te nga poki, he tingaingai</td><td>On another day they returned again to take men, woman, and children and kill them</td></tr>
+<tr><td><b>7</b></td><td>He mau, he oho mai ki Ana-havea, he vaai ki te tangata i te ika tangata mate</td><td>They carried them to Ana-havea where were distributed among the people the corpses of the dead</td></tr>
+<tr><td><b>8</b></td><td>He rotu, he kai i te ika tangata</td><td>When supplied, they ate the human corpses</td></tr>
+<tr><td><b>9</b></td><td>He hoki te taua ki Ana-te-ava-nui</td><td>The war party went back to the cave Ana-te-ava-nui</td></tr>
+<tr><td><b>10</b></td><td>He turu te tiamo i roto i te kupenga</td><td>They lowered warriors in a net</td></tr>
+<tr><td><b>11</b></td><td>Ko ia ko te hatu mata i roto i te kupenga mo hoahoa ki te puoko o te tangata, he mamate</td><td>The men took with them in the net obsidian flakes to throw at the heads of the enemies and to kill them</td></tr>
+<tr><td><b>12</b></td><td>He oti te hatu mata, te hoki te tiamo ki runga, he too hakahou mai i te hatu mata ma po</td><td>When their stones were exhausted, the warriors returned above and again took flakes of obsidian for another day</td></tr>
+<tr><td><b>13</b></td><td>He hakarivariva mo turu hakahou a po ki rolo ki te ana, ki te tangata tingai</td><td>They shaped them for a return at night to the cave to kill the people</td></tr>
+<tr><td><b>14</b></td><td>He hoki te taua ki Ana-havea ai ka hoki no te vaka ki te ika tangata i te motu</td><td>The warriors returned to Ana-havea and the canoes set out for the bodies of the people on the islet</td></tr>
+<tr><td><b>15</b></td><td>Tae ko iti te tangata, te vie te poki, i te motu e too mai era ina he horau te oti mai</td><td>The men, women and children on the islet were becoming fewer and their number was being exhausted</td></tr>
+<tr><td><b>16</b></td><td>E toru ara o te vaka i te toohanga no mai ina he oti</td><td>A third time the boat went to the islet and they had not finished killing them</td></tr>
+<tr><td><b>17</b></td><td>He hoki te taua ki tua ki Ana-te-ava-nui</td><td>The warriors went back behind the cave Ana-te-ava-nui</td></tr>
+<tr><td><b>18</b></td><td>Pe tau turuhanga ana o te tiamo e hoahoa era hai hatu mata</td><td>It was the same lowering of the warriors who threw the obsidian flakes</td></tr>
+<tr><td><b>19</b></td><td>He mamate te tangata, te vie, te poki</td><td>Men, women, and children died</td></tr>
+<tr><td><b>20</b></td><td>E tangata verenga kore a ka hoa mai ki haho ana, tangata hiohio ka noho i roto i te ana</td><td>The weak people were pushed to the entrance of the cave, the strong ones remained in the interior of the cave</td></tr>
+<tr><td><b>21</b></td><td>Ana mee reherehe ka hoahoa ki haho, he oti te tingaingai i te tangata, i te vie, i te poki ku oti a to haho</td><td>The weak people at the entrance were killed front outside, and they were men, women, and children</td></tr>
+<tr><td><b>22</b></td><td>He toe etoru te angahuru no toe, ku oti a to haho</td><td>Thirty men were left, those near the outside were finished</td></tr>
+<tr><td><b>23</b></td><td>He hoki mai te taua ki Ana-havea</td><td>The warriors went back to Ana-havea</td></tr>
+<tr><td><b>24</b></td><td>He too mai i te tangata i runga i te vaka, he hakamaomao mai i te tangata o raro o te eve o te motu</td><td>They took people on their canoes and they were exterminating those who were on the lower part of the islet</td></tr>
+<tr><td><b>25</b></td><td>Etahi-te-angahuru no te mee toe</td><td>Only ten men were left</td></tr>
+<tr><td><b>26</b></td><td>He oho mai a Oho-takatore mai toona hare, he tuu ki Ana-havea i mana ki te hora o te vaka tomo mai i runga te ika tangata</td><td>Oho-takatore came front his house, he went to Ana-havea to be there al the moment the canoes with lite dead bodies in them landed</td></tr>
+<tr><td><b>27</b></td><td>He hoahoa mai i te tangata mamate ki uta</td><td>They cast the corpses on the beach</td></tr>
+<tr><td><b>28</b></td><td>He kiki te tangata o runga o te vaka,</td><td>The people in the canoe said:</td></tr>
+<tr><td><b>29</b></td><td>Ko Hanga-maihi-toke-rau, taau ika era</td><td>Here is the body of Hanga-maihi-tokerau</td></tr>
+<tr><td><b>30</b></td><td>He nonoi Oho-taka-tore:</td><td>Oho-takatore asked:</td></tr>
+<tr><td><b>31</b></td><td>Maaku te ika ingoa rivariva ena ko Hanga-maihi-tokerau</td><td>Give me the body wilh the beautiful name Hanga-maihi-tokerau</td></tr>
+<tr><td><b>32</b></td><td>He rangi mai Poie:</td><td>Poie shouted:</td></tr>
+<tr><td><b>33</b></td><td>Ma au ana o te ika ingoa rivariva nei mo te topa, o tea he oti?</td><td>For you it would not be a body with a beautiful name, why do you come when the daylight is over?</td></tr>
+<tr><td><b>34</b></td><td>He rori te teketeke o te hau a mua, he ea ki runga</td><td>[Oho-takatore] turned the back of his circlet to the front and raised it</td></tr>
+<tr><td><b>35</b></td><td>He hoki, he iri a Oho-takatore</td><td>He returned, Oho-takatore went back to the interior</td></tr>
+<tr><td><b>36</b></td><td>He ki te tangata ki a Poie-nuinui-a-Tuki:</td><td>The people said to Poie-nuinui-a-Tuki:</td></tr>
+<tr><td><b>37</b></td><td>Ku roria te teketeke o te hau o Oho-takatore, ku paea te taua, ku rakerake a ia koe</td><td>Oho-takatore turned the back of his circlet to the front A bad fight for you is starting now</td></tr>
+<tr><td><b>38</b></td><td>He oho Oho-taketore, he tuu ki toona hare, he ki ki te vie:</td><td>Oho-takatore went on, he arrived at his house and said to his wife:</td></tr>
+<tr><td><b>39</b></td><td>He tau vovo?</td><td>Where is our daughter?</td></tr>
+<tr><td><b>40</b></td><td>He haka hoki te vie:</td><td>The woman answered:</td></tr>
+<tr><td><b>41</b></td><td>Kai kakarao koe, e koro e, i ki ro mai ai i tau vovo ki au?</td><td>Why, you the father, do you ask me for our daughter?</td></tr>
+<tr><td><b>42</b></td><td>Hoki o nei o tau vovo e noho nei, koe i ui ro mai ai</td><td>If our daughter were living here, you could ask me for her</td></tr>
+<tr><td><b>43</b></td><td>O tai era tau vovo e noho nei raua ko taana kenu"</td><td>She lives on the beach with her husband"</td></tr>
+<tr><td><b>44</b></td><td>E ki era te vie ki te kenu</td><td>So spoke the woman to the husband</td></tr>
+<tr><td><b>45</b></td><td>He ki hakahou Oho-takatore:</td><td>Oho-takatore said again:</td></tr>
+<tr><td><b>46</b></td><td>Karangi koe ki tau vovo</td><td>Call our daughter</td></tr>
+<tr><td><b>47</b></td><td>He rangi te matua tamahahine ki taana poki</td><td>The mother called her child</td></tr>
+<tr><td><b>48</b></td><td>E vovo e, ka iri mai koe ki ki atu tau tangata nei</td><td>My daughter, come up to speak with this man</td></tr>
+<tr><td><b>49</b></td><td>He iri mai te poki, he oho mai, he tuu ki mua ki te hare</td><td>The daughter came up and arrived in front of the house</td></tr>
+<tr><td><b>50</b></td><td>He ki te matua tamaaroa ki te poki:</td><td>The father said to his child:</td></tr>
+<tr><td><b>51</b></td><td>E vovo e, e manau no a ho te hunonga ki toona mata o nga poki o Hotu-iti?</td><td>My daughter, is my son-in-law [Moa] thinking of his tribe of the children of Hotu-iti?</td></tr>
+<tr><td><b>52</b></td><td>He hakahoki te poki ki te matua:</td><td>The daughter answered to her father:</td></tr>
+<tr><td><b>53</b></td><td>Kai ka kara o koe, e koro e, i ui ro mai a koe ki a au</td><td>Why are you asking me such questions, father?</td></tr>
+<tr><td><b>54</b></td><td>Hoki e haaki ro mai te hunonga i te manau mo te mata o nga poki o Hotu-iti?"</td><td>Does your son-in-law reveal his throughts about the people of Hotu-iti?"</td></tr>
+<tr><td><b>55</b></td><td>He ki hakahou te matua tamaaroa ko Oho-takature:</td><td>Oho-takatore, her father, said again:</td></tr>
+<tr><td><b>56</b></td><td>Ka turu ka ki e manau ia ki te mata o nga poki o Hotu-iti</td><td>Go down and tell him to think of the tribes of Hotu-iti</td></tr>
+<tr><td><b>57</b></td><td>He taua te mee e ki era te mee e ki era te matua ki taana vovo mo nga poki o Miru</td><td>He told his daughter things to harm the people of Miru</td></tr>
+<tr><td><b>58</b></td><td>He turu tau poki era</td><td>The daughter went down</td></tr>
+<tr><td><b>59</b></td><td>He hoki te taua ki haho ki te motu</td><td>The fight returns out to the islet</td></tr>
+<tr><td><b>60</b></td><td>Etahi tangata ho-nui o runga o te motu, ko Kainga te ingoa</td><td>There was a man of importance, called Kainga, on the islet</td></tr>
+<tr><td><b>61</b></td><td>Etahi hoki tangata ko Vaha te ingoa, he matatoa o Miru</td><td>There was also a man called Vaha, a warrior of the Miru</td></tr>
+<tr><td><b>62</b></td><td>E noho i haho i te motu etahi kona ana tiaki a Kainga, etahi ana ki a Vaha</td><td>At a place on the island, Kainga was watching and Vaha was doing the same in a cave</td></tr>
+<tr><td><b>63</b></td><td>Ina he tangata toe ku oti a te vaai e Vaha ki runga ki te vaka ana te tingaiingai i te tangata e vaai era ki runga ki te vaka</td><td>There were no people left, they had been exterminated by Vaha who delivered them to the canoes after he had killed them</td></tr>
+<tr><td><b>64</b></td><td>E tiaki ana Vaha i te tangata o runga o te motu</td><td>Vaha was spying on the people on the islet</td></tr>
+<tr><td><b>65</b></td><td>E tiaki ana hoki Kainga ia Vaha o iri atu Vaha ki runga ki te motu o runga he noho</td><td>Kainga spied on Vaha so that he wound stay below and not climb on the islet</td></tr>
+<tr><td><b>66</b></td><td>He tuu ki toona raa, he oho mai te poki a Kainga ko Huri-avai te ingoa, i te ahiahi po, i oho mai ai tau poki era i kau mai ai</td><td>One day the son of Kainga, named Huri-avai, came in the evening, swimming</td></tr>
+<tr><td><b>67</b></td><td>He tomo mai ki haho ki te motu o Marotiri</td><td>He landed on the islet Marotiri</td></tr>
+<tr><td><b>68</b></td><td>He haka rongo mai Kainga, ka ui Vaha:</td><td>Kainga heard Vaha asking:</td></tr>
+<tr><td><b>69</b></td><td>Ko ai koe?</td><td>Who are you?</td></tr>
+<tr><td><b>70</b></td><td>Koau ko Huri-avai</td><td>I am Huri-avai</td></tr>
+<tr><td><b>71</b></td><td>He ki a Vaha ki te poki:</td><td>Vaha said to the child</td></tr>
+<tr><td><b>72</b></td><td>Ko au ko te toa o Huri-avai</td><td>I am the enemy of Huri-avai</td></tr>
+<tr><td><b>73</b></td><td>He tingai Vaha i te poki a Kainga</td><td>Vaha killed the son of Kainga</td></tr>
+<tr><td><b>74</b></td><td>Tau poki era ku ngaroa a ana te ingoa e Kainga o taana poki te kihanga o Vaha</td><td>Kainga heard the name of his child when he was speaking to Vaha</td></tr>
+<tr><td><b>75</b></td><td>He too Vaha i tau poki era, he hoa ki haho ki te tai</td><td>Vaha took the child of Kainga [and] threw him into the sea</td></tr>
+<tr><td><b>76</b></td><td>He rere takoa a Vaha, he hakakau atu</td><td>Vaha dived also and swam with the body</td></tr>
+<tr><td><b>77</b></td><td>He turu mai a Kainga mai runga mai te motu, he mau takoa i te kakau</td><td>Kainga descended from the top of the island taking with him his obsidian spear</td></tr>
+<tr><td><b>78</b></td><td>He rere takoa, he kau</td><td>He also dived into the water and swam</td></tr>
+<tr><td><b>79</b></td><td>He oho, he tomo Kainga a Revapu</td><td>Kainga arrived and landed at Revapu</td></tr>
+<tr><td><b>80</b></td><td>He oho rae ki Ainini</td><td>He arrived firest at Ainini</td></tr>
+<tr><td><b>81</b></td><td>He noho ira</td><td>and stayed there</td></tr>
+<tr><td><b>82</b></td><td>He kau atu a Vaha raua ko te poki</td><td>Vaha was still swimming with the child</td></tr>
+<tr><td><b>83</b></td><td>He tomo a Voro</td><td>He landed at Voro</td></tr>
+<tr><td><b>84</b></td><td>He amo, he iri, he oho</td><td>He carried the body, he went up</td></tr>
+<tr><td><b>85</b></td><td>He manau Kainga:</td><td>Kainga throught:</td></tr>
+<tr><td><b>86</b></td><td>A uta ho a Vaha ana oho ro ana oho mai a nei, he mate ia au, ana oho a uta ekore ravaa mai</td><td>He will go, maybe, to the interior But if he comes here, I shall kill him If he goes to the interior, I won't be able to catch him</td></tr>
+<tr><td><b>87</b></td><td>He noho Kainga</td><td>Kainga stayed there</td></tr>
+<tr><td><b>88</b></td><td>He ui ai Vaha, e oho no mai era, e amo no mai era i te poki tingai era</td><td>He saw Vaha walking, carring on his shoulders the body of the child he had killed</td></tr>
+<tr><td><b>89</b></td><td>A Kainga i ka ui atu</td><td>Kainga was watching</td></tr>
+<tr><td><b>90</b></td><td>Ka huri mai, ka turu mai</td><td>He [Vaha] turned towards him, he approached</td></tr>
+<tr><td><b>91</b></td><td>He manau Kainga:</td><td>Kainga thought,</td></tr>
+<tr><td><b>92</b></td><td>He mate koe ia au</td><td>You will be killed by me</td></tr>
+<tr><td><b>93</b></td><td>He oho mai a Vaha, he tuu mai ki tupuaki ki a Kainga:</td><td>When Vaha came near, Kainga asked:</td></tr>
+<tr><td><b>94</b></td><td>He ui:</td><td></td></tr>
+<tr><td><b>95</b></td><td>Ko ai koe?</td><td>Who are you?</td></tr>
+<tr><td><b>96</b></td><td>He ki mai a Vaha:</td><td>Vaha answered:</td></tr>
+<tr><td><b>97</b></td><td>Ko Vaha ko te toa o Huri-avai</td><td>Vaha, the enemy of Huri-avai</td></tr>
+<tr><td><b>98</b></td><td>He ki Kainga:</td><td>Kainga said:</td></tr>
+<tr><td><b>99</b></td><td>E ko Kainga ko te toa o Vaha</td><td>I am Kainga, the enemy of Vaha</td></tr>
+<tr><td><b>100</b></td><td>He tingai Kainga ia Vaha</td><td>Kainga killed Vaha</td></tr>
+<tr><td><b>101</b></td><td>He mate a Vaha</td><td>Vaha died</td></tr>
+<tr><td><b>102</b></td><td>He too i te poki a Kainga</td><td>Kainga took his child</td></tr>
+<tr><td><b>103</b></td><td>He mau, he tangi, he hata i runga i te ahu itiiti ko Ainini te ingoa</td><td>He carried him, hie wept, and put him on small ahu called Ainini</td></tr>
+<tr><td><b>104</b></td><td>He hoki mai Kainga, he amo i te ika ia Vaha</td><td>Kainga went back, he carried Vaha's body</td></tr>
+<tr><td><b>105</b></td><td>He oho, he tuu ki Revapu</td><td>He went and arrived at Revapu</td></tr>
+<tr><td><b>106</b></td><td>He rere hakahou ki haho ki te tai, he kau</td><td>He entered into the sea and swam</td></tr>
+<tr><td><b>107</b></td><td>He oho ararua ko te ika ko Vaha</td><td>He arrived with the body of Vaha</td></tr>
+<tr><td><b>108</b></td><td>He tomo ki te motu</td><td>He landed on the island</td></tr>
+<tr><td><b>109</b></td><td>He amo, he iri, he eke, he iri, he oho ki te potu o te motu ira te tangata etoru-te-anga-huru</td><td>He carried the body, he went up and arrived on the top of the islet on which there were thirty men</td></tr>
+<tr><td><b>110</b></td><td>He vaai i te ika tangata, he horehore i te kiko, he tao ki te aro hainga, ki te aro kauhanga</td><td>He gave them the body, they cut the meat and they cooked it under their armpits and between their thighs</td></tr>
+<tr><td><b>111</b></td><td>He inaemae no, he too mai, he kai, he te ahi mo tunuhanga ina he ahi, ina he kona mo ka o te umu he kai no ai, peiraa i hatui ki te manga hainga no ki te manga kauhanga, he ka kai roa avai</td><td>This meat was raw and they ate it thus because they had no fire for cooking and no space to make an earth oven, so they only heated the meat under their armpits and between their thighs and devoured it all</td></tr>
+<tr><td><b>112</b></td><td>He hoki mai a Moa, he keri i te kumara, i te uhi, he kato i te rau, he hahati i te toa</td><td>Moa came back, he dug out sweet potatoes, yams, plucked sweet potato leaves and broke off some sugar cane</td></tr>
+<tr><td><b>113</b></td><td>He hoki, he tuu Moa ki te hare</td><td>He came back and arrived at his house</td></tr>
+<tr><td><b>114</b></td><td>He too mai i te hukahuka, he puhi i te umu, he ootu te umu, hr uru i te umu, he tao i te uhi, i te kumara, i te rau</td><td>He picked up firewood, lighted the earth oven, made it warm and spread out the stones of the oven, put in it yams, sweet potatoes, and leaves</td></tr>
+<tr><td><b>115</b></td><td>He puapua hai maea a runga a te uhi, a te kumara, he pua hai taueve, he pengopengo, he tanu hai oone</td><td>He put stones and then grass on the yams and the sweet potatoes, covered the hole with grass and covered it with soil</td></tr>
+<tr><td><b>116</b></td><td>He oti, he oho ki roto ki te hare, he too mai i te kupenga, he haka-rivariva i te kupenga, viri, he hohora, he oti te hohora, he hakarivariva, he viri hakahou i te kupenga</td><td>When he was through, he went into the house, he look a net, he mended it, unrolled it, spread it on the ground nicely, and rolled it up again</td></tr>
+<tr><td><b>117</b></td><td>He ahiahi moikoiko, he maoa i te umu</td><td>When evening was darkening, his oven was cooked</td></tr>
+<tr><td><b>118</b></td><td>He too mai i te rau toa, he hohora, he papa i te kumara ki runga, i te uhi, i te rau</td><td>He took sugar cane leaves and spread them and heaped the sweet potatoes, the yams, and the leaves on them</td></tr>
+<tr><td><b>119</b></td><td>He hera te hai o tau popo kai era</td><td>He wrapped into bundles the heap of food</td></tr>
+<tr><td><b>120</b></td><td>He too mai, he hakapa te kupenga, he amo, he iri i te po-haha</td><td>He took the bundles, he put them together with the net, carrying them on his back, and set out when it was dark</td></tr>
+<tr><td><b>121</b></td><td>He iri, he oho, he tuu ki Vaipu</td><td>He went, arrived at Vaipu</td></tr>
+<tr><td><b>122</b></td><td>He too i te kupenga, he hakarere</td><td>He took his net and left it there</td></tr>
+<tr><td><b>123</b></td><td>He amo hakahou, he oho mai, he tuu ki Hanga-o-honu</td><td>He threw his load on his shoulders again, he went and arrived at Hanga-o-honu</td></tr>
+<tr><td><b>124</b></td><td>He iri, he tuu ki Mahatua</td><td>He went on, arrived at Mahatua</td></tr>
+<tr><td><b>125</b></td><td>He iri, he oho, he tuu ki maunga ki Vai-heva</td><td>He climbed and arrived at the hill of Vai-heva</td></tr>
+<tr><td><b>126</b></td><td>He hakarere i te popo etahi tumu niu</td><td>He laid the bundle near the trunk of niu tree</td></tr>
+<tr><td><b>127</b></td><td>He pao mai e varu tuke o te niu he too mai, he hakapa ki popo</td><td>He cut eight branches, he took them and put them with the bundle</td></tr>
+<tr><td><b>128</b></td><td>He amo, he oho, he tuu ki te tiamo</td><td>He threw it on his back, he went and arrived at the place where people were lowered</td></tr>
+<tr><td><b>129</b></td><td>I ka tuu atu ko te tangata e hauru roa i raro i te pu</td><td>When he arrived the people slept in the ditches</td></tr>
+<tr><td><b>130</b></td><td>He oho ka rua pu, he tangata toraro, he oho hakahou ka toru pu, peiraa, he oho hakahou ka ha pu, peiraa te tangata, he oho hakahou ka rima pu, he oho hakahou ka ono pu, he oho hakahou ka hitu pu, he oho hakahou ka varu pu, he tangata toraro e hauru roa</td><td>He went to the second hole, there were people in, he went to the third hole, it was the same, he went to fourth and it was the same, he went to the fifth, the sixth, the seventh and eighth and there were people sleeping in them</td></tr>
+<tr><td><b>131</b></td><td>E oho hakahou etoru tangata o te hihi o te opata</td><td>Three men were on the edge of the cliff</td></tr>
+<tr><td><b>132</b></td><td>He turu ki raro ki raro ki te opata, erua hoki tangata tangata mounga ko te hauru ro ana</td><td>He descended the cliff and there were there two people, the last ones, who slept</td></tr>
+<tr><td><b>133</b></td><td>He turu, he topa, he ui:</td><td>He went down and asked:</td></tr>
+<tr><td><b>134</b></td><td>He korua</td><td>Who are you?</td></tr>
+<tr><td><b>135</b></td><td>He hakahoki mai a roto a te ana:</td><td>They answered from the interior of the cave:</td></tr>
+<tr><td><b>136</b></td><td>Ko ai koe</td><td>Who are you?</td></tr>
+<tr><td><b>137</b></td><td>Ko au ko Moa</td><td>I am Moa</td></tr>
+<tr><td><b>138</b></td><td>He rangi mai:</td><td>They wept:</td></tr>
+<tr><td><b>139</b></td><td>Aue repa e, ka oho mai</td><td>Alas, young man, come here</td></tr>
+<tr><td><b>140</b></td><td>He ki a Moa:</td><td>Moa said:</td></tr>
+<tr><td><b>141</b></td><td>He mee o tangi vave mai anira o otea aut</td><td>Do not cry best I would be surprised by the dayligh</td></tr>
+<tr><td><b>142</b></td><td>Ka too atu te hai mai tooku ngao"</td><td>Take the bundle from my back"</td></tr>
+<tr><td><b>143</b></td><td>He too, he eke a Moa, he oo ki roto ki te ana</td><td>They took it and Moa climbed into the cave</td></tr>
+<tr><td><b>144</b></td><td>He mataki i te popo, he tuhaa i te toa</td><td>He opened the bundle and distributed the sugar cane</td></tr>
+<tr><td><b>145</b></td><td>He ki Moa:</td><td>Moa said:</td></tr>
+<tr><td><b>146</b></td><td>Mo hakavaivai i te haha ka kai te toa</td><td>Eat the sugar cane to make your mouths wet</td></tr>
+<tr><td><b>147</b></td><td>He tuhaa hakahou i te kumara, he tuhaa hakahou i te uhi, he tuhaa hakahou i te rau</td><td>He distributed the sweet potatoes, yams, and leaves</td></tr>
+<tr><td><b>148</b></td><td>He ki Moa:</td><td>Moa said:</td></tr>
+<tr><td><b>149</b></td><td>He mee o kai vave e hoki au, ana kai iho</td><td>Do not eat yet as I am going back: then eat</td></tr>
+<tr><td><b>150</b></td><td>Heui Moa:</td><td>Moa asked:</td></tr>
+<tr><td><b>151</b></td><td>He te ivi o Pere-rokiroki?</td><td>Where are the bones of Pere-rokiroki?</td></tr>
+<tr><td><b>152</b></td><td>He ki mai kia Moa:</td><td>They said to Moa:</td></tr>
+<tr><td><b>153</b></td><td>Ai raro era</td><td>Here below they are</td></tr>
+<tr><td><b>154</b></td><td>He ki Moa:</td><td>Moa said:</td></tr>
+<tr><td><b>155</b></td><td>Ka turu, ka too mai</td><td>Go down and bring them</td></tr>
+<tr><td><b>156</b></td><td>He turu, he too mai, he tuu mai</td><td>They went down, they took them and came back</td></tr>
+<tr><td><b>157</b></td><td>He titingi i te ivi rae, he hakaparehe, he rivariva, he hahau ki runga ki tau tuke niu era amo oho era</td><td>He broke it into pieces first, shaped it, tied it on the end of a coconut branch he had taken with him when coming</td></tr>
+<tr><td><b>158</b></td><td>He here hiohio i runga i te tuke niu</td><td>He lashed the bone firmly on the coconut branch</td></tr>
+<tr><td><b>159</b></td><td>He ui hakahou Moa:</td><td>Then Moa asked:</td></tr>
+<tr><td><b>160</b></td><td>I he te timo e noho nei?</td><td>Where do the killers stay?</td></tr>
+<tr><td><b>161</b></td><td>He ki mai te tangata o roto o te ana ko Ana-te-ava-nui:</td><td>The people of the cave Ana-te-ana-nui said:</td></tr>
+<tr><td><b>162</b></td><td>Na i te kona ena</td><td>At this place</td></tr>
+<tr><td><b>163</b></td><td>He too Moa i tau tuke niu era i runga te mangai ivi tangata</td><td>Moa took the brabch of coconut thee to which the hook of human bone was fixed</td></tr>
+<tr><td><b>164</b></td><td>He pao e Moa ki runga, ki te kona noho era o te timo</td><td>Moa seized something above the place where the warriors stood</td></tr>
+<tr><td><b>165</b></td><td>He hiohio, he ki:</td><td>After having made his grip firm he said:</td></tr>
+<tr><td><b>166</b></td><td>Ka (o)ho mai, ka mau ananake, ana rangi:</td><td>You come, seize it all and when they shout,</td></tr>
+<tr><td><b>167</b></td><td>'Ka haro au erunga e'</td><td>'Lift us up,'</td></tr>
+<tr><td><b>168</b></td><td>Ka ruruku mai, ka too te rua tuke ka hakarau, ka ruruku mai peira te toru, peira te ha, peira te rima, peira te ono, peira te hitu, peira te varu</td><td>you pull the net down, take another hook and do the same with two, three, four, five, six, seven, eight [hooks]</td></tr>
+<tr><td><b>169</b></td><td>Ava varu tuke ana hakahiohio, ka ruruku mai ana, topa mai a runga a te taura, korua ana iri atu</td><td>Catch them with the eight hooks and pull down the net, lower it and go up</td></tr>
+<tr><td><b>170</b></td><td>Ata kahara korua ia au ana, ui korua ia au"</td><td>You take care of my relatives and look after them"</td></tr>
+<tr><td><b>171</b></td><td>He tangi Moa, ku oti a te vananga, te hatu oira i hakaaroha ai ki te tangata ona</td><td>After finishing his explanations Moa wept because he felt sorry for his people</td></tr>
+<tr><td><b>172</b></td><td>He oti te tangi, he ki:</td><td>His weeping ended, he said:</td></tr>
+<tr><td><b>173</b></td><td>Ka noho korua!</td><td>Farewel</td></tr>
+<tr><td><b>174</b></td><td>O ravaa au e te taua, he hoki au"</td><td>I shall go back lest the war party will catch me"</td></tr>
+<tr><td><b>175</b></td><td>He hoki mai a Moa, he iri, he oho mai raro mai te opota, he tuu ki te ngangata era erua</td><td>Moa returned, he climbed from below the cliff and he arrived again where the two people were</td></tr>
+<tr><td><b>176</b></td><td>He tuu hakahou ki te ngangata era etoru e hauru no ana</td><td>He arrived again where three people were sleeping</td></tr>
+<tr><td><b>177</b></td><td>He ea ki runga, he tere, he oho mai ki Maunga Teatea, ki Mahatua</td><td>When he reached the top, he fled, and went to Mount Teatea, to Mahatua</td></tr>
+<tr><td><b>178</b></td><td>He hipa ki te miritonu, he too mai, he mau ki te rima</td><td>He looked for seaweed, and took some in his hand</td></tr>
+<tr><td><b>179</b></td><td>He oho, he tuu ki Vaipu, ki te kupenga, he too mai Vaipu</td><td>He returned at Vaipo to his net to take from Vaipu</td></tr>
+<tr><td><b>180</b></td><td>He amo ki te ngao, he turu, he oho, he tuu ki te hare</td><td>He put it on his back, he went down and arrived at his house</td></tr>
+<tr><td><b>181</b></td><td>He moe ro ana te vie</td><td>His wife was still sleeping</td></tr>
+<tr><td><b>182</b></td><td>He hohora i te kupenga a runga a te hare, he hukihuki i te miritonu ki runga ki te kupenga ki ki ai te tangata mai tai ia</td><td>He spread the net on the house and spread the seaweed on it so that people would think he had come from the beach</td></tr>
+<tr><td><b>183</b></td><td>He uru ki roto ki te hare, he moe ararua ko te vie, he pangahaa, he hauru kai roa te hauruhanga</td><td>He entered his house, he stretched beside his wife, he fell asleep but his sleep was not long</td></tr>
+<tr><td><b>184</b></td><td>I vouro ai te karanga:</td><td>A clamor sounded:</td></tr>
+<tr><td><b>185</b></td><td>Ku pae a taau taua, e tai e</td><td>War is on you O people of the shore</td></tr>
+<tr><td><b>186</b></td><td>He veveri hakahou a Moa, he ara</td><td>Moa woke with a start</td></tr>
+<tr><td><b>187</b></td><td>He ki te vie:</td><td>His wife said:</td></tr>
+<tr><td><b>188</b></td><td>E ia koe o peaha</td><td>This is on account of you</td></tr>
+<tr><td><b>189</b></td><td>He ki Moa:</td><td>Moa replied:</td></tr>
+<tr><td><b>190</b></td><td>Kai ma mai o nga kope a peaha</td><td>I do not know, perhaps the men by themselves</td></tr>
+<tr><td><b>191</b></td><td>He ootea</td><td>The day broke</td></tr>
+<tr><td><b>192</b></td><td>He turu te timo, he topa te timo ki te haha o te ana</td><td>The warriors went down to the mouth of the cave</td></tr>
+<tr><td><b>193</b></td><td>He hakarivariva te tangata o roto o te ana o Ana-te-ava-nui</td><td>The people of the cave of Ana-te-ava-nui had made their preparations</td></tr>
+<tr><td><b>194</b></td><td>He pao i te tuke rae i runga, a te rua, te toru, te ha, te rima</td><td>The hook of bone caught, the second, the third, the fourth, the fifth</td></tr>
+<tr><td><b>195</b></td><td>He ruruku mai te ono, te hitu</td><td>The sixth caught, the seventh</td></tr>
+<tr><td><b>196</b></td><td>Ka ruruku ko ia te varu</td><td>The eighth also caught</td></tr>
+<tr><td><b>197</b></td><td>He topa mai te timo ki roto ki te ana o Ana-te-ava-nui, i roto i te kupenga te timo tangata o Miru</td><td>The warriors were dragged into the cave of Ana-te-ava-nui, within the net were the warriors of Miru</td></tr>
+<tr><td><b>198</b></td><td>He too e te tangata o roto o te ana o Ana-te-ava-nui, he tingai ararua timo, he hakarere i roto ana i te ana</td><td>The people within the cave of Ana-te-ava-nui drew in [the net], they killed the two warriors, and left them in the cave</td></tr>
+<tr><td><b>199</b></td><td>Hr eke ro ai te tangata o roto o te ana a runga ana a te taura, he tahuti</td><td>The people from within the cave climbed up by the rope, they fled</td></tr>
+<tr><td><b>200</b></td><td>He iri, he tuu ki tau tangata era erua</td><td>They climbed up and reached the two men [above]</td></tr>
+<tr><td><b>201</b></td><td>He tingai, he tuu ki te tangata era etoru o te hihi o te opata</td><td>They killed them and reached those three men on the edge of the cliff</td></tr>
+<tr><td><b>202</b></td><td>He tingai</td><td>They killed them</td></tr>
+<tr><td><b>203</b></td><td>He tuu ki te tangata o raro o te pu, he tingai e rima te angahuru a vavaru pu</td><td>They came to the people in the hole, they killed fifty in the eight holes</td></tr>
+<tr><td><b>204</b></td><td>He tikea te tangata a Moa, ina kai tingai</td><td>[When] they recognized the people of Moa, they did not kill them</td></tr>
+<tr><td><b>205</b></td><td>He rangi,</td><td>They called out,</td></tr>
+<tr><td><b>206</b></td><td>Ka noho korua tumu o mate i te terehanga</td><td>Stay, do not tire your knees by running away</td></tr>
+<tr><td><b>207</b></td><td>He noho tau ngangata era</td><td>Those people remained</td></tr>
+<tr><td><b>208</b></td><td>He tingai i te tangata o Miru, te vie, te poki, he tingai tahi</td><td>They killed the people of Miru, the women, the children were killed alike</td></tr>
+<tr><td><b>209</b></td><td>He vae i te vie rivariva te tangata o roto o te ana o Ana-te-ava-nui</td><td>The people from within the cave of Ana-te-ava-nui chose the good-looking women</td></tr>
+<tr><td><b>210</b></td><td>He vae koe i taau o te vie</td><td>You pick out for yourself from among the women</td></tr>
+<tr><td><b>211</b></td><td>He vae hoki au i taaku o te vie, ananake pehu mee ana"</td><td>I also am selecting mine of the women, all are doing likewise"</td></tr>
+<tr><td><b>212</b></td><td>He tuu te taua ki te kona ko Te Hukinga-heru</td><td>They arrived at a place called Hukinga-heru</td></tr>
+<tr><td><b>213</b></td><td>He rangi ki haho ki te motu o Marotiri:</td><td>They called over to the island of Morotiri:</td></tr>
+<tr><td><b>214</b></td><td>E haho e, ka rere taura ko te Pua-hauhau Kuravaana</td><td>"Outside there, Pua-hauhau and Kuravaana [the two enemies] fell from the rope</td></tr>
+<tr><td><b>215</b></td><td>He hoki te taua o uta</td><td>The fighting returned to the interior</td></tr>
+<tr><td><b>216</b></td><td>He tingai i te tangata, i te vie, i te poki</td><td>They killed the men, the woman, and the children</td></tr>
+<tr><td><b>217</b></td><td>He rere te mata-toa haho o te motu ki haho ki te tai</td><td>The warriors out on the islet jumped into the sea</td></tr>
+<tr><td><b>218</b></td><td>He kau, he oho, he tomo a Oma-mamama</td><td>They swam to the shore where they landed in Oma-mamama</td></tr>
+<tr><td><b>219</b></td><td>He tingai i te tangata</td><td>They killed the men</td></tr>
+<tr><td><b>220</b></td><td>He tuu ki Ana-havea, he tingai</td><td>They went to Ana-havea killing</td></tr>
+<tr><td><b>221</b></td><td>He tere a Poie-nuinui-a-tuki ananake toona nga taina</td><td>Poie-nuinui-a-tuki fled with all his brothers</td></tr>
+<tr><td><b>222</b></td><td>He tingai te tangata, he tutute ki a Poie ki Orohie Poie, ki ahu Puoko ko taua nui takoa;</td><td>They killed the men, they pursued Poie to Orohie, to ahu Puoko, where all engaged in a big fight;</td></tr>
+<tr><td><b>223</b></td><td>ki Maio, ki Maunga Toatoa Poie ko taua nui takoa;</td><td>to Maio, to Mount Toatoa went Poie, where much fighting look place;</td></tr>
+<tr><td><b>224</b></td><td>ki moai Anonga-nonga Poie, te taua takoa;</td><td>to the statue Anonganonga went Poie, where fighting took place;</td></tr>
+<tr><td><b>225</b></td><td>ki Hanga-te-tenga Poie te taua nui takoa;</td><td>to Hanga-te-tenga went Poie where fighting took place;</td></tr>
+<tr><td><b>226</b></td><td>ki Runga-vae, ki Ana-vaero, ki Oroi, ki Akahanga</td><td>to Runga-vae, to Ana-vaero, to Oroi, to Akahanga</td></tr>
+<tr><td><b>227</b></td><td>He iri a uta Poie, e iri takoa te taua ki te Rapa-tahi-auka</td><td>Poie fled to the interior, fighting took place at Rapa-tahi-auka</td></tr>
+<tr><td><b>228</b></td><td>Poie ki Haupuamea, Poie ki te Miro-oone, Poie ko taua nui takoa</td><td>Poie [fled] to Haupua-mea Poie [fled] to Miro-oone where fighting took place</td></tr>
+<tr><td><b>229</b></td><td>He tute era te Hotu-iti ko Kainga, he rangi Kainga,</td><td>The Hotu-iti [warrior] Kainga pursued [Poie] Kainga shouted,</td></tr>
+<tr><td><b>230</b></td><td>Ka noho ka hakarere mahaki mo te tau era, mo hakareka o tatou</td><td>Stop, leave that man for another time to make sport for us</td></tr>
+<tr><td><b>231</b></td><td>He hoki te taua ki te Revareva, ki Vai-tea, ki Ava-rangauka-atoroke-hau</td><td>The fighting returned to Revareva, to Vai-tea, to Ava-rangauka-atotore-hau</td></tr>
+<tr><td><b>232</b></td><td>Te taua a Kainga e tingai era i te tangata, i te vie, i te poki</td><td>The fighting of Kainga killed the men, the woman, the children</td></tr>
+<tr><td><b>233</b></td><td>E vie rivariva ana ka hue mo vie mo raua</td><td>The good-looking woman were spared as wives for themselves</td></tr>
+<tr><td><b>234</b></td><td>Ki Apui te taua a Kainga ki Maunga Opipi, ki Ahua</td><td>The war of Kainga went on to Apui, to Mount Opipi, to Ahua</td></tr>
+<tr><td><b>235</b></td><td>I ka tuu atu e hohoko ana te tangata ko Hua-karoa, ko Hua-kangori, etahi-te-angahuru te tangata pehu ingoa ana ananake</td><td>When he arrived, people named Hua-karoa and Hua-kangori, and ten people all bearing similar names were dancing</td></tr>
+<tr><td><b>236</b></td><td>E koa ana i te ao</td><td>They were joyous because of victory</td></tr>
+<tr><td><b>237</b></td><td>He oti Hotu-iti te Tupahotu, o Hotu-iti te mamate te ia raua</td><td>Hotu-iti and Tupahotu were finished, Hotu-iti had been killed by them</td></tr>
+<tr><td><b>238</b></td><td>He ui mai a Hua-kangori ko te taua, he mataku</td><td>Hua-kangari saw the war party and was afraid</td></tr>
+<tr><td><b>239</b></td><td>He oho atu Kainga ananake ko toona tangata</td><td>Kainga and his warriors came</td></tr>
+<tr><td><b>240</b></td><td>He tingai i tau ngangata era e koa ana i to raua ao;</td><td>They killed the people who were celebrating their victory</td></tr>
+<tr><td><b>241</b></td><td>ina kai koa hakahou tingaingai ana e Kainga</td><td>They did not rejoice again since Kainga killed them</td></tr>
+<tr><td><b>242</b></td><td>He piri mai te taua o roto o te ana o Ana-te-ava-nui ki a Kainga</td><td>The warriors from the cave Ana-te-ava-nui joined Kainga </td></tr>
+<tr><td><b>243</b></td><td>He hakapiri ararua taua ko roto ko te ana ko haho ko te motu e tingai era i te tangata, i te vie, i te nga poki</td><td>The two war parties of the cave and of the island joined forces in killing ihe men, the women, and the children</td></tr>
+<tr><td><b>244</b></td><td>He oti tc tangata, ina he tangata toe ko Anakena no te kona i tae tingai ko Vaihu te potu o te painga era</td><td>There were no more people left except in Anakena and from the place not attacked in Vaihu, the point on the other side</td></tr>
+<tr><td><b>245</b></td><td>Ku oti a Hotu-iti te tingai peiraa Hanga-o-honu</td><td>The Hotu-iti were exterminated as were Hanga-o-honu</td></tr>
+<tr><td><b>246</b></td><td>Ka tuu ro ki Mahatua</td><td>They reached Mahatua</td></tr>
+<tr><td><b>247</b></td><td>He hoki te taua a Ana-te-ava-nui</td><td>The fight went back toward Ana-te-ava-nui</td></tr>
+<tr><td><b>248</b></td><td>He too i te tangata etahi ko Paoa-aurevera aana te ura, te ika, te toa</td><td>They captured a man named Paoa-aurevera his lobsters, fish, and sugar cane</td></tr>
+<tr><td><b>249</b></td><td>He too i tau ika era ko Paoa-aurevera, he amo, he hoki ki tua ki roto ki te ana, ki Ana-te-ava-nui</td><td>They took the victim, Paoa-aurevera, they carried him, they returned to the other side to the cave, to Ana-te-ava-nui</td></tr>
+<tr><td><b>250</b></td><td>He puhi te umu, he tao i tau ika timo era i tau ika ko Paoa-aurevera, te toru ika i tao</td><td>They lit the oven, they cooked that enemy victim, that victim Paoa-aurevera, the third victim to be cooked</td></tr>
+<tr><td><b>251</b></td><td>He ootu, he maoa, he kai</td><td>They baked, cooked, and ate</td></tr>
+<tr><td><b>252</b></td><td>He ata i te ana noho era o raua i roto i te ana tau ika era etoru</td><td>They carved images of those three victims in the caves in which they stayed</td></tr>
+<tr><td><b>253</b></td><td>He kai atu, he hoki te taua a Kainga ki Ana-havea</td><td>Enough for that, the fight of Kainga goes back to Ana-havea</td></tr>
+<tr><td><b>254</b></td><td>He tao takoa to raua o te tangata mo kai</td><td>They also cooked their victims to eat them</td></tr>
+<tr><td><b>255</b></td><td>He ea mai te tangata o Ana-te-ava-nui</td><td>The men of the cave Ana-te-ava-nui came out</td></tr>
+<tr><td><b>256</b></td><td>He noho i Mahatua</td><td>They stayed in Mahatua</td></tr>
+<tr><td><b>257</b></td><td>He oho te tangata, he too mai koe i taau vie, te kope era, te kope era hoki ananake</td><td>The men came, every one took a woman for himself, the young men, all the young men</td></tr>
+<tr><td><b>258</b></td><td>He oho mai te tangata a Kainga</td><td>The men of Kainga came</td></tr>
+<tr><td><b>259</b></td><td>He noho i Potu-te-rangi</td><td>They stayed at Potu-te-rangi</td></tr>
+<tr><td><b>260</b></td><td>He too mai i to raua o te vie etahi-te-angahuru te vie kataki no tangata ararua painga</td><td>The men of both parties each had ten women</td></tr>
+<tr><td><b>261</b></td><td>He matau toroto to te ana ko te Toki-heu, ko te Toki-punipini, ko te Toki-rengorengo</td><td>The valiant warriors in the cave were Toki-heu, Toki-punipuni, Toki-rengorengo</td></tr>
+<tr><td><b>262</b></td><td>He matau hoki to haho to te motu to Marotiri ko Ui, ko Katu, ko Mohani, ko te Hihi-o-pirato, ko te Vekeveke-o-pirato</td><td>The valiant warriors from the islet of Marotiri were Ui, Katu, Mohani, Hihi-o-pirato, Vekeveke-o-pirato</td></tr>
+<tr><td><b>263</b></td><td>He hakaai i te poki ararua painga</td><td>Both bands procreated children</td></tr>
+<tr><td><b>264</b></td><td>He porekoreko te poki</td><td>Children were born</td></tr>
+<tr><td><b>265</b></td><td>He hangai;</td><td>They were nursed;</td></tr>
+<tr><td><b>266</b></td><td>he nunui ararua painga ko tua ko te ana, ko haho ko te motu</td><td>they grew up in the two bands, that of the cave and that of the islet</td></tr>
+<tr><td><b>267</b></td><td>Korokorohua te nga a poki, he hakamaa, he tau te taua tautanga te nga poki</td><td>When the children were grown up they were taught, the children were instructed in war</td></tr>
+<tr><td><b>268</b></td><td>He maa te tau o te taua</td><td>They became experienced for the time of fighting</td></tr>
+<tr><td><b>269</b></td><td>He tuu ki toona tau</td><td>The time arrived</td></tr>
+<tr><td><b>270</b></td><td>E iri te taua ki a Poie mo ira i hakarere era i tau taua rae era</td><td>The war party marched out against Poie who had been spared in the first war</td></tr>
+<tr><td><b>271</b></td><td>Iri te taua i te hora era o te poa</td><td>The warriors set out in the morning</td></tr>
+<tr><td><b>272</b></td><td>He tuu ki Tuutapu</td><td>They arrived at Tuu-tapu</td></tr>
+<tr><td><b>273</b></td><td>He ui ia Poie i roto i te hare ina o roto</td><td>They looked for Poie in his house but he was not within</td></tr>
+<tr><td><b>274</b></td><td>I tai i te ika tuku</td><td>He was net fishing in the sea</td></tr>
+<tr><td><b>275</b></td><td>Erua no mee o roto o te hare;</td><td>Two things were in the house;</td></tr>
+<tr><td><b>276</b></td><td>he hungavai ana o Poie ararua ko taana uka</td><td></td></tr>
+<tr><td><b>277</b></td><td>Te hungavai o Poie-nuiuui-a-tuki ko Maikuku, hungavai rakerake</td><td>the father-in-law of Poie-nuinui-a-tuki was Maikuku, a bad father-in-law</td></tr>
+<tr><td><b>278</b></td><td>He ki Maikuku ki te mata-toa o Tupahotu:</td><td>Maikuku said to the warriors of Tupahotu</td></tr>
+<tr><td><b>279</b></td><td>Ana hakaea au i tooku marengo ki haho, i tai Poie;</td><td>If I show my bald head outside, Poie will be in the sea;</td></tr>
+<tr><td><b>280</b></td><td>ana tae hakaea ki haho i tooku marengo;</td><td>if I do not show my bald head outside,</td></tr>
+<tr><td><b>281</b></td><td>ka maa no korua i roto i te hare</td><td>you will know that me is in the house</td></tr>
+<tr><td><b>282</b></td><td>He ea ta uka era a Maikuku he ohu:</td><td>The daughter of Maikuku went out and shouted:</td></tr>
+<tr><td><b>283</b></td><td>E Poie-nuinui-a-tuki e, i mua ia koe taau taua hatupaki</td><td>O Poie-nuinui-a-tuki, your enemies are upon you</td></tr>
+<tr><td><b>284</b></td><td>Hatupaki verevereu verevereu Matangi-a-tuu-tapu e</td><td>There are many, many men from the village Matangi-a-tuu-tapu</td></tr>
+<tr><td><b>285</b></td><td>He taua o taau e Maikuku rakerake e, mo Poie mo toou hunonga, ika nui o te Hakataha pei nui"</td><td>Maikuku is your enemy, he is bad to Poie, to his son-in-law, the big fish [victim] of Hakataha"</td></tr>
+<tr><td><b>286</b></td><td>He oho te taua, he piri ki a Poie</td><td>The enemies went to meet Poie</td></tr>
+<tr><td><b>287</b></td><td>He tute ia Poie ki Hanga-roa, ki Apina-iti, ki Apina-nui, ki Hanga-piko, ki Mataveri</td><td>They pursued Poie to Hanga-roa, to Apina-iti, to Apina-nui, to Hanga-piko, to Mataveri</td></tr>
+<tr><td><b>288</b></td><td>He rere ki haho ki te tai ananake ko te taina a Poie e kau, he oho ki te motu ko taua nui takoa</td><td>All the brothers of Poie jumped into the water and swam to the rocks, and all the enemies did the same</td></tr>
+<tr><td><b>289</b></td><td>He tomo Poie ki te motu ananake ko taana nga taina</td><td>Poie landed at the island with all his brothers</td></tr>
+<tr><td><b>290</b></td><td>He tuu takoa atu te taua</td><td>The enemies arrived too</td></tr>
+<tr><td><b>291</b></td><td>He rere hakahou mai Poie ko taua nui takoa</td><td>Poie jumped again into the water and all the enemy</td></tr>
+<tr><td><b>292</b></td><td>He tomo Atepu</td><td>He landed at Atepu</td></tr>
+<tr><td><b>293</b></td><td>He tere, he iri ki runga ko taua nui takoa</td><td>He fled, he went up and all the enemy [followed]</td></tr>
+<tr><td><b>294</b></td><td>He rava te taina rae, he rava karua, he rava ka toru, he rava ka ha</td><td>The enemies caught the first brother, they caught the second, they caught the third, they caught the fought</td></tr>
+<tr><td><b>295</b></td><td>Etahi i ngaro ko Taku-hauuri</td><td>One called Taku-hauuri disappeared</td></tr>
+<tr><td><b>296</b></td><td>He too ia Poie, he mau, he iri</td><td>They took Poie, they held him, they took him with them</td></tr>
+<tr><td><b>297</b></td><td>He tangi Poie:</td><td>Poie cried:</td></tr>
+<tr><td><b>298</b></td><td>Piri nui te toto e nga hoa e, piri nui tukaki nui</td><td>The abundant blood of the brothers was mixed, it has been put together</td></tr>
+<tr><td><b>299</b></td><td>He ea ki runga ki Orongo ananake te taua</td><td>The enemies went up to Orongo</td></tr>
+<tr><td><b>300</b></td><td>He hakapiri tahi te taua</td><td>One came near the enemy</td></tr>
+<tr><td><b>301</b></td><td>He oho mai te poki:</td><td>A child came:</td></tr>
+<tr><td><b>302</b></td><td>Ka vaai mai tau korohua ki a au</td><td>Give me this old man</td></tr>
+<tr><td><b>303</b></td><td>He too Kainga, he avai ki tau poki era ia Poie</td><td>Kainga took him, he gave Poie to the child</td></tr>
+<tr><td><b>304</b></td><td>He too mai tau poki era ko Kirireva te ingoa o tau poki era</td><td>That child took him Kirireva was the name of that child</td></tr>
+<tr><td><b>305</b></td><td>He too mai ia Poie, he kaka-maroa</td><td>He took Poie, he made him stand</td></tr>
+<tr><td><b>306</b></td><td>He too mai hai rau toa, he hai ahaho a te hakari o Poie</td><td>He took sugar-cane leaves, with them he wrapped the body of Poie</td></tr>
+<tr><td><b>307</b></td><td>He pengopengo te rau toa i runga i te hakari</td><td>He covered the body entirely with sugar-cane leaves</td></tr>
+<tr><td><b>308</b></td><td>He too mai tau poki era ko Kirireva i te ahi, he tutuora ia Poie hai ahi</td><td>The child Kirireva took fire, burned Poie alive</td></tr>
+<tr><td><b>309</b></td><td>He tipatipa te hakari i te ahi, e hu era te ahi, i te vera i te ahi</td><td>His body was shaking under the fire, the flames of the fire, the heat of fire</td></tr>
+<tr><td><b>310</b></td><td>He mate Poie</td><td>Poie died</td></tr>
+<tr><td><b>311</b></td><td>He too tau poki era</td><td>Kainga took the child, they went to eat</td></tr>
+<tr><td><b>312</b></td><td>He oho atu, he kai atu, he hoki te taua mai Orongo ki Mataveri, e kimi ana i te tangata, i te vie, i te poki toenga</td><td>The soldiers returned from Orongo to Mataveri searching for the men, woman, and children who were left</td></tr>
+<tr><td><b>313</b></td><td>Ki Hanga roa ki Vakapiko, ki Ana-o-hoka ira Oho-taka-tore ananake ko taana nga poki</td><td>They passed to Hanga-roa, to Vakakipo, to Ana-o-hoka where lived Oho-takatore with all his children</td></tr>
+<tr><td><b>314</b></td><td>Ko toona tangata ina kai tingai</td><td>They did not kill them</td></tr>
+<tr><td><b>315</b></td><td>He oho mai i Ahu-te-peu, ki Ohau, ki Maitakitemoa, ki Vai-mata, ki Ru-motu, ki Hanga-tavari ki Hangoteo, ki Motu-raunuku, ki Te Emu, ki Papa-te-kena, ki Motu Kau, ki Te Ava, ki Hanga-o-Hiro</td><td>They came to Ahu-te-peu, to Ohau, to Maitakitemoa, to Vai-mata, to Ru-motu, to Hanga-tavari,to Hangoteo, to Motu-raunuku, to Te-Emu, to Papa-te-kena, to Motu Kau, to Te Ava, to Hanga-o-Hiro</td></tr>
+<tr><td><b>316</b></td><td>E tingai hakamaomao era ki Hiramoko, ki te Hare-titaa</td><td>They killed the people to the bay of Hira-moko and to Hare-titaa</td></tr>
+<tr><td><b>317</b></td><td>E too, oho era</td><td>They plundered and they left</td></tr></table>
+</div>
+﻿<script type="text/javascript">
+            function showHide(element_id) {
+                if (document.getElementById(element_id)) { 
+                    var obj = document.getElementById(element_id); 
+                    if (obj.style.display != "block") { 
+                        obj.style.display = "block";
+                    }
+                    else obj.style.display = "none";
+                }
+                else alert("Элемент с id: " + element_id + " не найден!"); 
+            }   
+        </script>
+</body>
+</html>

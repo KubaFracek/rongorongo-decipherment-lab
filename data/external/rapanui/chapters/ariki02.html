@@ -1,0 +1,161 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" 
+  "http://www.w3.org/TR/html4/strict.dtd"><html>
+<head>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon"/>
+<meta http-equiv="Content-Type" content="text/html; charset='utf-8'" >
+<title>
+Rapa Nui Corpus
+</title>
+<script src="http://code.jquery.com/jquery-latest.js"></script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-30089955-2', 'auto');
+  ga('send', 'pageview');
+</script>
+<style type="text/css">
+.row {cursor:pointer}
+h1 {font-family: Courier New, monospace}
+h3 {font-size:20px; font-family: Georgia, serif}
+h4 {font-family: Georgia, serif}
+p {font-family: Georgia, serif}
+A:link {color: black} 
+A:visited  {text-decoration: none;
+ color: black}
+A:active  {text-decoration: none;
+ color: black}
+A:hover  {text-decoration: none;
+ color: black;
+ cursor:pointer}
+.text{
+border: 2px solid #d2dfed;}
+.text td{
+border: 2px solid #d2dfed;
+}
+table{
+border-collapse: collapse;
+width:100%}
+td{
+padding: 8px;
+text-align: justify;
+font-family: Georgia, serif}
+.block1{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+position: fixed;
+width: 90%;
+height: 10%;
+top:0;
+left:11%;}
+.block2{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+padding-top: 2%;
+position: fixed;
+height:100%;
+width:8%;
+top:0;
+left:0;
+}
+.block3{
+background: white;
+border: solid 1px white;
+position:absolute;
+top:11%;
+height:88%;
+overflow: auto;
+width:89%;
+left:9%;}
+.reference{
+color: #2e8b57;}
+abbr{
+color:red;
+font-weight:bold;}
+.border {
+border: 2px solid;
+}
+}
+</style>
+</head>
+<body>
+<div class='block1'><h1 align="center">Rapa Nui Corpus</h1></div>
+<div class='block2' style="float:left; padding-left: 10px">
+<img src='logo.png' height=50>
+<h3><a href='http://rapanui.polycorpora.org'>Home</a></h3>
+<h3><a href='text'>Texts</a></h3>
+<h3><a href='search1'>Search</a></h3>
+</div><div class='block3' style="padding-left: 10px; padding-right: 10px">
+<p><b><a href='ariki'>List of texts</a></b>
+<h3 align='center'><i>[Text 2]</i></h3>
+<h4 align='center'>Alfred Métraux 1937 The Kings of Easter Island // The Journal of Polynesian Society, 46(2) p. 46-47</h4>
+<table class="text" align='justify'>
+<tr><td><b>1</b></td><td>He iri mai Tangaroa raua tōna taina i te po, he amo mai i te kupenga-viri mo te ika mo tuku i Hangatē</td><td>Tangaroa and his brother walked to the beach one night. He was carrying the net kupenga-viri to catch fish at Hangatē</td></tr>
+<tr><td><b>2</b></td><td>He tū i Hangatē he tuku, he ravā te ika, he oho ki Huareva, ki Akahanga</td><td>He arrived at Hangatē, he fished and caught some fish, he went to Huareva and to Akahanga</td></tr>
+<tr><td><b>3</b></td><td>I Ana-vaero he tikera te uha etahi i runga i te maea</td><td>At Ana-vaero he saw a hen on a stone</td></tr>
+<tr><td><b>4</b></td><td>He oho te rima, he tō mai i tau uha era mai runga mai te tau, he mau, he oho, he tū ki Hanga-nui</td><td>He extended his hand, took the hen from its roost, carried it, went away and came to Hanga-nui</td></tr>
+<tr><td><b>5</b></td><td>Ku moe ana Tangaroa i tau uha era i Ana-vaero i moe ro ai</td><td>Tangaroa copulated with this hen in Ana-vaero</td></tr>
+<tr><td><b>6</b></td><td>He mau, he oho mai, he tū ki Hanga-nui te hanga mounga</td><td>He took the hen, he set out walking and arrived at Hanga-nui, at the end of the bay</td></tr>
+<tr><td><b>7</b></td><td>E uru vai i te ika</td><td>He entered the water to catch fish</td></tr>
+<tr><td><b>8</b></td><td>He tomo ararua ko te tangata taina ki uta, he oho ki te Vai-mangaro, he hohapu</td><td>The two brothers came back to the beach and they went to Vaimangaro where they bathed</td></tr>
+<tr><td><b>9</b></td><td>He tō Tangaroa, he tingai ki tau uha era, he umu, he hakatē i tau uha era i roto i te taheta; he noho te kokoma, te hatatu</td><td>Tangaroa took the hen, killed it, plucked it, put it into a basin, in which the stomach of the fowl remained</td></tr>
+<tr><td><b>10</b></td><td>He amo te ika, etahi amo i kupenga, he oho he hoki ararua</td><td>One carried fish, the other the fishing-net, both left and went back</td></tr>
+<tr><td><b>11</b></td><td>He tū ki Tū-tapu a Tangaroa</td><td>Tangaroa arrived at Tū-tapu</td></tr>
+<tr><td><b>12</b></td><td>He noho</td><td>They stayed there</td></tr>
+<tr><td><b>13</b></td><td>He turu te nuahine etahi mai te Hakarava ki te vai ūtu mai Hanga-nui mai raro mai te puna</td><td>An old woman from Hakarava went down to Hanga-nui to draw water out of a well</td></tr>
+<tr><td><b>14</b></td><td>I ka tū atu ko te poki e tangi no ana i roto te taheta, tau poki era he tangi era mai roto mai te hatatu moa</td><td>When she arrived the child was crying in the basin from within the stomach of the hen</td></tr>
+<tr><td><b>15</b></td><td>He oho atu tau nuahine era, he ūtu mai i tāna vai irae, he hoki mai, he tō tau poki era, he hapai, he iri, he ō ki roto ki te hare, he tunu maea vera, haka hopu i te poki hai vai vera, he maitaki, he hakamoe te nuahine, he kimi te nuahine hai vie u, he pavā mo haka-omoomo o tau poki era</td><td>The old woman went and first drew water out of the well, then she carried him in her arms, entered her house, heated stones, washed the child with hot water, made him clean, put him in bed, went looking for someone to suckle the baby</td></tr>
+<tr><td><b>16</b></td><td>He nape te ingoa ko Tu-ki-haka-he-vari te ingoa o te poki era</td><td>She gave him the name of Tu-ki-haka-he-vari (curled-up-as-a-chicken-in-an-egg)</td></tr>
+<tr><td><b>17</b></td><td>He nape te ingoa ko Tu-ki-haka-he-vari te ingoa o te poki era</td><td>[She gave him the name of Tu-ki-haka-he-vari (curled-up-as-a-chicken-in-an-egg)]</td></tr>
+<tr><td><b>18</b></td><td>He hangai, he nuinui, he noho i te Hakarava</td><td>She bred him, he grew up and stayed at Hakarava</td></tr>
+<tr><td><b>19</b></td><td>He ui ki te nuahine:</td><td>He asked the old woman:</td></tr>
+<tr><td><b>20</b></td><td>“He tōku matua?”</td><td>“Where is my father?”</td></tr>
+<tr><td><b>21</b></td><td>He ki te nuahine:</td><td>The old woman said:</td></tr>
+<tr><td><b>22</b></td><td>“Ina ōu matua”</td><td>“You have no father”</td></tr>
+<tr><td><b>23</b></td><td>He mou tau kope era</td><td>The boy remained silent</td></tr>
+<tr><td><b>24</b></td><td>He tū hakaou tōna, he ui hakaou tau poki era:</td><td>One day the boy asked:</td></tr>
+<tr><td><b>25</b></td><td>“He tōku matua?”</td><td>“Where is my father?”</td></tr>
+<tr><td><b>26</b></td><td>He ki tau nuahine era:</td><td>The old woman said:</td></tr>
+<tr><td><b>27</b></td><td>“Ai te rangi e uri mai era”</td><td>“There where there is a dark cloud”</td></tr>
+<tr><td><b>28</b></td><td>He noho, he ki ki te tangata, he rangi:</td><td>He stayed, he said to the people, he shouted:</td></tr>
+<tr><td><b>29</b></td><td>“Ka anga te rango mo tō i au mo oho kia Tū”</td><td>“Make a litter for me to go to Tū”</td></tr>
+<tr><td><b>30</b></td><td>He anga te rango e te tangata</td><td>The men made a litter</td></tr>
+<tr><td><b>31</b></td><td>Erua vie roau ia Tu-ki-haka-he-vari ko te nga mē rakerake, Aarapoto, o raua a Tu-ki-haka-he-vari te roau</td><td>Two ugly women called Aarapoto were attending him</td></tr>
+<tr><td><b>32</b></td><td>He noho era, he oti te rango</td><td>They waited until the litter was finished</td></tr>
+<tr><td><b>33</b></td><td>He tangi Tu-ki-haka-he-vari mo tau nuahine hangai era ia ia</td><td>Tu-ki-haka-he-vari cried for the old woman who raised him</td></tr>
+<tr><td><b>34</b></td><td>He tehe mai te tangata, te vie, he tō ia Tu-ki-haka-he-vari, he oho kia Tū, ki tōna kona, he tupa, he oho te rango e te tangata, e te vie</td><td>Men and women flocked to the place, they took Tu-ki-haka-he-vari, they walked toward Tū, to his place, men and women were carrying his letter</td></tr>
+<tr><td><b>35</b></td><td>He oho era tangata, hoki mai te mamate</td><td>The men who went with him died when they returned</td></tr>
+<tr><td><b>36</b></td><td>He oho era ko tangata ko ia he mamate era i te ara, he oho era, he mana o te ariki o Tu-ki-haka-he-vari</td><td>The people who went with him died on the way because of the mana of the king, Tu-ki-haka-he-vari</td></tr>
+<tr><td><b>37</b></td><td>He mana o te ariki o Tu-ki-haka-he-vari</td><td>It was the mana of king Tu-ki-haka-he-vari</td></tr>
+<tr><td><b>38</b></td><td>He tū kia Pare ki tōna kona, he noho ia Pare, he rangi mai ki te nga mē rakerake, Aarapotu:</td><td>He arrived at Pare, his place, he remained there. He shouted to the two bad-looking girls, Aarapotu:</td></tr>
+<tr><td><b>39</b></td><td>“Ka hoki te nga mē rakerake Aarapotu hakaoneone mata o Tu-ki-haka-he-vari, o te ariki”</td><td>“Turn back you bad-looking people, you are making dust for the eyes of Tu-ki-haka-he-vari, the king”</td></tr>
+<tr><td><b>40</b></td><td>He rangi era te ariki a Tu-ki-haka-he-vari ki tau nga mē era Aarapotu</td><td>So shouted the king to the bad-looking girls Aarapotu</td></tr>
+<tr><td><b>41</b></td><td>He hoki te tangata ko Hotu-iti, he noho te ariki Tu-ki-haka-he-vari i tōna kona, e hoki te tangata o Hotu-iti ki toraua kona</td><td>The men of Hotu-iti went back. The king, Tu-ki-haka-he-vari remained in his country, but the men of Hotu-iti went back to their country</td></tr>
+</table>
+</div>
+﻿<script type="text/javascript">
+            function showHide(element_id) {
+                if (document.getElementById(element_id)) { 
+                    var obj = document.getElementById(element_id); 
+                    if (obj.style.display != "block") { 
+                        obj.style.display = "block";
+                    }
+                    else obj.style.display = "none";
+                }
+                else alert("Элемент с id: " + element_id + " не найден!"); 
+            }   
+        </script>
+</body>
+</html>

@@ -1,0 +1,209 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" 
+  "http://www.w3.org/TR/html4/strict.dtd"><html>
+<head>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon"/>
+<meta http-equiv="Content-Type" content="text/html; charset='utf-8'" >
+<title>
+Rapa Nui Corpus
+</title>
+<script src="http://code.jquery.com/jquery-latest.js"></script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-30089955-2', 'auto');
+  ga('send', 'pageview');
+</script>
+<style type="text/css">
+.row {cursor:pointer}
+h1 {font-family: Courier New, monospace}
+h3 {font-size:20px; font-family: Georgia, serif}
+h4 {font-family: Georgia, serif}
+p {font-family: Georgia, serif}
+A:link {color: black} 
+A:visited  {text-decoration: none;
+ color: black}
+A:active  {text-decoration: none;
+ color: black}
+A:hover  {text-decoration: none;
+ color: black;
+ cursor:pointer}
+.text{
+border: 2px solid #d2dfed;}
+.text td{
+border: 2px solid #d2dfed;
+}
+table{
+border-collapse: collapse;
+width:100%}
+td{
+padding: 8px;
+text-align: justify;
+font-family: Georgia, serif}
+.block1{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+position: fixed;
+width: 90%;
+height: 10%;
+top:0;
+left:11%;}
+.block2{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+padding-top: 2%;
+position: fixed;
+height:100%;
+width:8%;
+top:0;
+left:0;
+}
+.block3{
+background: white;
+border: solid 1px white;
+position:absolute;
+top:11%;
+height:88%;
+overflow: auto;
+width:89%;
+left:9%;}
+.reference{
+color: #2e8b57;}
+abbr{
+color:red;
+font-weight:bold;}
+.border {
+border: 2px solid;
+}
+}
+</style>
+</head>
+<body>
+<div class='block1'><h1 align="center">Rapa Nui Corpus</h1></div>
+<div class='block2' style="float:left; padding-left: 10px">
+<img src='logo.png' height=50>
+<h3><a href='http://rapanui.polycorpora.org'>Home</a></h3>
+<h3><a href='text'>Texts</a></h3>
+<h3><a href='search1'>Search</a></h3>
+</div><div class='block3' style="padding-left: 10px; padding-right: 10px">
+<p><b><a href='englert1'>List of texts</a></b>
+<h3 align='center'>Los "hanau eepe"</h3>
+<h4 align='center'>Referido por <a href='autores#ArturoTeao'>Arturo Teao</a></h4>
+<h4 align='center'>Sebastian Englert 1939 Tradiciones de la Isla de Pascua. Universidad de Chile, p. 73-78</h4>
+<table class="text" align='justify'>
+<tr><td><b>1</b></td><td>Ina Hotu Matu’a, i-ai-ai te hanau eepe i te kaíŋa nei</td><td>No era en tiempo de Hotu Matu’a cuando los “hanau eepe” llegaron <abbr title="“Ai” es, según su significado exacto, “existir, estar, ser, haber”; “no vivía Hotu Matu’a, cuando hubo hombres “hanai eepe” en esta isla”, sería una traducción más literal, pero equivalente al sentido de la frase es la traducción: “cuando llegaron a esta isla”">(1)</abbr> a esta isla</td></tr>
+<tr><td><b>2</b></td><td>Te Ariki onei i-ai-ai te hanau eepe, Ko Tu’u Ko Iho</td><td>El Ariki de aquí era Tu’u Ko Iho cuando ellos llegaron</td></tr>
+<tr><td><b>3</b></td><td>I-ai-era te hanau eepe, he-kî te hanau momoko:</td><td>Cuando los “hanau eepe” llegaron aquí, dijeron los “hanau momoko”:</td></tr>
+<tr><td><b>4</b></td><td>“Ohé te taŋata era?</td><td>“¿De dónde serán esos hombres?</td></tr>
+<tr><td><b>5</b></td><td>Ai te epe, hanau eepe o epe roroa!”</td><td>¡Así <abbr title="“Ai te epe” se acompaña con un movimiento de las manos para mostrar el tamaño extraordinario de las orejas">(2)</abbr> son los pabellones (de sus orejas), es una raza corpulenta de orejas largas!”</td></tr>
+<tr><td><b>6</b></td><td>Ina he vî’e hanau eepe, he ta-ŋata nó;</td><td>No había mujeres “hanau eepe”, sólo hombres;</td></tr>
+<tr><td><b>7</b></td><td>ka-rau, ka-rau, ka-piere, ka-piere</td><td>eran muchos, muchos</td></tr>
+<tr><td><b>8</b></td><td>Te kona noho o te hanau eepe i Poike</td><td>Ellos vivían en Poike</td></tr>
+<tr><td><b>9</b></td><td>Te hanau eepe taŋata rava keu-keu i te pureva</td><td>Los “hanau eepe” se dedicaron mucho al trabajo de sacar piedras</td></tr>
+<tr><td><b>10</b></td><td>I-kî ki te hanau momoko mo hoa i te pureva oruŋa o te kaíŋa nei kihaho ki te tai</td><td>Ellos ordenaron a los “hanau momoko” que botaran las piedras de la isla al mar</td></tr>
+<tr><td><b>11</b></td><td>He-kî te hanau momoko:</td><td>Pero los “hanau momoko” dijeron:</td></tr>
+<tr><td><b>12</b></td><td>“Ina kai haŋa matou”</td><td>“Nosotros no queremos”</td></tr>
+<tr><td><b>13</b></td><td>O te hanau eepe he-hoa i te pureva mai Poike ki tai mo hakatitika o te kaíŋa</td><td>Los “hanau eepe” botaron las piedras de Poike al mar para allanar el suelo</td></tr>
+<tr><td><b>14</b></td><td>Te haŋa o te hanau eepe moona te kaíŋa nei</td><td>El deseo de los “hanau eepe” era hacerse dueños de esta isla</td></tr>
+<tr><td><b>15</b></td><td>He-kî te hanau momoko:</td><td>Pero los “hanau momoko” dijeron:</td></tr>
+<tr><td><b>16</b></td><td>“Ina, amatou i-tikea te kaíŋa nei, tomatou Ariki Ko Hotu Matu’a, he hanau momoko”</td><td>“No, nosotros hemos descubierto esta isla, nuestro Ariki Hotu Matu’a que era “hanau momoko”</td></tr>
+<tr><td><b>17</b></td><td>Ina o korua Ariki, o te hanau eepe</td><td>Vosotros, los “hanau eepe” no tenéis Arikis</td></tr>
+<tr><td><b>18</b></td><td>Ina matou ekó vaai-atu i tomatou kaiŋa nei”</td><td>Nosotros no entregamos a vosotros esta nuestra isla”</td></tr>
+<tr><td><b>19</b></td><td>He-kava te manava o te hanau eepe, he-par te táû’a</td><td>Se enojaron los “hanau eepe” y empezaron la pelea</td></tr>
+<tr><td><b>20</b></td><td>He-keri i te rua mai Te Hakarava ki Mahatua</td><td>Excavaron una fosa desde Te Hakarava hasta Mahatua</td></tr>
+<tr><td><b>21</b></td><td>He Ariki o te hanau eepe Ko Iko</td><td>El jefe <abbr title="Los llamados “hanau eepe” no tenían Arikis en el sentido propio de la palabra o sea gente de nobleza, familias de principes y reyes, pero tenían un jefe, impropiamente llamado “Ariki”">(3)</abbr> de los “hanau eepe” era Iko</td></tr>
+<tr><td><b>22</b></td><td>He-to’o-mai i te hahîe, he-hoa kiraro ki te rua, he-tutu</td><td>Tomaron raíces de árboles y las echaron el la fosa a quemarlas</td></tr>
+<tr><td><b>23</b></td><td>O te hanau eepe i-keri-ai i te rua mo te hanau momoko, mo patu-mai, mo hoa kiraro ki te rua, mo pae o te hanau momoko, ki noho e hanau eepe nó, ki noho te kaíŋa ki a ráûa</td><td>Los “hanau eepe” hicieron la fosa para los “hanau momoko”, para arrearlos, echarlos en la fosa y acabar con ellos a fin de que quedasen solamente los “hanau eepe” y que la isla quedase (entera) para ellos</td></tr>
+<tr><td><b>24</b></td><td>Etahi hanau momoko vî’e i-to’o e te hanau eepe mo ta’o o te kai o te hanau eepe e-noho-era iruŋa i Poike</td><td>Un “hanau eepe” había empleado una mujer “hanau momoko” para hacer la comida para él que vivía arriba en el Poike</td></tr>
+<tr><td><b>25</b></td><td>Etahi tapa o te ahi i te hanau eepe, tapa ruŋa;</td><td>A un lado del fuego vivían los “hanau eepe”, al lado de arriba;</td></tr>
+<tr><td><b>26</b></td><td>etahi tapa o te ahi i te hanau momoko, tapa raro</td><td>al otro lado los “hanau momoko”, lado de abajo</td></tr>
+<tr><td><b>27</b></td><td>He-taŋi tau vî’e era, Ko Moko Piŋe’i te iŋoa, mo toona taŋata, mo te hanau momoko</td><td>Esa mujer, llamada Moko Piŋe’i, estaba afligida por su gente, los “hanau momoko” <abbr title="Porque se había enterado del plan de los hanau eepe">(4)</abbr></td></tr>
+<tr><td><b>28</b></td><td>He-piko-mai i te pó a te tahataha o te tai, he-ea mai kiruŋa, he-piri ki te hanau momoko;</td><td>En la noche vino ella a escondidas por la costa y pasando de arriba se juntó con los “hanau momoko”;</td></tr>
+<tr><td><b>29</b></td><td>he-aroha, he-tataŋi</td><td>los saludó e hizo lamentos</td></tr>
+<tr><td><b>30</b></td><td>He-kî te hanau momoko ki A’Moko Piŋe’i:</td><td>Los “hanau momoko” dijeron a Moko Piŋe’i:</td></tr>
+<tr><td><b>31</b></td><td>“Pehé ana rava’a-mai i te hanau eepe?”</td><td>“¿Cómo podríamos sorprender a los “hanau eepe”?</td></tr>
+<tr><td><b>32</b></td><td>He-kî Moko Piŋe’i ki te hanau momoko:</td><td>Dijo Moko Piŋe’i a los “Hanau momoko”:</td></tr>
+<tr><td><b>33</b></td><td>“E-û’i-atu te mata ki a au;</td><td>“¡Fijaos en mí!</td></tr>
+<tr><td><b>34</b></td><td>ana noho-mai au, ana raraŋa-mai au i te kete, ku-haúru-á (te hanau eepe);</td><td>Cuando yo estoy sentada, tejiendo un canasto, (señal es que) ellos están dormidos,</td></tr>
+<tr><td><b>35</b></td><td>ka-oho-atu te táû’a”</td><td>¡que vayan entonces los hombres a la pelea!</td></tr>
+<tr><td><b>36</b></td><td>He-kî te hanau momoko:</td><td>Los “hanau momoko” dijeron:</td></tr>
+<tr><td><b>37</b></td><td>“Ku-mao-á”</td><td>“¡De acuerdo!”</td></tr>
+<tr><td><b>38</b></td><td>He-hoki Moko Piŋe’i ki te hare o te hanau eepe, he-noho</td><td>Moko Piŋe’i volvió a la casa del “hanau eepe” y queqó esperando</td></tr>
+<tr><td><b>39</b></td><td>I te rua raá he-û’i-atu te hanau momoko, ku-noho-mai-á Moko Piŋe’i, ku-raraŋa-mai-á i te kete</td><td>Al otro día vieron los “hanau momoko” a Moko Piŋe’i que estaba sentada tejendo un canasto</td></tr>
+<tr><td><b>40</b></td><td>He-oho-atu te hanau momoko a tai-á, he-vari-mai ki Te Hakarava, he-puru i te ara</td><td>Entonces subieron los “hanau momoko” por el lado del mar, dando vuelta por Te Hakarava y cerraron el paso</td></tr>
+<tr><td><b>41</b></td><td>He-noho-atu te tahi hanau momoko i-mu’a mo hakatikera ki te hanau eepe</td><td>Otros de los “hanau momoko” se quedaron en frente para mostrarse a los “hanau eepe”</td></tr>
+<tr><td><b>42</b></td><td>He-ea-mai te hanau eepe, he-táû i te táû’a ki te hanau momoko hakatikera-atu amu’a o te ahi</td><td>Los “hanau eepe” se levantaron a pelear contra los “hanau momoko” que se presentaron ante ellos delante del fuego</td></tr>
+<tr><td><b>43</b></td><td>He-ea-mai te táû’a otu’a, o te kaokao, o te rua kaokao;</td><td>Los enemigos <abbr title="Los hanau momoko">(5)</abbr> venían desde atrás y desde los dos lados;</td></tr>
+<tr><td><b>44</b></td><td>kai tikera e te hanau eepe, ai ka-táû-nó te táû’a ki te hanau momoko omu’a</td><td>los “hanau eepe” no los vieron porque estaban peleando contra los “hanau momoko” de adelante</td></tr>
+<tr><td><b>45</b></td><td>I-ka-harui-atu-ena te hanau eepe, ku-puru-á te ara o te táû’a, ko te hanau momoko</td><td>Pero cuando los “hanau eepe” se dieron vuelta, estaban ya cerrados los pasos por los enemigos, los “hanau momoko”</td></tr>
+<tr><td><b>46</b></td><td>He-rori te ariŋa ki te hanau momoko atu’a;</td><td>Se dirigieron contra los “hanau momoko” de atrás,</td></tr>
+<tr><td><b>47</b></td><td>ina kai hakaroŋo te hanau momoko, kai mâtaku, he-patu-mai;</td><td>pero ellos no cedieron, no tuvieron miedo,</td></tr>
+<tr><td><b>48</b></td><td>ka-oho-mai te táû’a atu’a, ka-oho-mai te táû’a o te kaokao, o Te Hakarava, ka-oho-atu te táû’a o te rua kaokao, o Mahatua;</td><td>sino arrearon a los “hanau eepe”, viniendo de atrás, viniendo de un lado, de Te Hakarava, y viniendo también del otro lado, de Mahatua;</td></tr>
+<tr><td><b>49</b></td><td>vaeŋa i-piri-ai</td><td>en el medio se juntaron</td></tr>
+<tr><td><b>50</b></td><td>He-pahupahu te hanau eepe a ahoŋa-mai era;</td><td>A los “hanau eepe” los echaron al hoyo al llegar (desde atrás);</td></tr>
+<tr><td><b>51</b></td><td>pa he tuna-á he-hoa kiraro ki te ahi, ki Ava o Iko</td><td>como piedras los echaron abajo al fuego, al “Surco de Iko” <abbr title="Así se llama la fosa que los hanau eepe hablan preparado para los hanau momoko y en la cual ellos mismos encontraron la muerte. En la subida al Poike se ve aún parte de esa famosa fosa">(6)</abbr></td></tr>
+<tr><td><b>52</b></td><td>He-pae ananake, he-mamate te hanau eepe;</td><td>Se acabaron todos los “hanau eepe”, se murieron;</td></tr>
+<tr><td><b>53</b></td><td>he-titika rivariva te ava;</td><td>la fosa se llenó por completo</td></tr>
+<tr><td><b>54</b></td><td>he-pukou te nehe o te hanau eepe mamate</td><td>y el buen olor (de carne asada) de los muertos “hanau eepe” subió por los aires</td></tr>
+<tr><td><b>55</b></td><td>Etoru-nó i-teki aruŋa a te hanau momoko, i-ora-ai</td><td>Sólo tres saltaron encima de los "hanau momoko" y se salvaron <abbr title="De la muerte en la fosa">(7)</abbr></td></tr>
+<tr><td><b>56</b></td><td>He-tetere-mai, he-tutute-mai e te hanau momoko</td><td>Se fugaron y los “hanau momoko” los persiguieron</td></tr>
+<tr><td><b>57</b></td><td>He-o’o kiroto ki te ana atotoru ŋaŋata hanau eepe, Ko Vai, Ororoine, </td><td>Los tres “hanau eepe”, Vai, Ororoine y <abbr title="El relator no recuerda el nombre del tercero">(8)</abbr>, entraron en una cueva</td></tr>
+<tr><td><b>58</b></td><td>He-okaoka e te hanau momoko hai akáûve, he-mate etahi</td><td>Los “hanau momoko” los pincharon con barretas, uno murió</td></tr>
+<tr><td><b>59</b></td><td>He-okaoka-hakaou, he-mate karua taŋata</td><td>Pincharon otra vez y se murió el segundo hombre</td></tr>
+<tr><td><b>60</b></td><td>Etahi hanau eepe i-ora, Ko Ororoine, he-hakarere</td><td>Un “hanau eepe” se salvó, Ororoine; lo dejaron</td></tr>
+<tr><td><b>61</b></td><td>E-okaoka-atu-era te hanau momoko, he-raŋi-mai te hanau eepe mai roto mai te vai ki te hanau momoko:</td><td>Cuando le pinchaban los “hanau momoko”, gritó el “hanau eepe” de adentro del agua <abbr title="Ha sido una cueva con agua adentro. Según la tradición ha sido una cueva en el Rano Oroi">(9)</abbr> hacia los “hanau momoko”:</td></tr>
+<tr><td><b>62</b></td><td>“Orro, orro, orro!”</td><td>“¡Orro, orro, orro!”</td></tr>
+<tr><td><b>63</b></td><td>He vânaga o te hanau eepe</td><td>Así era el modo de hablar de los “hanau eepe”</td></tr>
+<tr><td><b>64</b></td><td>He-hakarere e te hanau momoko, he-kî te hanau momoko:</td><td>Los “hanau momoko” lo dejaron, diciendo:</td></tr>
+<tr><td><b>65</b></td><td>“Ka-hakarere-atu te ho’ou mo hakarahi o toona o te mahiŋo!”</td><td>“¡Dejemos a ese (novel) inmigrado <abbr title="Ho’ou = advenedizo, nuevo, fresco (de frutas); significa aquí: uno que no es descendiente de los antiguos habitantes, venidos con Hotu Matu’a, sino de los inmigrados posteriormente">(10)</abbr> para que tenga numerosa descendencia!”</td></tr>
+<tr><td><b>66</b></td><td>He-hakarere</td><td>Lo dejaron</td></tr>
+<tr><td><b>67</b></td><td>I-pó-era, he-ea mai roto mai te vai te hanau eepe, he-tere ki Ma’uŋa To’ato’a, he-tu’u ki te hare o te hanau momoko, te iŋoa Ko Pipihoreko</td><td>Cuando llegó la noche, salió el “hanau eepe” del agua, corrió a Ma’uŋa To’ato’a y llegó a la casa de un “hanau momoko” que se llamaba Pipihoreko</td></tr>
+<tr><td><b>68</b></td><td>líra i-noho-ai A’Ororoine</td><td>Ahí se quedó Ororoine</td></tr>
+<tr><td><b>69</b></td><td>He-moe ki te vî’e hanau momoko, he-tupu te poki tamaaroa oroto o te vî’e hanau momoko, o te ure o Haoa</td><td>Se casó con una mujer “hanau momoko”; ella concibió un hijo masculino, siendo ella de la descendencia de Haoa</td></tr>
+<tr><td><b>70</b></td><td>He-rahi te mahiŋo, ka-kauatu, ka-kauatu, ka-rau ka-rau</td><td>Era numerosa la familia, por decenas y centenares</td></tr>
+<tr><td><b>71</b></td><td>He-oho-mai te tahi mahiŋo hanau eepe ki Tahai</td><td>Uno de esta familia “hanau eepe” vino a Tahai</td></tr>
+<tr><td><b>72</b></td><td>I-iri-noho-ai</td><td>Ahí (arriba) <abbr title="Visto desde la leprosería en que vive el relator, está Tahai más arriba">(11)</abbr>, se estableció</td></tr>
+<tr><td><b>73</b></td><td>He-tomo-mai te miro o Kape (Cook), he-tikea e te Kape i te hanau eepe, he-vaai i te kaha ava, i te kai ki te hanau eepe;</td><td>Cuando llegó el buque del Capitán (Cook) <abbr title="Es una equivocación; fué cuando llegó la primera escuadra europea del capitán holandés Roggeveen, a la isla, en Abril del año 1722">(12)</abbr>, vió el Capitán al “hanau eepe” y le dió un vaso de vino y comida;</td></tr>
+<tr><td><b>74</b></td><td>ina kai kai, ina kai unu i te ava</td><td>él no comió ni bebió el vino</td></tr>
+<tr><td><b>75</b></td><td>I-to'o-nó-mai, he-hopu, he-huri ki te puoko i te ava</td><td>Lo tomó no más y se lavó con el vino echándoselo sobre la cabeza <abbr title="Véase la nota correspondiente en Introductión">(13)</abbr></td></tr>
+</table>
+<p>(1) “Ai” es, según su significado exacto, “existir, estar, ser, haber”; “no vivía Hotu Matu’a, cuando hubo hombres “hanai eepe” en esta isla”, sería una traducción más literal, pero equivalente al sentido de la frase es la traducción: “cuando llegaron a esta isla”.</p>
+<p>(2) “Ai te epe” se acompaña con un movimiento de las manos para mostrar el tamaño extraordinario de las orejas.</p>
+<p>(3) Los llamados “hanau eepe” no tenían Arikis en el sentido propio de la palabra o sea gente de nobleza, familias de principes y reyes, pero tenían un jefe, impropiamente llamado “Ariki”.</p>
+<p>(4) Porque se había enterado del plan de los hanau eepe.</p>
+<p>(5) Los hanau momoko.</p>
+<p>(6) Así se llama la fosa que los hanau eepe hablan preparado para los hanau momoko y en la cual ellos mismos encontraron la muerte. En la subida al Poike se ve aún parte de esa famosa fosa.</p>
+<p>(7) De la muerte en la fosa.</p>
+<p>(8) El relator no recuerda el nombre del tercero.</p>
+<p>(9) Ha sido una cueva con agua adentro. Según la tradición ha sido una cueva en el Rano Oroi.</p>
+<p>(10) Ho’ou = advenedizo, nuevo, fresco (de frutas); significa aquí: uno que no es descendiente de los antiguos habitantes, venidos con Hotu Matu’a, sino de los inmigrados posteriormente.</p>
+<p>(11) Visto desde la leprosería en que vive el relator, está Tahai más arriba.</p>
+<p>(12) Es una equivocación; fué cuando llegó la primera escuadra europea del capitán holandés Roggeveen, a la isla, en Abril del año 1722.</p>
+<p>(13) Véase la nota correspondiente en Introductión.</p>
+</div>
+﻿<script type="text/javascript">
+            function showHide(element_id) {
+                if (document.getElementById(element_id)) { 
+                    var obj = document.getElementById(element_id); 
+                    if (obj.style.display != "block") { 
+                        obj.style.display = "block";
+                    }
+                    else obj.style.display = "none";
+                }
+                else alert("Элемент с id: " + element_id + " не найден!"); 
+            }   
+        </script>
+</body>
+</html>

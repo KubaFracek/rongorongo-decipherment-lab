@@ -1,0 +1,186 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" 
+  "http://www.w3.org/TR/html4/strict.dtd"><html>
+<head>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon"/>
+<meta http-equiv="Content-Type" content="text/html; charset='utf-8'" >
+<title>
+Rapa Nui Corpus
+</title>
+<script src="http://code.jquery.com/jquery-latest.js"></script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-30089955-2', 'auto');
+  ga('send', 'pageview');
+</script>
+<style type="text/css">
+.row {cursor:pointer}
+h1 {font-family: Courier New, monospace}
+h3 {font-size:20px; font-family: Georgia, serif}
+h4 {font-family: Georgia, serif}
+p {font-family: Georgia, serif}
+A:link {color: black} 
+A:visited  {text-decoration: none;
+ color: black}
+A:active  {text-decoration: none;
+ color: black}
+A:hover  {text-decoration: none;
+ color: black;
+ cursor:pointer}
+.text{
+border: 2px solid #d2dfed;}
+.text td{
+border: 2px solid #d2dfed;
+}
+table{
+border-collapse: collapse;
+width:100%}
+td{
+padding: 8px;
+text-align: justify;
+font-family: Georgia, serif}
+.block1{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+position: fixed;
+width: 90%;
+height: 10%;
+top:0;
+left:11%;}
+.block2{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+padding-top: 2%;
+position: fixed;
+height:100%;
+width:8%;
+top:0;
+left:0;
+}
+.block3{
+background: white;
+border: solid 1px white;
+position:absolute;
+top:11%;
+height:88%;
+overflow: auto;
+width:89%;
+left:9%;}
+.reference{
+color: #2e8b57;}
+abbr{
+color:red;
+font-weight:bold;}
+.border {
+border: 2px solid;
+}
+}
+</style>
+</head>
+<body>
+<div class='block1'><h1 align="center">Rapa Nui Corpus</h1></div>
+<div class='block2' style="float:left; padding-left: 10px">
+<img src='logo.png' height=50>
+<h3><a href='http://rapanui.polycorpora.org'>Home</a></h3>
+<h3><a href='text'>Texts</a></h3>
+<h3><a href='search1'>Search</a></h3>
+</div><div class='block3' style="padding-left: 10px; padding-right: 10px">
+<p><b><a href='englert1'>List of texts</a></b>
+<h3 align='center'>VII. Discordia entre Hotu Matu'a y Vakai. Muerte de Vakai.</h3>
+<h4 align='center'>Referido por <a href='autores#AtruroTeao'>Arturo Teao</a></h4>
+<h4 align='center'>Sebastian Englert 1939 Tradiciones de la Isla de Pascua. Universidad de Chile, p. 49-52</h4>
+<table class="text" align='justify'>
+<tr><td><b>1</b></td><td>He-tu’u ki te tahi raá</td><td>Algún día más tarde</td></tr>
+<tr><td><b>2</b></td><td>He-ea te vî’e Vakai, he-iri kiruŋa ki te Ahu ruŋa ki te kumara keri</td><td>salió Vakai (de la casa) y subió a Ahu ruŋa <abbr title='Es una plataforma de piedras en la altura tras de Anakena que tiene semejanza a un ahu = mausoleo'>(1)</abbr> a sacar camotes</td></tr>
+<tr><td><b>3</b></td><td>Ku-nuinui-á te poki atariki, Ko Tu’u Maheke</td><td>Ya era grande él niño mayor Tu’u Maheke</td></tr>
+<tr><td><b>4</b></td><td>He-maruaki te poki, he-taŋi ki te matu’a tamahahine, ki te kai</td><td>El niño tenía hambre y lloraba por su madre y por la comida</td></tr>
+<tr><td><b>5</b></td><td>He-oho-mai Hotu Matu’a, he-û’i, e-taŋi-á te poki</td><td>Venía Hotu Matu'a y vió que el niño estaba llorando</td></tr>
+<tr><td><b>6</b></td><td>He-raŋi Hotu Matu’a:</td><td>Entonces llamó Hotu Matu’a:</td></tr>
+<tr><td><b>7</b></td><td>“Ki te aha-ró koe e-taŋi-ena?</td><td>“¿Para qué estás llorando?</td></tr>
+<tr><td><b>8</b></td><td>Ta’e koe he Ariki, ka-mou te morore rakerake, puoko havahava!”</td><td>Tú no eres Ariki ¡Cállate bastardo <abbr title='Morore es bastardo, hijo ilegitimo. H. Matu’a quiere decir: No eres digno de ser Ariki, porque eres un nifio llorón.'>(2)</abbr> miserable, cabeza tiñosa!”</td></tr>
+<tr><td><b>9</b></td><td>He-taŋi te poki, he-hakamá o te raŋi i toona morore</td><td>El niño lloró avergonzado porque lo había llamado bastardo</td></tr>
+<tr><td><b>10</b></td><td>He-kî te poki iroto i te inaŋa:</td><td>El decía dentro de su corazón:</td></tr>
+<tr><td><b>11</b></td><td>“He-momore-ró au, e-raŋi-mai-era A’Hotu Matu’a;</td><td>“Yo soy un bastardo, según me ha llamado Hotu Matu’a;</td></tr>
+<tr><td><b>12</b></td><td>poki ké ó au, ta’e ó au aana, poki ké o te tahi taŋata”</td><td>soy hijo de otro, no soy hijo de él; soy hijo de otro hombre!”</td></tr>
+<tr><td><b>13</b></td><td>He-taŋi nuinui</td><td>Lloró mucho él niño</td></tr>
+<tr><td><b>14</b></td><td>He-hoki te Ariki A’Hotu Matu’a ki toona hare</td><td>El rey Hotu Matu'a volvió a su casa</td></tr>
+<tr><td><b>15</b></td><td>He-taŋi te poki;</td><td>Mientras lloraba él niño,</td></tr>
+<tr><td><b>16</b></td><td>he-tu’u-mai te matu’a tamahahine, he-ká i te umu mo ta’o o te uhi, o te ku-mara</td><td>llegó la madre de él y encendió el curanto para cocer los ñames y los camotes</td></tr>
+<tr><td><b>17</b></td><td>He-taomi i te kumara mo kai ra’e o te poki</td><td>Puso a asar unos camotes <abbr title='Antes de cocer el curanto, los asó al calentar las piedras, para dar de comer primero al niño'>(3)</abbr> para dar de comer primero al niño</td></tr>
+<tr><td><b>18</b></td><td>He-ootu, he-uru i te umu, he-ta’o i te umu;</td><td>Cuando estaban calientes las piedras, las sacó y coció el curanto;</td></tr>
+<tr><td><b>19</b></td><td>he-ma’u i te kumara taomi, he-vaai ki te poki</td><td>llevó los camotes asados aparte y se los dió al niño</td></tr>
+<tr><td><b>20</b></td><td>Ina kai kai</td><td>Pero no quiso comer</td></tr>
+<tr><td><b>21</b></td><td>He-û’i te matu’a tamahahine Ko Vakai ki taana poki, ku-ahuahu-á te mata i te taŋi-haŋa, ku-rari-á te ariŋa i te matavai, he-kî:</td><td>Entonces vió la madre Vakai que su hijo tenia hinchados los ojos por el llanto y la cara humedecida de lágrimas; le dijo:</td></tr>
+<tr><td><b>22</b></td><td>“He-aha koe e-taŋi-ena?”</td><td>“¿Qué tienes tú, que estás llorando?”</td></tr>
+<tr><td><b>23</b></td><td>He-kî te poki:</td><td>El niño contestó:</td></tr>
+<tr><td><b>24</b></td><td>“He-raŋi-mai o tou taŋata rakerake ena”</td><td>“Ese hombre malo me dijo algo”</td></tr>
+<tr><td><b>25</b></td><td>He-kî te matu'a tamahahine:</td><td>La madre dijo:</td></tr>
+<tr><td><b>26</b></td><td>“Pehé i-raŋi-mai-ai ki a koe?”</td><td>“¿Cómo te ha dicho a ti?”</td></tr>
+<tr><td><b>27</b></td><td>He-kî te poki:</td><td>Contestó el niño:</td></tr>
+<tr><td><b>28</b></td><td>“Penei i-raŋi-mai-ai:</td><td>“Asi me ha gritado:</td></tr>
+<tr><td><b>29</b></td><td>ka-mou te morore rakerake, puoko havahava”</td><td>¡cállate bastardo miserable, cabeza tiñosa!”</td></tr>
+<tr><td><b>30</b></td><td>He-riri te matu’a tamahahine, he-kî:</td><td>Se enojó la madre y le dijo:</td></tr>
+<tr><td><b>31</b></td><td>“A koro-ana koe, ta’e koe he morore”</td><td>“Tú eres hijo de tu padre, tú no eres bas-tardo”</td></tr>
+<tr><td><b>32</b></td><td>He-oho-mai te Ariki A’Hotu Matu’a ki te kai, ku-maruaki-ana</td><td>Vino el rey Hotu Matu’a a comer, pues tenía hambre</td></tr>
+<tr><td><b>33</b></td><td>Te Ariki tamahahine ina kai vaai i te kai; ku-riri-á Vakai mo Hotu Matu’a o te raŋi i te vânaga rakerake ki te poki</td><td>La reina no le dió de comer, pues ella estaba enojada con Hotu Matu’a porque había insultado al niño</td></tr>
+<tr><td><b>34</b></td><td>He-kî A’Hotu Matu’a ki Vakai mo avai i te kai; he-pae te táû’a</td><td>Hotu Matu’a dijo a Vakai que le diera comida; empezó la pelea (entre ellos)</td></tr>
+<tr><td><b>35</b></td><td>He-kî Vakai ki a Hotu Matu’a:</td><td>Entonces dijo Vakai a Hotu Matu’a:</td></tr>
+<tr><td><b>36</b></td><td>“O te aha koe i-raŋo-ai ki tou ate i te vânaŋa rakerake?”</td><td>“¿Por qué has insultado a ese chico con palabras malas?”</td></tr>
+<tr><td><b>37</b></td><td>He-kî Hotu Matu’a:</td><td>Hotu Matu’a contestó:</td></tr>
+<tr><td><b>38</b></td><td>“Ina au kai raŋi, he poriko taa kope ena”</td><td>“No he dicho nada, es mentira de ese muchacho”</td></tr>
+<tr><td><b>39</b></td><td>He-raŋi Vakai:</td><td>Vakai gritó entonces:</td></tr>
+<tr><td><b>40</b></td><td>“Ta’e he morore te poki nei, aau mau te poki nei</td><td>“Este niño no es bastardo, es hijo tuyo propió</td></tr>
+<tr><td><b>41</b></td><td>Kokoe-á te morore rakerake, puoko havahava a Tai Amahiro;</td><td>Pero tú, sí, que eres bastardo miserable, cabeza tinosa, hijo (adulterino) de Tai Amahiro;</td></tr>
+<tr><td><b>42</b></td><td>Ko Kohiri Tu’u Hoŋohoŋo te hâŋai i tu’a i Otioŋe o Hiva”</td><td>Kohiri Tu’u Hoŋohoŋo te criaba tras de Otioŋe en el Continente” <abbr title='Hotu Matu’a es, según Vakai, hijo adulterino de Tai Amahiro, hermano de Taane Arai, considerado como padre de Hotu Matu’a Tai Amahiro tuvo relaciones con la mujer de Taane Arai, o sea, con su cuñada, y tuvo un hijo, Hotu Matu’a. Este fué criado por otro hermano de Taane Arai, Kohiri Tu’u Hongohongo, en una casa tras de un lugar, denominado Otionge, en el Continente'>(4)</abbr></td></tr>
+<tr><td><b>43</b></td><td>He-raŋi Hotu Matu’a: “O te aha koe i-ta’e-haaki-mai-ai mai noho-ana i Hiva, i te kaíŋa? Oíra au ka-oho-mai mai Hiva ki te kaíŋa nei</td><td>Hotu Matu’a exclamó: “¿Por qué no me has hecho saber esto mientras que estábamos en el Continente, en nuestra tierra? Por eso (por no saberlo) he venido desde el Continente</td></tr>
+<tr><td><b>44</b></td><td>Ana koe i-kî-mai ki aau, he morore au, ina au ekó oho-mai mai tooku kaíŋa”</td><td>Si tú me lo hubieras dicho que soy hijo bastardo, no habría venido aquí de mi tierra”</td></tr>
+<tr><td><b>45</b></td><td>He-taŋi te Ariki Hotu Matu’a, he-tere ki Hare Moa Viviri</td><td>El rey Hotu Matu'a lloró y se fué <abbr title='Tere es: correr, irse corriendo, huyendo. Avergonzado huyo H. Matu’a de su mujer.'>(5)</abbr> a Hare Moa Viviri</td></tr>
+<tr><td><b>46</b></td><td>I-iri-noho-ai Ko Hotu Matu’a, he-noho hokotahi</td><td>Se fué ahí a vivir y quedó solo</td></tr>
+<tr><td><b>47</b></td><td>He-aŋa i te aŋa; he-hua te uhi, te kumara, te toa</td><td>Se dedicó al trabajo; hubo abundancia de ñames, camotes y caña de azúcar</td></tr>
+<tr><td><b>48</b></td><td>He-oho-atu A’Vakai ki Hare Moa Viviri</td><td>Se fué (tras de él) Vakai a Hare Moa Viviri</td></tr>
+<tr><td><b>49</b></td><td>He-tere-hakaou te Ariki A’Hotu Matu’a ki Hare Moa Tataka</td><td>Otra vez se fué el rey Hotu Matu’a, a Hare Moa Tataka</td></tr>
+<tr><td><b>50</b></td><td>He-hua te kai</td><td>También hubo abundancia de frutos <abbr title='Literalmente: comida (kai); es el nombre para toda clase de frutos de la tierra en general'>(6)</abbr></td></tr>
+<tr><td><b>51</b></td><td>He-oho-atu Vakai ki Haré Moa Tataka</td><td>Se fué (también) Vakai a Hare Moa Tataka</td></tr>
+<tr><td><b>52</b></td><td>He-tere te Ariki ki Te ŋao o te hônu, ararua ko taana maaŋa hâŋai tamaaroa itiiti</td><td>Ahora se fué el rey a Te ŋao o te hônu, él con su pequeño hijo adoptivo <abbr title='No se menciona el nombre de éste'>(7)</abbr></td></tr>
+<tr><td><b>53</b></td><td>He-oho-hakaou-atu te Ariki tamahahine Vakai ki Te ŋao o te hônu</td><td>Otra vez se fué la reina (en pos de él), a Te ŋao o te hônu</td></tr>
+<tr><td><b>54</b></td><td>He-tere A’Hotu Matu’a ki Taro tataka, he-oho-hakaou-atu te Ariki tamahahine</td><td>Se fué Hotu Matu’a a Taro tataka, se fué allá también la reina</td></tr>
+<tr><td><b>55</b></td><td>He-tere A’Hotu Matu’a ki Akahaŋa</td><td>Se fué Hotu Matu'a a Akahaŋa</td></tr>
+<tr><td><b>56</b></td><td>He-oho-atu te Ariki tamahahine;</td><td>Se fué también la reina;</td></tr>
+<tr><td><b>57</b></td><td>he-mamae te Ariki Vakai, he-mate</td><td>cayó enferma la reina Vakai y murió</td></tr>
+<tr><td><b>58</b></td><td>He-muraki iruŋa i te ahu, te iŋoa o te ahu “Ahu Aturehoa”</td><td>La sepultaron en él ahu que se llama “Ahu Aturehoa”</td></tr>
+</table>
+<p>(1) Es una plataforma de piedras en la altura tras de Anakena que tiene semejanza a un ahu = mausoleo.</p>
+<p>(2) Morore es bastardo, hijo ilegitimo. H. Matu’a quiere decir: No eres digno de ser Ariki, porque eres un nifio llorón.</p>
+<p>(3) Antes de cocer el curanto, los asó al calentar las piedras, para dar de comer primero al niño.</p>
+<p>(4) Hotu Matu’a es, según Vakai, hijo adulterino de Tai Amahiro, hermano de Taane Arai, considerado como padre de Hotu Matu’a Tai Amahiro tuvo relaciones con la mujer de Taane Arai, o sea, con su cuñada, y tuvo un hijo, Hotu Matu’a. Este fué criado por otro hermano de Taane Arai, Kohiri Tu’u Hongohongo, en una casa tras de un lugar, denominado Otionge, en el Continente.</p>
+<p>(5) Tere es: correr, irse corriendo, huyendo. Avergonzado huyo H. Matu’a de su mujer.</p>
+<p>(6) Literalmente: comida (kai); es el nombre para toda clase de frutos de la tierra en general.</p>
+<p>(7) No se menciona el nombre de éste.</p>
+</div>
+﻿<script type="text/javascript">
+            function showHide(element_id) {
+                if (document.getElementById(element_id)) { 
+                    var obj = document.getElementById(element_id); 
+                    if (obj.style.display != "block") { 
+                        obj.style.display = "block";
+                    }
+                    else obj.style.display = "none";
+                }
+                else alert("Элемент с id: " + element_id + " не найден!"); 
+            }   
+        </script>
+</body>
+</html>

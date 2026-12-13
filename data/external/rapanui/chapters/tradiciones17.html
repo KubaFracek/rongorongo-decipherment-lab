@@ -1,0 +1,274 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" 
+  "http://www.w3.org/TR/html4/strict.dtd"><html>
+<head>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon"/>
+<meta http-equiv="Content-Type" content="text/html; charset='utf-8'" >
+<title>
+Rapa Nui Corpus
+</title>
+<script src="http://code.jquery.com/jquery-latest.js"></script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-30089955-2', 'auto');
+  ga('send', 'pageview');
+</script>
+<style type="text/css">
+.row {cursor:pointer}
+h1 {font-family: Courier New, monospace}
+h3 {font-size:20px; font-family: Georgia, serif}
+h4 {font-family: Georgia, serif}
+p {font-family: Georgia, serif}
+A:link {color: black} 
+A:visited  {text-decoration: none;
+ color: black}
+A:active  {text-decoration: none;
+ color: black}
+A:hover  {text-decoration: none;
+ color: black;
+ cursor:pointer}
+.text{
+border: 2px solid #d2dfed;}
+.text td{
+border: 2px solid #d2dfed;
+}
+table{
+border-collapse: collapse;
+width:100%}
+td{
+padding: 8px;
+text-align: justify;
+font-family: Georgia, serif}
+.block1{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+position: fixed;
+width: 90%;
+height: 10%;
+top:0;
+left:11%;}
+.block2{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+padding-top: 2%;
+position: fixed;
+height:100%;
+width:8%;
+top:0;
+left:0;
+}
+.block3{
+background: white;
+border: solid 1px white;
+position:absolute;
+top:11%;
+height:88%;
+overflow: auto;
+width:89%;
+left:9%;}
+.reference{
+color: #2e8b57;}
+abbr{
+color:red;
+font-weight:bold;}
+.border {
+border: 2px solid;
+}
+}
+</style>
+</head>
+<body>
+<div class='block1'><h1 align="center">Rapa Nui Corpus</h1></div>
+<div class='block2' style="float:left; padding-left: 10px">
+<img src='logo.png' height=50>
+<h3><a href='http://rapanui.polycorpora.org'>Home</a></h3>
+<h3><a href='text'>Texts</a></h3>
+<h3><a href='search1'>Search</a></h3>
+</div><div class='block3' style="padding-left: 10px; padding-right: 10px">
+<p><b><a href='englert1'>List of texts</a></b>
+<h3 align='center'>Los moai-toromiro del Ariki Tu'u Ko Iho.</h3>
+<h4 align='center'>Referido por <a href='autores#ArturoTeao'>Arturo Teao</a></h4>
+<h4 align='center'>Sebastian Englert 1939 Tradiciones de la Isla de Pascua. Universidad de Chile, p. 66-72</h4>
+<table class="text" align='justify'>
+<tr><td><b>1</b></td><td>He-oho-mai Tu’u Ko Iho i te popohaŋa a te ara mai Toreta Tahuna, he-tu’u ki Punapau</td><td>Tu'u Ko Iho venía un día de madrugada por el camino desde Toreta Tahuna, y llegó a Punapau</td></tr>
+<tr><td><b>2</b></td><td>He-tikea i A’Hitirau, A’Nuko te Maŋó, e-haúru-ró-á</td><td>Vió a Hitirau y Nuko te Maŋó <abbr title="Dos espíritus, dos diablos">(1)</abbr> que estaban durmiendo</td></tr>
+<tr><td><b>3</b></td><td>He-noho te Ariki, he-maroa;</td><td>El Ariki se detuvo en pie;</td></tr>
+<tr><td><b>4</b></td><td>he-û’i te mata, ina he kîko, ina he ate, ina he kôkoma, he ivi nó</td><td>sus ojos vieron que no había carne (en los cuerpos de esas personas), ni hígado, ni intestinos, sino puros huesos</td></tr>
+<tr><td><b>5</b></td><td>Ko Hitirau te puoko a te mata’u, Ko Nuko te Maŋó a te maûi, he-va’e a te puoko o Hitirau</td><td>Hitirau yacía con la cabeza a mano derecha <abbr title="De Tu’u Ko Iho">(2)</abbr>, Nuko te Maŋó a la izquierda, con sus pies al lado de la cabeza de Hitirau</td></tr>
+<tr><td><b>6</b></td><td>He-û’i te Ariki</td><td>El Ariki los miraba</td></tr>
+<tr><td><b>7</b></td><td>He-raŋi-mai etahi akuaku Ko Moaha mai ruŋa mai te ma’uŋa, mai Taŋaroa: </td><td>En este momento gritó un diablo desde la altura del monte Taŋaroa <abbr title="El monte al lado Norte de Punapau, con frecuencia llamado, erróneamente, el Tu’u Tapu">(3)</abbr>:</td></tr>
+<tr><td><b>8</b></td><td>“Ka-ara korua, ku-tikea-á tokorua ika kîno e te Ariki!”</td><td>“¡Despertad, el Rey ha visto vuestros cuerpos miserables!” <abbr title="Ika es “pez, pescado” y, también “cadáver”. Ika kino = cuerpos miserables, esqueléticos, semejantes a cadáveres, a esqueletos. Al diablo que está en la altura de Tangaroa le causa gran susto observar que el Ariki ha visto lo que ninguno de los mortales debería ver, cuerpos esqueléticos de diablos. El Ariki comprende porqué está alarmado el diablo y se marcha de prisa.">(4)</abbr></td></tr>
+<tr><td><b>9</b></td><td>Ai ka-ŋaro, ai ka-ŋaro, he-oho te Ariki Ko Tu’u Ko Iho</td><td>Entonces desapareció ligero el Ariki y se fué</td></tr>
+<tr><td><b>10</b></td><td>He-raŋi-hakaou-mai:</td><td>Llamó otra vez (el diablo):</td></tr>
+<tr><td><b>11</b></td><td>“Ka-ara, rava-haúru ké, korûa!”</td><td>“¡Despertad, dormilones!”</td></tr>
+<tr><td><b>12</b></td><td>He-ava, he-raŋi:</td><td>Despertaron y preguntaron:</td></tr>
+<tr><td><b>13</b></td><td>“Pehé-á?”</td><td>“¿Qué cosa?”</td></tr>
+<tr><td><b>14</b></td><td>“Ku-tikea-á tokorua îka kîno e Tu’u Ko Iho”</td><td>“Tu’u Ko Iho ha visto vuestros cuerpos miserables”</td></tr>
+<tr><td><b>15</b></td><td>I-ara-hakaou-era mai te haúru-haŋa, he-kîko-hakaou te ivi era oruga o te hakari, he-tu’u pahé taŋata ora</td><td>Cuando se levantaron del sueño, se cubrieron otra vez de carne los huesos por todo él cuerpo y se levantaron ellos como personas vivas</td></tr>
+<tr><td><b>16</b></td><td>He-oho, he-ao amu’a, he-pu amu’a</td><td>Se fueron, llegaron (dando una vuelta) adelante y vinieron al encuentro <abbr title="Ao es dar con prisa una vuelta, para dejar atrás una persona que iba adelante, pu es encontrarse con alguien cruzándole el camino por delante, pasar de frente">(5)</abbr></td></tr>
+<tr><td><b>17</b></td><td>He-û’i-atu te Ariki, ka-tata-mai te repa riva erua</td><td>El Ariki vió que se acercaban dos jóvenes apuestos</td></tr>
+<tr><td><b>18</b></td><td>He-aroha-mai:</td><td>Ellos saludaron:</td></tr>
+<tr><td><b>19</b></td><td>“Aûé te Ariki ê!</td><td>“¡Oh Ariki,</td></tr>
+<tr><td><b>20</b></td><td>Ka-oho-mai e te Ariki ê!”</td><td>bienvenido seas!”</td></tr>
+<tr><td><b>21</b></td><td>He-raŋi-atu te Ariki:</td><td>Les contestó el Ariki:</td></tr>
+<tr><td><b>22</b></td><td>“Ko-korua-á, ko mahaki!”</td><td>“Igualmente vosotros, tú con él compañero”</td></tr>
+<tr><td><b>23</b></td><td>He-ûi-mai te akuaku:</td><td>Los diablos preguntaron:</td></tr>
+<tr><td><b>24</b></td><td>“Pehé taa me’e piri, i-oho-mai-ena koe?”</td><td>“¿Qué tal es lo que encontraste <abbr title="taa parece ser forma dialectal del articulo te; piri, juntarse, aquí equivalente a encontrarse con... Los diablos quieren saber si el Ariki los ha visto realmente. El lo niega, por astucia o prudencia">(6)</abbr>, cuando venías acá?”</td></tr>
+<tr><td><b>25</b></td><td>He-kî-atu te Ariki:</td><td>El Ariki contestó:</td></tr>
+<tr><td><b>26</b></td><td>“Ina”</td><td>“No he encontrado nada”</td></tr>
+<tr><td><b>27</b></td><td>He-ŋaro, ai ka-oho-nó a te ara Tu’u Ko Iho</td><td>Ellos se fueron; entonces siguió su camino Tu’u Ko Iho</td></tr>
+<tr><td><b>28</b></td><td>He-pu-hakaou-mai hokohá repa riva, he-raŋi-mai:</td><td>Pasaron de nuevo al encuentro (del Ariki), eran cuatro jóvenes, y llamaron:</td></tr>
+<tr><td><b>29</b></td><td>“Aûé te Ariki ê, koho-mai!”</td><td>“¡Oh Ariki, bienvenido seas!”</td></tr>
+<tr><td><b>30</b></td><td>He-raŋi-atu te Ariki:</td><td>El Ariki les contestó:</td></tr>
+<tr><td><b>31</b></td><td>“Kokorua-ana ko ŋa kope, ka-oho-mai!”</td><td>“¡Vosotros, oh jóvenes, igualmente; bienvenidos seáis!”</td></tr>
+<tr><td><b>32</b></td><td>He-ûi-mai te akuaku:</td><td>Los diablos preguntaron:</td></tr>
+<tr><td><b>33</b></td><td>“Ai ai ai ai, taa me’e ma’a!”</td><td>“¡Ay, ay, ay, ay, la cosa que sabes!”</td></tr>
+<tr><td><b>34</b></td><td>He-kî-atu te Ariki:</td><td>El Ariki contestó:</td></tr>
+<tr><td><b>35</b></td><td>“Ina, ina he me’e ma’a”</td><td>“Nada, no sé nada”</td></tr>
+<tr><td><b>36</b></td><td>He-kî-hakaou-mai te akuaku:</td><td>Los diablos dijeron nuevamente:</td></tr>
+<tr><td><b>37</b></td><td>“Ina-ó he me’e piri ki a koe e te Ariki ê, i-oho-mai-ena koe?”</td><td>“¿Nada pues encontraste cuando venías acá, oh Ariki?”</td></tr>
+<tr><td><b>38</b></td><td>He-kî-atu Tu’u Ko Iho:</td><td>Tu’u Ko Iho les contestó:</td></tr>
+<tr><td><b>39</b></td><td>“Ina”</td><td>“Nada”</td></tr>
+<tr><td><b>40</b></td><td>He-oho-hakaou te Ariki, he-pu-hakaou-mai amu’a, he-û’i-atu te Ariki ko te repariva, etahi te kauatu</td><td>El Ariki siguió su camino; ellos vinieron otra vez a encontrarlo por delante; el Ariki vió los jóvenes, eran diez</td></tr>
+<tr><td><b>41</b></td><td>He-aroha-mai:</td><td>Ellos saludaron:</td></tr>
+<tr><td><b>42</b></td><td>“Ka-oho-mai, aûé te Ariki ê!”</td><td>“¡Bienvenido seas, oh Ariki!”</td></tr>
+<tr><td><b>43</b></td><td>“Ko-korua-ana”</td><td>El contestó: “Vosotros igualmente”</td></tr>
+<tr><td><b>44</b></td><td>“Ina náîo i-piri-atu ki a koe, i-oho-mai ena e te Ariki ê?”</td><td>Ellos preguntaron: “¿No se encontraron unos muchachos contigo, cuando venías acá, oh Ariki?”</td></tr>
+<tr><td><b>45</b></td><td>He-kî-atu te Ariki:</td><td>El Ariki les contestó:</td></tr>
+<tr><td><b>46</b></td><td>“Ina”</td><td>“No”</td></tr>
+<tr><td><b>47</b></td><td>He-kî te akuaku:</td><td>Los diablos dijeron:</td></tr>
+<tr><td><b>48</b></td><td>“Ina kai tikea totatou îka kîna”</td><td>“No ha visto nuestros cuerpos miserables”</td></tr>
+<tr><td><b>49</b></td><td>He-ŋaro</td><td>Y se fueron</td></tr>
+<tr><td><b>50</b></td><td>He-oho te Ariki, he-tupuaki ki te hare o Haŋapoukura, he-tata-mai ka-rau, ka-rau, ka-rau, ka-piere te akuaku</td><td>El Ariki siguió su camino y llegando él cerca de la casa dé Haŋapoukura <abbr title="Entra Vinapú y Vaihú">(7)</abbr>, venían diablos a centenares, a centenares, a centenares, a miles</td></tr>
+<tr><td><b>51</b></td><td>He-raŋi-mai:</td><td>Ellos llamaron:</td></tr>
+<tr><td><b>52</b></td><td>“¡Aûé te Ariki ê, e Tu’u Ko Iho ê, ka-oho-mai mai to’u kaíŋa; mai Toreta Tahuna!”</td><td>“¡Bienvenido, oh Ariki, Tu’u Ko Iho, que vienes de tu tierra, de Toreta Tahuna!”</td></tr>
+<tr><td><b>53</b></td><td>He-hakahoki-atu te Ariki A’Tu’u Ko Iho:</td><td>El Ariki Tu'u Ko Iho contestó:</td></tr>
+<tr><td><b>54</b></td><td>“Ko-korua-á, ka-oho-mai, aûé te mahiŋo-ê!”</td><td>“¡Igualmente vosotros, bienvenidos seáis, oh amigos!”</td></tr>
+<tr><td><b>55</b></td><td>“Ina-á me’e i-piri ki a koe e te Ariki ê?”</td><td>“¿No se ha encontrado nadie contigo, oh Ariki?”</td></tr>
+<tr><td><b>56</b></td><td>“Ina”</td><td>“Nadie”</td></tr>
+<tr><td><b>57</b></td><td>He-kakata, he-koa, he-taŋi te karaŋa, he-ŋaro te akuaku</td><td>Los diablos se rieron de contento, levantaron gritos (de alegría) y desaparecieron</td></tr>
+<tr><td><b>58</b></td><td>He-tu’u te Ariki ki mu’a ki te hare o Haŋapoukura, he-uru kiroto ki te hare, he-moe</td><td>El Ariki llegó frente a la casa de Haŋapoukurá, entró y se acostó</td></tr>
+<tr><td><b>59</b></td><td>Ku-oho-hakaou-mai-á te akuaku, ku-nonoho-mai-á i te aro o te hare, imu’a, itu’a, i te tara o te hare, ararua tara</td><td>Vinieron otra vez los diablos y se quedaron delante de la casa, adelante, atrás y al lado de la casa, a Tos dos lados</td></tr>
+<tr><td><b>60</b></td><td>He-hakaroŋo-mai ki te vânaŋa o Tu’u Ko Iho</td><td>Ellos escucharon a Ea conversación de Tu’u Ko Iho <abbr title="Querían saber si, conversando en su casa, creyéndose fuera de vigilancia de los diablos, iba a contar que había visto cuerpos esqueléticos en el camino">(8)</abbr></td></tr>
+<tr><td><b>61</b></td><td>Ina kai vânaŋa</td><td>No hablaba nada</td></tr>
+<tr><td><b>62</b></td><td>He-nonoho-á; he-iri te raá ka-tini-ró</td><td>Ellos se quedaron un largo rato; subió el sol hasta llegar al cenit</td></tr>
+<tr><td><b>63</b></td><td>Ina kai vânaŋa te Ariki</td><td>No hablaba nada el Ariki</td></tr>
+<tr><td><b>64</b></td><td>He-kî te akuaku:</td><td>Entonces dijeron los diablos:</td></tr>
+<tr><td><b>65</b></td><td>“Ina kai tike’a te îka kîno o Hitirau, o Nuko te Maŋó;</td><td>“No ha visto los cuerpos miserables de Hitirau y Nuko te Maŋó;</td></tr>
+<tr><td><b>66</b></td><td>matu tatou ki oho-ró</td><td>vamos para irnos lejos”</td></tr>
+<tr><td><b>67</b></td><td>E-hakaroŋo-atu-era te tariŋa o Tu’u Ko Iho, o te Ariki</td><td>El oído de Tu’u Ko Iho, del Ariki, oyó eso</td></tr>
+<tr><td><b>68</b></td><td>He-paka te akuaku, he-oho;</td><td>Se marcharon los diablos, se fueron;</td></tr>
+<tr><td><b>69</b></td><td>he-marere te pukuraŋa o Hitirau, ka-piere, ka-piere te pukuraŋa</td><td>se diseminaron los adeptos de Hitirau, miles y miles de adeptos</td></tr>
+<tr><td><b>70</b></td><td>He-haúru te Ariki</td><td>El Ariki se acostó a dormir</td></tr>
+<tr><td><b>71</b></td><td>He-tu’u te raá, he-taha te raá</td><td>Amaneció el día; ya declinaba el sol <abbr title="Quiere decir: Al día siguiente, al declinar el sol en la tarde, vió el servidor del Ariki...">(9)</abbr></td></tr>
+<tr><td><b>72</b></td><td>Hi-tikea e te tu’ura o te Ariki, hokotahi nó ko te kahu mea, ku-viri-á te papae</td><td>El servidor del Ariki vió que el vestido colorado (del Ariki) estaba solo y que la puerta (de totora) estaba arrollada</td></tr>
+<tr><td><b>73</b></td><td>He-aŋiaŋi, he Ariki Ko Tu’u Ko Iho haúru iroto i te hare</td><td>Con esto sabia que el Ariki Tu’u Ko Iho estaba durmiendo en la casa <abbr title="La portezuela de la casa, un tejido de totora, estaba arrollada, la entrada abierta. Si el Ariki hubiera salido, habría descogido el rollo de totora.">(10)</abbr></td></tr>
+<tr><td><b>74</b></td><td>He-oho tou taŋata era, he tu’ura, he-puhi te umu, he-ká, he-ta’o i te uhi, i te kumara</td><td>Fué ese hombre, el servidor, a encender y cocer el curanto, a cocer ñames y camotes</td></tr>
+<tr><td><b>75</b></td><td>I te ahiahi he-maoa, he-apa kiroto ki te taropa, he-totoi, he-oho-mai, he-hakaúru ki te Ariki:</td><td>En la tarde abrió el curanto, lo echó en un canasto, lo llevó y lo colocó en la casa para el Ariki diciendo:</td></tr>
+<tr><td><b>76</b></td><td>“Hé koe, e te Ariki ê, ka-to’o, ka-kai!”</td><td>“¡Aló, oh Ariki, recibe esto y come!”</td></tr>
+<tr><td><b>77</b></td><td>He-noho, he-kai;</td><td>Se sentó el Ariki, comió</td></tr>
+<tr><td><b>78</b></td><td>he-pó;</td><td></td></tr>
+<tr><td><b>79</b></td><td>he-haúru te Ariki</td><td>y después durmió</td></tr>
+<tr><td><b>80</b></td><td>He-popohaŋa;</td><td>Llegó la madrugada;</td></tr>
+<tr><td><b>81</b></td><td>he-ara te Ariki</td><td>el Ariki se levantó</td></tr>
+<tr><td><b>82</b></td><td>He-puhi-hakaou te umu e te tu’ura;</td><td>El servidor hizo otra vez un curanto</td></tr>
+<tr><td><b>83</b></td><td>he-tini te raá;</td><td>y al estar el sol en el cenit <abbr title="Era mediodía. Ku-tini-á te raá = el sol está en el cenit; ku-keke-á te raá = el sol está inclinándose (hasta el tercer cuadrante); ku-taha-á te raá = el sol está bajando (pasando por el último cuadrante); ku-ngaro-á te raá = el sol ha entrado">(11)</abbr></td></tr>
+<tr><td><b>84</b></td><td>he-hakaúru-hakaóu i te umu ki té Ariki</td><td>llevó la comida a la casa del Ariki</td></tr>
+<tr><td><b>85</b></td><td>He-kai te Ariki</td><td>El Ariki comió</td></tr>
+<tr><td><b>86</b></td><td>He-ahiahi, ku-meamea-á te raá</td><td>Llegó la tarde y el sol resplandecía con color de rosa</td></tr>
+<tr><td><b>87</b></td><td>He-ea te Ariki kihaho ki te haha o te hare</td><td>El Ariki salió por la entraba de la casa</td></tr>
+<tr><td><b>88</b></td><td>He-noho ohaho, he-û’i-atu ko te ûka etoru, ûka riva</td><td>Se sentó afuera y vió tres niñas bonitas</td></tr>
+<tr><td><b>89</b></td><td>He-oho-mai mai te tara o te ahu o Haŋapoukura</td><td>Venían de la esquina del ahu de Haŋapoukura</td></tr>
+<tr><td><b>90</b></td><td>He-û’i-atu te Ariki, ina he kahu</td><td>El Ariki vió que no tenían vestidos</td></tr>
+<tr><td><b>91</b></td><td>He-oho-mai, he-tu’u-mai kimu’a ki te aro o te Ariki</td><td>Llegaron frente al Ariki</td></tr>
+<tr><td><b>92</b></td><td>He-aroha te Ariki:</td><td>El Ariki las saludó diciendo:</td></tr>
+<tr><td><b>93</b></td><td>“Koho-mai korua ko ŋa kope, ka-maitaki korua ŋa kope!”</td><td>“¡Bienvenidas vosotras, jóvenes, lindas vosotras, jóvenes!”</td></tr>
+<tr><td><b>94</b></td><td>He-hakahoki-mai te ûka riva:</td><td>Las jóvenes bonitas contestaron:</td></tr>
+<tr><td><b>95</b></td><td>“Ko te Ariki-ana”</td><td>“¡Bienvenido el Ariki!”</td></tr>
+<tr><td><b>96</b></td><td>He-kî Tu’u Ko Iho:</td><td>Tu’u Ko Iho preguntó:</td></tr>
+<tr><td><b>97</b></td><td>“Ki-hé korua ko ŋa kope?”</td><td>“¿A dónde vais vosotras?”</td></tr>
+<tr><td><b>98</b></td><td>He-kî-mai te ûka riva:</td><td>Dijeron las niñas:</td></tr>
+<tr><td><b>99</b></td><td>“Ki a koe nei e te Ariki ê!”</td><td>“Venimos a ti, oh Ariki”</td></tr>
+<tr><td><b>100</b></td><td>He-ûi-atu te Ariki:</td><td>Dijo el Ariki:</td></tr>
+<tr><td><b>101</b></td><td>“Koai tokorua iŋoa?”</td><td>“¿Cuáles son vuestros nombres?”</td></tr>
+<tr><td><b>102</b></td><td>He-kî-mai te ûka riva atariki:</td><td>Contestó la mayor de las niñas bonitas:</td></tr>
+<tr><td><b>103</b></td><td>“Au Ko Pa’apa’a Hiro”</td><td>“Yo soy Pa’apa’a Hiro”</td></tr>
+<tr><td><b>104</b></td><td>Te rua:</td><td>La segunda dijo:</td></tr>
+<tr><td><b>105</b></td><td>“Pa’apa’a Kiraŋi”</td><td>“Pa’apa’a Kiraŋi”</td></tr>
+<tr><td><b>106</b></td><td>Te toru ûka:</td><td>La tercera niña:</td></tr>
+<tr><td><b>107</b></td><td>“Ko To’o-tahe Turu mai te raŋi”</td><td>“To’o-tahe Turu mai te raŋi”</td></tr>
+<tr><td><b>108</b></td><td>He-ŋaro, atotoru ûka aruŋa i-ŋaro-ai</td><td>Desaparecieron; las tres niñas desaparecieron por las alturas</td></tr>
+<tr><td><b>109</b></td><td>He-pó;</td><td>Anocheció</td></tr>
+<tr><td><b>110</b></td><td>he-moe te Ariki</td><td>y se acostó el Ariki</td></tr>
+<tr><td><b>111</b></td><td>He-otea;</td><td>Amaneció;</td></tr>
+<tr><td><b>112</b></td><td>he-hakaroŋo te Ariki, ku-puhi-ana te umu o Akahaŋa</td><td>el Ariki oyó que habían hecho fuego para un curanto <abbr title="He-puhi i te umu = encender el curanto, quiere decir, hacer el fuego en el hoyo y calentar las piedras">(12)</abbr> en Akahaŋa</td></tr>
+<tr><td><b>113</b></td><td>He-oho te Ariki, he-tu’u ki Akahaŋa</td><td>El Ariki se fué y llegó a Akahaŋa</td></tr>
+<tr><td><b>114</b></td><td>He-uru te umu, he-ketu i te tutuma, he-hoa ki te tapa</td><td>Sacó las piedras calientes del curanto <abbr title="He-uru i te umu = sacar las piedras candentes para colocar las presas de carne, pescado o camotes, etc., y cocerlos poniendo otra vez las piedras">(13)</abbr>, levantó los tizones y los tiró aparte</td></tr>
+<tr><td><b>115</b></td><td>He-raŋi te Ariki ki te taŋata:</td><td>El Ariki llamó a los hombres <abbr title="Encargados de preparar el umu">(14)</abbr> y les dijo:</td></tr>
+<tr><td><b>116</b></td><td>“Ka-oho te me’e era, ka-pûpú hai vai!”</td><td>“Estos <abbr title="Estos tizones">(15)</abbr> tienen que ir (conmigo), rociadlos con agua”</td></tr>
+<tr><td><b>117</b></td><td>He-mate te ahi, he-to’o-mai te Ariki i te tutuma ká ki te umu, he-amo ki te ŋao, he-oho ki Haŋapoukura</td><td>Se extinguió el fuego; el Ariki sacó los tizones destinados para el fuego del curanto, se los echó al hombro y fué a Haŋapoukura</td></tr>
+<tr><td><b>118</b></td><td>I te pó he-oho te Ariki mai Haŋapoukura ki Toreta Tahuna</td><td>En la noche fué de Haŋapoukura a Toreta Tahuna</td></tr>
+<tr><td><b>119</b></td><td>He-o’o kiroto ki te hare, he-moe;</td><td>Entró en la casa y se acostó</td></tr>
+<tr><td><b>120</b></td><td>he-otea;</td><td>En la mañana</td></tr>
+<tr><td><b>121</b></td><td>he-to’o te kautoki, he-ma’u ki te rima, he-to’o-mai i te toromiro he-tarai i te matá, he-tarai i te ihu, he-tarai i te tariŋa, he-tarai i te ŋao, he-tarai i te ûma, he-tarai i te rima, he-tarai i te kopú, he-tarai i te kavakava, he-tarai i te huhá, he-tarai i te papakona, he-tarai i te taki eve, he-tarai i te uho eve, he-tarai i te hoto, he-tarai i te horeko, he-tarai i te puku, he-tarai i te va’e</td><td>tomó en sus manos una azuela, sacó la madera de toromiro <abbr title="Eran tizones de toromiro, un árbol cuya madera se usaba para las primitivas esculturas">(16)</abbr> y modeló los ojos, la nariz, las orejas, el cuello, el pecho, las manos, el vientre, las costillas, los muslos, las asentaderas, los hombros, las rodillas, los tobillos y los pies <abbr title="Huhá y papakona significan la misma cosa, muslos; tal vez haya una pequeña diferencia, así como entre takiere (parte superior de las nalgas) y uho eve (parte inferior)">(17)</abbr></td></tr>
+<tr><td><b>122</b></td><td>He-û’i te Ariki, Ko Hitirau te moai ra’e, moai kavakava</td><td>El Ariki vió que el primer moai era la figura, de Hitirau, moai de costillas (sin carne) <abbr title="Moai o figura de cuerpo esquelético, de costillas sobresalientes">(18)</abbr></td></tr>
+<tr><td><b>123</b></td><td>He-aŋa-hakaou: Ko Nuko te Maŋó, moai kavakava</td><td>Trabajó otra vez, resultó Nuko te Maŋó, moai de costillas</td></tr>
+<tr><td><b>124</b></td><td>He-aŋa-hakaou: Ko Pa’apa’a Hiro</td><td>Labró otra vez, resultó Pa’apa’a Hiro</td></tr>
+<tr><td><b>125</b></td><td>He-tarai-hakaou: Pa’apa’a Kiraŋi</td><td>Labró otra vez: Pa’apa’a Kiraŋi</td></tr>
+<tr><td><b>126</b></td><td>He-tarai-hakaou i te moai: To’o-tahe Tu’u mai te raŋi</td><td>Labró otra vez un moai: To’o-tahe Tu’u mai te raŋi</td></tr>
+<tr><td><b>127</b></td><td>He-to’o-mai te Ariki i te hau, hau mahute, he-hiro, he-hakaúru aroto a te haíŋa ararua o te moai</td><td>El Ariki tomó un cordel de (fibras de) mahute, lo trenzó y lo pasó por los sobacos de ambos lados de los moai</td></tr>
+<tr><td><b>128</b></td><td>He-tau i te moai, he-hakarereva</td><td>Colgó así los moai suspendidos en el cordel</td></tr>
+<tr><td><b>129</b></td><td>He-to’o-hakaou-mai i te hau;</td><td>Tomó otros cordeles</td></tr>
+<tr><td><b>130</b></td><td>he-here etahi hau ki te ŋao o te moai, etahi hau ki te va’e</td><td>y amarró con uno el cuello de los moai, con el otro los pies</td></tr>
+<tr><td><b>131</b></td><td>He-papa, he-hakaúŋa;</td><td>Quedaron derechos, puestos en una fila;</td></tr>
+<tr><td><b>132</b></td><td>he-haro-mai etahi potu o te hau, he-ma’u ki te rima, he-hakahaere i te moai</td><td>tirando con la mano los cabos de estos cordeles, hacía andar los moai</td></tr>
+<tr><td><b>133</b></td><td>He-nape te iŋoa o te hare: “Ko te hare hakahaere moai”</td><td>Entonces dió a su casa el nombre de “Casa de los moai-títeres”</td></tr>
+<tr><td><b>134</b></td><td>He-oho-mai te taŋata, he-aamu ki te tahi taŋata;</td><td>Vinieron algunas personas y les contaron a otros (la novedad)</td></tr>
+<tr><td><b>135</b></td><td>ku-haere-á te moai iroto i te hare o te Ariki O’Tu’u Ko Iho</td><td>que en la casa del Ariki Tu’u Ko Iho andaban los moai</td></tr>
+</table>
+<p>(1) Dos espíritus, dos diablos.</p>
+<p>(2) De Tu’u Ko Iho.</p>
+<p>(3) El monte al lado Norte de Punapau, con frecuencia llamado, erróneamente, el Tu’u Tapu.</p>
+<p>(4) Ika es “pez, pescado” y, también “cadáver”. Ika kino = cuerpos miserables, esqueléticos, semejantes a cadáveres, a esqueletos. Al diablo que está en la altura de Tangaroa le causa gran susto observar que el Ariki ha visto lo que ninguno de los mortales debería ver, cuerpos esqueléticos de diablos. El Ariki comprende porqué está alarmado el diablo y se marcha de prisa.</p>
+<p>(5) Ao es dar con prisa una vuelta, para dejar atrás una persona que iba adelante, pu es encontrarse con alguien cruzándole el camino por delante, pasar de frente.</p>
+<p>(6) taa parece ser forma dialectal del articulo te; piri, juntarse, aquí equivalente a encontrarse con... Los diablos quieren saber si el Ariki los ha visto realmente. El lo niega, por astucia o prudencia.</p>
+<p>(7) Entra Vinapú y Vaihú.</p>
+<p>(8) Querían saber si, conversando en su casa, creyéndose fuera de vigilancia de los diablos, iba a contar que había visto cuerpos esqueléticos en el camino.</p>
+<p>(9) Quiere decir: Al día siguiente, al declinar el sol en la tarde, vió el servidor del Ariki...</p>
+<p>(10) La portezuela de la casa, un tejido de totora, estaba arrollada, la entrada abierta. Si el Ariki hubiera salido, habría descogido el rollo de totora.</p>
+<p>(11) Era mediodía. Ku-tini-á te raá = el sol está en el cenit; ku-keke-á te raá = el sol está inclinándose (hasta el tercer cuadrante); ku-taha-á te raá = el sol está bajando (pasando por el último cuadrante); ku-ngaro-á te raá = el sol ha entrado.</p>
+<p>(12) He-puhi i te umu = encender el curanto, quiere decir, hacer el fuego en el hoyo y calentar las piedras.</p>
+<p>(13) He-uru i te umu = sacar las piedras candentes para colocar las presas de carne, pescado o camotes, etc., y cocerlos poniendo otra vez las piedras.</p>
+<p>(14) Encargados de preparar el umu.</p>
+<p>(15) Estos tizones.</p>
+<p>(16) Eran tizones de toromiro, un árbol cuya madera se usaba para las primitivas esculturas.</p>
+<p>(17) Huhá y papakona significan la misma cosa, muslos; tal vez haya una pequeña diferencia, así como entre takiere (parte superior de las nalgas) y uho eve (parte inferior).</p>
+<p>(18) Moai o figura de cuerpo esquelético, de costillas sobresalientes.</p>
+</div>
+﻿<script type="text/javascript">
+            function showHide(element_id) {
+                if (document.getElementById(element_id)) { 
+                    var obj = document.getElementById(element_id); 
+                    if (obj.style.display != "block") { 
+                        obj.style.display = "block";
+                    }
+                    else obj.style.display = "none";
+                }
+                else alert("Элемент с id: " + element_id + " не найден!"); 
+            }   
+        </script>
+</body>
+</html>

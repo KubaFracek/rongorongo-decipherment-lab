@@ -1,0 +1,206 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" 
+  "http://www.w3.org/TR/html4/strict.dtd"><html>
+<head>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon"/>
+<meta http-equiv="Content-Type" content="text/html; charset='utf-8'" >
+<title>
+Rapa Nui Corpus
+</title>
+<script src="http://code.jquery.com/jquery-latest.js"></script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-30089955-2', 'auto');
+  ga('send', 'pageview');
+</script>
+<style type="text/css">
+.row {cursor:pointer}
+h1 {font-family: Courier New, monospace}
+h3 {font-size:20px; font-family: Georgia, serif}
+h4 {font-family: Georgia, serif}
+p {font-family: Georgia, serif}
+A:link {color: black} 
+A:visited  {text-decoration: none;
+ color: black}
+A:active  {text-decoration: none;
+ color: black}
+A:hover  {text-decoration: none;
+ color: black;
+ cursor:pointer}
+.text{
+border: 2px solid #d2dfed;}
+.text td{
+border: 2px solid #d2dfed;
+}
+table{
+border-collapse: collapse;
+width:100%}
+td{
+padding: 8px;
+text-align: justify;
+font-family: Georgia, serif}
+.block1{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+position: fixed;
+width: 90%;
+height: 10%;
+top:0;
+left:11%;}
+.block2{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+padding-top: 2%;
+position: fixed;
+height:100%;
+width:8%;
+top:0;
+left:0;
+}
+.block3{
+background: white;
+border: solid 1px white;
+position:absolute;
+top:11%;
+height:88%;
+overflow: auto;
+width:89%;
+left:9%;}
+.reference{
+color: #2e8b57;}
+abbr{
+color:red;
+font-weight:bold;}
+.border {
+border: 2px solid;
+}
+}
+</style>
+</head>
+<body>
+<div class='block1'><h1 align="center">Rapa Nui Corpus</h1></div>
+<div class='block2' style="float:left; padding-left: 10px">
+<img src='logo.png' height=50>
+<h3><a href='http://rapanui.polycorpora.org'>Home</a></h3>
+<h3><a href='text'>Texts</a></h3>
+<h3><a href='search1'>Search</a></h3>
+</div><div class='block3' style="padding-left: 10px; padding-right: 10px">
+<p><b><a href='englert1'>List of texts</a></b>
+<h3 align='center'>X. La calavera de Hotu Matu'a.</h3>
+<h4 align='center'>Referido por <a href='autores#AtruroTeao'>Arturo Teao</a></h4>
+<h4 align='center'>Sebastian Englert 1939 Tradiciones de la Isla de Pascua. Universidad de Chile, p. 59-63</h4>
+<table class="text" align='justify'>
+<tr><td><b>1</b></td><td>He-oka te maîka o te taŋata etahi, Ko Ure Hônu A’Taka te iŋoa</td><td>Un hombre, llamado Ure Hônu A’Taka, hizo una plantación de plátanos</td></tr>
+<tr><td><b>2</b></td><td>I Vai Poko te hare noho O’Ure Hônu</td><td>En Vai Poko <abbr title="Vai Poko en la región de Vai Matá">(1)</abbr> estaba la casa donde vivía Ure Hônu</td></tr>
+<tr><td><b>3</b></td><td>I te rua o te marama he-oho Ure Hônu, he-rapu i te maîka, he-vere</td><td>En el mes siguiente fué Ure Hônu a podar y limpiar de maleza el platanal</td></tr>
+<tr><td><b>4</b></td><td>I te raá ra’e he-horihori, he-hakarere i te oka;</td><td>El primer día, cansado de trabajo, dejó la barra <abbr title="Con que sacaba la maleza">(2)</abbr>;</td></tr>
+<tr><td><b>5</b></td><td>he-tere te kio’e, he-tute, kai rava’a;</td><td>(vió que) corrió un ratón, lo persiguió, pero no lo pilló;</td></tr>
+<tr><td><b>6</b></td><td>ka-porua raá he-tute hakaou, kai rava’a;</td><td>el segundo día también lo persiguió, pero no lo pilló;</td></tr>
+<tr><td><b>7</b></td><td>ka-potoru raá, kai rava’a;</td><td>el tercer día, no lo pilló;</td></tr>
+<tr><td><b>8</b></td><td>ka-pohá raá, kai rava’a;</td><td>el cuarto día, no lo pilló;</td></tr>
+<tr><td><b>9</b></td><td>ka-porima raá, kai rava’a;</td><td>el quinto día, no lo pilló;</td></tr>
+<tr><td><b>10</b></td><td>ka-poono raá, he-kero te maîka, he-hakamao te kahui mouŋa</td><td>el sexto día concluyó su trabajo en el platanal, terminando el último racimo</td></tr>
+<tr><td><b>11</b></td><td>He-tikea-hakaou te kio’e, he-tere;</td><td>Vió otra vez al ratón que corrió;</td></tr>
+<tr><td><b>12</b></td><td>he-tute;</td><td></td></tr>
+<tr><td><b>13</b></td><td>ku-kava-á te manava;</td><td>lo persiguió con rabia;</td></tr>
+<tr><td><b>14</b></td><td>he-o’o kiroto ki te ma’ea;</td><td>el ratón entró en la piedra <abbr title="Que contenía la calavera de Hotu Matu’a">(3)</abbr></td></tr>
+<tr><td><b>15</b></td><td>he-kikio-mai te reo o te kio’e</td><td>y dió silbidos</td></tr>
+<tr><td><b>16</b></td><td>He-okaoka hai miro;</td><td>El hombre excavó la tierra con un palo;</td></tr>
+<tr><td><b>17</b></td><td>he-vo’uvo’u-mai</td><td>el ratón lanzó quejidos</td></tr>
+<tr><td><b>18</b></td><td>He-kuhane o Hotu Matu’a, ta’e he kio’e</td><td>Era el espíritu de Hotu Matu’a, no era ratón</td></tr>
+<tr><td><b>19</b></td><td>He-ketu i te ma’ea, he-hahata;</td><td>El hombre levantó la piedra de modo que quedó abierta <abbr title="La caja, compuesta de las dos piedras ahuecadas">(4)</abbr>;</td></tr>
+<tr><td><b>20</b></td><td>he-tikea te puoko, e-ha’î-ró-á hai nua</td><td>vió una cabeza que estaba envuelta en un paño</td></tr>
+<tr><td><b>21</b></td><td>He-to’o-mai, he-mâtaki:</td><td>La sacó y desenvolvió:</td></tr>
+<tr><td><b>22</b></td><td>ko te puoko, hakahuru hai pua</td><td>una calavera pintada con color de pua</td></tr>
+<tr><td><b>23</b></td><td>Ai te nuinui o te puoko kotetu, ka-maitaki te puoko!</td><td>Así <abbr title="El narrador abre las manos para mostrar el tamaño muy grande de la calavera: Ai te nuinui = Así es el tamaño">(5)</abbr> era el tamaño de calavera grande; ¡qué calavera tan bonita!</td></tr>
+<tr><td><b>24</b></td><td>He-ma’u, he-oho kiroto ki te hare, he-tau iroto i te hare ho’ou</td><td>La llevó adentro a la casa y la colgó en su casa, casa nueva</td></tr>
+<tr><td><b>25</b></td><td>Ina kai aŋiaŋi e Ure Hônu te puoko, penei puoko Ariki, ina</td><td>No conocía Ure Hônu la calavera, no sabía que así era la cabeza del rey <abbr title="O, tal vez: que así eran las cabezas de los Ariki (más grandes y más bonitas que las de otros mortales)">(6)</abbr></td></tr>
+<tr><td><b>26</b></td><td>He-tere te kahi A’Ure Hônu, he-here te koreha, he-puhi te ura, he-puhi te umu, he-ta’o i te kumara, he-uŋa-mai te roŋo A’Ure Hônu ki te Ariki, ki a Tu’u Ko Iho ki te hare kai</td><td>Ure Hônu (con su gente) fué a la pesca de atunes, pescó anguilas, sacó langostas en la noche, encendió un curanto, coció camotes y mandó recado al Ariki Tu’u Ko Iho para que viniera a comer en la (nueva) casa</td></tr>
+<tr><td><b>27</b></td><td>He-oho Tu’u Ko Iho koîa ko toona mahiŋo, te vî’e, te poki, te taŋata, te korohua, he-tu’u, he-kai te ŋoŋoro o te hare ho’ou o Ure Hônu</td><td>Tu’u Ko Iho fué con su gente, con mujeres, niños, hombres y ancianos y llegó para comer en la fiesta de (inauguración) de la nueva casa de Ure Hônu</td></tr>
+<tr><td><b>28</b></td><td>He-uru te Ariki kiroto ki te hare ho’ou, etahi ûka tamahahine iroto i te hare mo hokorua o te Ariki ana kai</td><td>El Ariki entró en la casa nueva; había una joven adentro para acompañar al Ariki durante la comida</td></tr>
+<tr><td><b>29</b></td><td>He-kai te Ariki ararua</td><td>Los dos comieron</td></tr>
+<tr><td><b>30</b></td><td>He-oti te kai, he-moe te Ariki kiraro hakaora</td><td>Terminó la comida y entonces se tendió el Ariki en el suelo para descansar</td></tr>
+<tr><td><b>31</b></td><td>He-û’i te mata aruŋa, he-tikea te puoko</td><td>Sus ojos miraban arriba y vieron la calavera</td></tr>
+<tr><td><b>32</b></td><td>He-taŋi Tu’u Ko Iho, ku-ma’a-á i te puoko, puoko Ariki o Hotu Matu’a</td><td>Tu’u Ko Iho empezó a llorar <abbr title="Acordándose con pena del difunto Hotu Matu’a">(7)</abbr>, pues conocía la calavera, calavera del rey Hotu Matu’a</td></tr>
+<tr><td><b>33</b></td><td>He-kî Tu'u Ko Iho:</td><td>Exclamó:</td></tr>
+<tr><td><b>34</b></td><td>“Ka-moe-mai te niho kai hônu, kai kepukepu o Hiva, o te kaíŋa”</td><td>“¡He aquí el diente <abbr title="Para él la parte principal de la cabeza, porque estaba destinada a proporcionarle el goce de exquisitos manjares">(8)</abbr> que ha comido tortugas, que ha comido avestruces <abbr title="Kepukepu es probablemente el avestruz, según la descripción dada por los colaboradores: animal de dos patas, de cuello largo y muy corredor">(9)</abbr> del Continente, de nuestra tierra!”</td></tr>
+<tr><td><b>35</b></td><td>He-ŋaroa te taŋiŋa o Tu’u Ko Iho e te ûka tamahahine hokorua era</td><td>La joven que acompañaba a Tu’u Ko Iho oyó sus lamentos</td></tr>
+<tr><td><b>36</b></td><td>He-iri te rima o Tu’u Ko Iho, he-to’o-mai i te puoko, he-haha’o kiroto ki te kete, he-ea mai roto mai te hare, he-tere-mai, he-tu’u kiroto ki toona hare, hare hakahaere i te moai i Tore Tahuna</td><td>Tu’u Ko Iho levantó las manos, sacó la calavera, la puso en su canasto, salió de la casa, se fué y llegó a su casa, casa en que hacia andar los moai, en Tore Tahuna <abbr title="Véase la próxima relación">(10)</abbr></td></tr>
+<tr><td><b>37</b></td><td>He-keri i te rua i te haha o te hare, he-paeŋa i te rua, he-to’o-mai i te puoko, he-hakatopa, kiraro ki te rua</td><td>Hizo un hoyo delante de la entrada de la casa, puso piedras (planas) en derredor del hoyo, tomó la calavera y la bajó al hoyo</td></tr>
+<tr><td><b>38</b></td><td>He-puá aruŋa hai keho, he-tanu hai kirikiri, he-tanu hai oone, he-reirei hai va’e ka-kikiu-ró</td><td>Puso encima del hoyo una piedra pizarra, lo tapó con piedras menudas y tierra, y pisó con sus pies la tierra hasta que quedó apretada</td></tr>
+<tr><td><b>39</b></td><td>He-noho te Ariki</td><td>Se quedó (en casa) el Ariki</td></tr>
+<tr><td><b>40</b></td><td>I te rua o te marama, he-û’i Ure Hônu, ina he puoko oroto o te hare; ku-to’o-á</td><td>Al mes siguiente echó de ver Ure Hônu que la calavera no estaba en la casa; la habían sacado</td></tr>
+<tr><td><b>41</b></td><td>He-á-á, he-áûáû; he-û’i ki te ûka tamahahine hokorua era o Tu’u Ko Iho:</td><td>Exclamó: “ah, ah”, y lanzó lamentos; preguntó a la joven que había acompañado a Tu’u Ko Iho:</td></tr>
+<tr><td><b>42</b></td><td>“He to tau puoko?”</td><td>“¿Dónde está mi <abbr title="To tau es forma antigua de taaku, mío">(11)</abbr> calavera?”</td></tr>
+<tr><td><b>43</b></td><td>He-kî te ûka:</td><td>La joven dijo:</td></tr>
+<tr><td><b>44</b></td><td>“I a Tu’u Ko Iho, i te Ariki ku-to’o-á, e-hakaroŋo-atu-ena au”</td><td>“Por Tu’u Ko Iho, el Ariki, ha sido sacada, yo le he oído hablar”</td></tr>
+<tr><td><b>45</b></td><td>He-kî Ure Hônu:</td><td>Ure Hônu:</td></tr>
+<tr><td><b>46</b></td><td>“Pehé i-kî-ai?”</td><td>“¿Cómo decía él?”</td></tr>
+<tr><td><b>47</b></td><td>“E-taŋi-á ki te puoko:</td><td>“El dirigía sus lamentos a la calavera, diciendo:</td></tr>
+<tr><td><b>48</b></td><td>Ka-moe-mai te niho kai hônu, kai kepukepu o Hiva, o tomatou kaíŋa”</td><td>He aquí el diente que ha comido tortugas, que ha comido avestruces del Continente, de nuestra tierra”</td></tr>
+<tr><td><b>49</b></td><td>He-kava te manava o Ure Hônu mo Tu’u Ko Iho o te toke-mai i taana puoko, he-aŋiagi-iho e Ure Hônu puoko Ariki O’Hotu Matu’a</td><td>Se enfureció Ure Hônu contra Tu’u Ko Iho por haberle robado su calavera; pues recién no más se dió cuenta que era la calavera del rey Hotu Matu’a</td></tr>
+<tr><td><b>50</b></td><td>He-uŋa te roŋo ki te taŋata, he-oho-mai mai Anakena;</td><td>Mandó recado a la gente; ellos vinieron de Anakena;</td></tr>
+<tr><td><b>51</b></td><td>i-oho-mai te taŋata karau, karau, kapiere, kapiere</td><td>vinieron centenares y miles <abbr title="Quiere decir: vinieron muchos hombres">(12)</abbr> de hombres</td></tr>
+<tr><td><b>52</b></td><td>He-oho-mai, he-tu’u ki ki Tore Tahuna kimu’a ki te hare o te Ariki Ko Tu’u Ko Iho te taŋata a Ure Hônu</td><td>Se vinieron <abbr title="De la casa de Ure Honu acá, a Tore Tahuna">(13)</abbr> acá y llegaron a Tore Tahuna frente a la casa del Ariki Tu’u Ko Iho</td></tr>
+<tr><td><b>53</b></td><td>He-tuitui koviro i te rima ananake te taŋata</td><td>Todos los hombres se estrecharon las manos formando un círculo <abbr title="Alrededor de la casa de Tu’u Ko Iho para no permitirle escaparse">(14)</abbr></td></tr>
+<tr><td><b>54</b></td><td>He-û’i Ure Hônu ki a Tu’u Ko Iho:</td><td>Ure Hônu preguntó a Tu’u Ko Iho:</td></tr>
+<tr><td><b>55</b></td><td>“Hé totau puoko akoe i-to’o-mai nei?”</td><td>“¿Dónde está mi calavera que tú me has sacado?”</td></tr>
+<tr><td><b>56</b></td><td>He-kî te Ariki:</td><td>Dijo el Ariki:</td></tr>
+<tr><td><b>57</b></td><td>“Kai aŋiaŋi-mai”</td><td>“Yo no sé nada”</td></tr>
+<tr><td><b>58</b></td><td>He-kume te paeŋa ra’e o te hare, he-hoa kihaho ki te tai</td><td>Ahora sacaron la primera piedra de fundamento de la casa y la botaron al mar</td></tr>
+<tr><td><b>59</b></td><td>Kai haaki te Ariki</td><td>El Ariki no confesó</td></tr>
+<tr><td><b>60</b></td><td>He-moumou i te hare, he-hoa kihaho ki te tai, he-kimi iroto i te hare, iraro i te maŋuŋu, iruga te Ariki, he-oho-mai te taŋata, he-hâpai i te Ariki aruŋa, he-ma’u ki konui, i-hakarere-ai i te Ariki</td><td>Desarmaron toda la casa <abbr title="Sacando de la tierra las piedras paenga">(15)</abbr> y la botaron al mar; buscaron en la casa, buscaron debajo del asiento del Ariki <abbr title="Mangungu, las asentaderas. Tu’u Ko Iho se había sentado encima del hoyo en que había sepultado la calavera">(16)</abbr>; vinieron hombres levantaron al Ariki, lo llevaron lejos y lo dejaron allá</td></tr>
+<tr><td><b>61</b></td><td>He-keri, he-tikea, he-to’o-mai i te puoko e Ure Hônu, he-ma’u ki te rima, he-raŋi ki te Ariki Tu’u Ko Iho:</td><td>Entonces excavaron y encontraron la calavera; Ure Hônu la sacó y sosteniéndola en la mano exclamó hacia el Ariki Tu’u Ko Iho:</td></tr>
+<tr><td><b>62</b></td><td>“Ta’e aau te puoko, he-kori koe, Ariki ena kokoe, Ariki ké”</td><td>“No es tuya la calavera, tú la has robado, la familia de los Ariki a que perteneces tú es otra” <abbr title="No perteneces a la familia de Hotu Matu’a">(17)</abbr></td></tr>
+<tr><td><b>63</b></td><td>Ina he reo o te Ariki kai rere</td><td>El Ariki no dijo ni una palabra</td></tr>
+<tr><td><b>64</b></td><td>He-raŋi Ure Hônu:</td><td>Ure Hônu gritó:</td></tr>
+<tr><td><b>65</b></td><td>“Puoko nei mo ma’u, mo hoki ki Hiva, ki toona kaíŋa;</td><td>“Esta calavera debe llevarse, debe volver al Continente, a su tierra;</td></tr>
+<tr><td><b>66</b></td><td>i te ŋaŋata hoa puoko, i e-noho-atu-ena, Ko Mira ko te mata nui a Hotu Matu’a maana e-ma’u, e-hoki ki Hiva, ki tomatou kaíŋa kai nui”</td><td>ahí están los dueños de la calavera, ahí debe quedar Miru te Matanui, hijo de Hotu Matu’a, debe llevarla, debe volver al Continente, a nuestra tierra, donde hay abundancia de comida <abbr title="Kaínga kai nui puede significar: tierra de mucha comida, pero también: tierra fértil, porque kai es el nombre general también por toda clase de frutos de la tierra">(18)</abbr></td></tr>
+<tr><td><b>67</b></td><td>-Kî mouŋa-</td><td>-Fin-</td></tr>
+</table>
+<p>(1) Vai Poko en la región de Vai Matá.</p>
+<p>(2) Con que sacaba la maleza.</p>
+<p>(3) Que contenía la calavera de Hotu Matu’a.</p>
+<p>(4) La caja, compuesta de las dos piedras ahuecadas.</p>
+<p>(5) El narrador abre las manos para mostrar el tamaño muy grande de la calavera: Ai te nuinui = Así es el tamaño.</p>
+<p>(6) O, tal vez: que así eran las cabezas de los Ariki (más grandes y más bonitas que las de otros mortales).</p>
+<p>(7) Acordándose con pena del difunto Hotu Matu’a.</p>
+<p>(8) Para él la parte principal de la cabeza, porque estaba destinada a proporcionarle el goce de exquisitos manjares.</p>
+<p>(9) Kepukepu es probablemente el avestruz, según la descripción dada por los colaboradores: animal de dos patas, de cuello largo y muy corredor.</p>
+<p>(10) Véase la próxima relación.</p>
+<p>(11) To tau es forma antigua de taaku, mío.</p>
+<p>(12) Quiere decir: vinieron muchos hombres.</p>
+<p>(13) De la casa de Ure Honu acá, a Tore Tahuna.</p>
+<p>(14) Alrededor de la casa de Tu’u Ko Iho para no permitirle escaparse.</p>
+<p>(15) Sacando de la tierra las piedras paenga.</p>
+<p>(16) Mangungu, las asentaderas. Tu’u Ko Iho se había sentado encima del hoyo en que había sepultado la calavera.</p>
+<p>(17) No perteneces a la familia de Hotu Matu’a.</p>
+<p>(18) Kaínga kai nui puede significar: tierra de mucha comida, pero también: tierra fértil, porque kai es el nombre general también por toda clase de frutos de la tierra.</p>
+</div>
+﻿<script type="text/javascript">
+            function showHide(element_id) {
+                if (document.getElementById(element_id)) { 
+                    var obj = document.getElementById(element_id); 
+                    if (obj.style.display != "block") { 
+                        obj.style.display = "block";
+                    }
+                    else obj.style.display = "none";
+                }
+                else alert("Элемент с id: " + element_id + " не найден!"); 
+            }   
+        </script>
+</body>
+</html>

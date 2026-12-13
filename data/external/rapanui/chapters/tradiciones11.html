@@ -1,0 +1,183 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" 
+  "http://www.w3.org/TR/html4/strict.dtd"><html>
+<head>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon"/>
+<meta http-equiv="Content-Type" content="text/html; charset='utf-8'" >
+<title>
+Rapa Nui Corpus
+</title>
+<script src="http://code.jquery.com/jquery-latest.js"></script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-30089955-2', 'auto');
+  ga('send', 'pageview');
+</script>
+<style type="text/css">
+.row {cursor:pointer}
+h1 {font-family: Courier New, monospace}
+h3 {font-size:20px; font-family: Georgia, serif}
+h4 {font-family: Georgia, serif}
+p {font-family: Georgia, serif}
+A:link {color: black} 
+A:visited  {text-decoration: none;
+ color: black}
+A:active  {text-decoration: none;
+ color: black}
+A:hover  {text-decoration: none;
+ color: black;
+ cursor:pointer}
+.text{
+border: 2px solid #d2dfed;}
+.text td{
+border: 2px solid #d2dfed;
+}
+table{
+border-collapse: collapse;
+width:100%}
+td{
+padding: 8px;
+text-align: justify;
+font-family: Georgia, serif}
+.block1{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+position: fixed;
+width: 90%;
+height: 10%;
+top:0;
+left:11%;}
+.block2{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+padding-top: 2%;
+position: fixed;
+height:100%;
+width:8%;
+top:0;
+left:0;
+}
+.block3{
+background: white;
+border: solid 1px white;
+position:absolute;
+top:11%;
+height:88%;
+overflow: auto;
+width:89%;
+left:9%;}
+.reference{
+color: #2e8b57;}
+abbr{
+color:red;
+font-weight:bold;}
+.border {
+border: 2px solid;
+}
+}
+</style>
+</head>
+<body>
+<div class='block1'><h1 align="center">Rapa Nui Corpus</h1></div>
+<div class='block2' style="float:left; padding-left: 10px">
+<img src='logo.png' height=50>
+<h3><a href='http://rapanui.polycorpora.org'>Home</a></h3>
+<h3><a href='text'>Texts</a></h3>
+<h3><a href='search1'>Search</a></h3>
+</div><div class='block3' style="padding-left: 10px; padding-right: 10px">
+<p><b><a href='englert1'>List of texts</a></b>
+<h3 align='center'>VI. Episodio de Oroi.</h3>
+<h4 align='center'>Referido por <a href='autores#AtruroTeao'>Arturo Teao</a></h4>
+<h4 align='center'>Sebastian Englert 1939 Tradiciones de la Isla de Pascua. Universidad de Chile, p. 46-48</h4>
+<table class="text" align='justify'>
+<tr><td><b>1</b></td><td>Te taina o Hotu Matu'a Ko Hoŋa, Ko Te Kena</td><td>Los hermanos de Hotu Matu’a son Hoŋa, Kena y Oroi</td></tr>
+<tr><td><b>2</b></td><td>Ko Oroi i-piko-nó-mai A’Oroi iruŋa i te miro, i-oho-mai-ai, ina kai tikea</td><td>Escondido en el barco había venido Oroi, sin haber sido visto</td></tr>
+<tr><td><b>3</b></td><td>Peíra-ana i-tomo-ró-ai kiuta</td><td>Así no más llegó a esta tierra</td></tr>
+<tr><td><b>4</b></td><td>I-tomo-era, i te raá ra’e he-tere Oroi ki te aro era</td><td>Llegado aquí, se fué corriendo Oroi el primer día al otro lado (de la isla)</td></tr>
+<tr><td><b>5</b></td><td>Etahi poki hâŋai a Hotu Matu’a, poki tamahahine, Teatea te iŋoa, he paereŋa</td><td>Hotu Matu’a tenía una hija adoptiva que se llamaba Teatea, niña que no tenía (ningún otro) amparo</td></tr>
+<tr><td><b>6</b></td><td>He-hakamoe Hotu Matu’a i taana maaŋa hâŋai ki te kenu; i Ma’uŋa Teatea te hare o te kenu</td><td>Hotu Matu’a casó a su hija adoptiva con un marido; la casa del marido estaba en Ma’uŋa Teatea <abbr title="El primero de los tres cerritos tras del Poike">(1)</abbr></td></tr>
+<tr><td><b>7</b></td><td>He-noho ararua ko taana vî’e</td><td>Ahí vivía él <abbr title="El marido de Teatea">(2)</abbr> con su esposa</td></tr>
+<tr><td><b>8</b></td><td>He-noho te Ariki i Anakena</td><td>El rey vivía en Anakena</td></tr>
+<tr><td><b>9</b></td><td>Ki tu’u ki te tahi raá, he-topataŋi te Ariki mo taana poki haŋai</td><td>Algún día se acordó con pena de su hija adoptiva</td></tr>
+<tr><td><b>10</b></td><td>He-oho te Ariki ananake ko te manu, manu tara, manu hâŋai, manu ma’a i te vânaŋa</td><td>Se fué, acompañado de todos sus pájaros, pájaros tara, pájaros criados por él, pájaros enseñados a hablar <abbr title="Como los loros">(3)</abbr>,</td></tr>
+<tr><td><b>11</b></td><td>He-oho te Ariki, he-tu’u ki te hare o taana poki hâŋai ararua ko taana kenu</td><td>y llegó a la casa de su hija adoptiva y su marido</td></tr>
+<tr><td><b>12</b></td><td>He-tu’u, he-taŋi, he-hakaaroha</td><td>Llegado ahí, lloró <abbr title="Tangi es llorar, pero también cualquiera expresión de pena, por palabra, y, probablemente, el término por “emoción” en general. Tal vez seria mejor la traducción menos literal: Llegado ahí los saludó emocionado de alegría">(4)</abbr> y los saludó</td></tr>
+<tr><td><b>13</b></td><td>He-taha te raá, he-kî te Ariki ki taana poki-hâŋai:</td><td>Al inclinar el sol, dijo él rey a su hija adoptiva:</td></tr>
+<tr><td><b>14</b></td><td>“Ka-noho korua ko te hunoŋa!</td><td>“¡Quédate tú con el yerno!</td></tr>
+<tr><td><b>15</b></td><td>He-oho au, he-hoki a te aro era a te ara</td><td>Yo me voy y vuelvo (a mi casa) por el camino del otro lado <abbr title="De la costa del sur-este a mi casa">(5)</abbr></td></tr>
+<tr><td><b>16</b></td><td>E-û’i-atu korua ko te hunoŋa ki a au!</td><td>Fíjate tú y él yerno en mí</td></tr>
+<tr><td><b>17</b></td><td>Ana û’i-atu korua, ana-hiri-mai te manu iruŋa i a au, araro au ka-oho nei, aruŋa te manu</td><td>Si vosotros veis, que los pájaros se ciernen encima de mí, señal es que yo ando abajo y los pájaros arriba</td></tr>
+<tr><td><b>18</b></td><td>Ana vevero te manu, ku-mate-á au</td><td>Pero si los pájaros se lanzan abajo, entonces (quiere decir) que yo he muerto</td></tr>
+<tr><td><b>19</b></td><td>Ana noho-mai te manu iruŋa, ina au kai mate”</td><td>Si los pájaros quedan arriba, yo no he muerto”</td></tr>
+<tr><td><b>20</b></td><td>He-oho te Ariki a te ara, he-oho-mai mai Poike ki Haŋanui, ki ma’uŋa To’ato’a a te ara-á</td><td>Yendo el Ariki por el camino, venia desde Poike hasta Haŋanui <abbr title="La playa de Hotu iti">(6)</abbr> y (desde ahí) hasta el cerro To’ato’a <abbr title="El característico cerrito puntiagudo cerca del Rano Raraku">(7)</abbr></td></tr>
+<tr><td><b>21</b></td><td>He-tu’u ki Oroi, he-û’i-atu te Ariki ki a Oroi, ina</td><td>Llegó donde Oroi; el Ariki miró para verlo, pero no lo vió</td></tr>
+<tr><td><b>22</b></td><td>Ku-poko-á Oroi i te tapa o te ara;</td><td>Oroi habia puesto una trampa al lado del camino;</td></tr>
+<tr><td><b>23</b></td><td>koîa iroto i te karava, ki a Hotu Matu’a mo tiŋa’i</td><td>él mismo estaba dentro de una cueva baja para matar a Hotu Matu’a</td></tr>
+<tr><td><b>24</b></td><td>He-haŋa ki te Ariki moona</td><td>El quería hacerse rey</td></tr>
+<tr><td><b>25</b></td><td>Ku-hakapú-á i te táûra i te ara, ai ka-hakanehunehu-ró i te pú o te táûra hai kiri hau o tikea e Hotu Matu’a ki o’o te va’e kiroto</td><td>Había puesto una trampa de cordel en el camino y entonces la tapó bien con corteza de hauhau para que no la viese Hotu Matu'a al entrar su pie en ella</td></tr>
+<tr><td><b>26</b></td><td>He-û’i-atu te Ariki O’Hotu Matu’a ko te pú o te táûra</td><td>El rey Hotu Matu’a vió la trampa de cordel</td></tr>
+<tr><td><b>27</b></td><td>He-oho te Ariki e-moe-ró-á te táûra</td><td>Pues, yendo él (por el camino), (vió que) estaba tendido el cordel</td></tr>
+<tr><td><b>28</b></td><td>He-rei te táûra a te tapa hai potu maŋamaŋa, rei hiohio</td><td>El pisó él cordél por el lado con la punta de los dedos (de su pie), lo pisó con fuerza</td></tr>
+<tr><td><b>29</b></td><td>He-û’i-mai Oroi</td><td>Oroi lo vió <abbr title="A Hoto Matu’a, pisando el cordel y se alegró pensando que ya iba a cogerlo">(8)</abbr></td></tr>
+<tr><td><b>30</b></td><td>He-kariti, ku-hiohio-á</td><td>y tiró el cordel atrás muy fuerte</td></tr>
+<tr><td><b>31</b></td><td>He-koa Oroi</td><td>Se alegraba ya</td></tr>
+<tr><td><b>32</b></td><td>He-rei hiohio i te táûra e te Ariki Hotu Matu’a</td><td>Pero el rey Hotu Matu’a pisó con fuerza el cordel</td></tr>
+<tr><td><b>33</b></td><td>He totoi, he-hiri te manu</td><td>Lo arrastró <abbr title="Parece que arrastró por el suelo el cordel, tirándolo con los dedos de su pie, y junto con el cordel a Oroi que lo sujetaba en su mano">(9)</abbr> y los pájaros quedaron cerniéndose sobre él</td></tr>
+<tr><td><b>34</b></td><td>He-raŋi-atu te Ariki Hotu Matu’a ki Oroi:</td><td>El rey Hotu Matu’a dijo en voz alta a Oroi:</td></tr>
+<tr><td><b>35</b></td><td>“Ka-mahani-nó-mai koe mai Hiva, mai te kaíŋa</td><td>“Con tus mismas antiguas costumbres has venido del Continente, de nuestra tierra</td></tr>
+<tr><td><b>36</b></td><td>Ku-pae-á te táû’a taína</td><td>Has empezado la pelea contra tu hermano</td></tr>
+<tr><td><b>37</b></td><td>Ina au ekó rava’a e koe</td><td>No me pillarás</td></tr>
+<tr><td><b>38</b></td><td>Au e atariki, me’e mana nuinui;</td><td>Yo soy el hijo mayor, tengo un poder muy grande</td></tr>
+<tr><td><b>39</b></td><td>ku-avai-mai-á te táûa matu’a i te pó mooku o tooku rivariva, o tooku maitaki;</td><td>que me dió nuestro padre en una noche, por ser yo bueno y limpio <abbr title="De manos limpias, intachable: tangata rima maitaki">(10)</abbr>;</td></tr>
+<tr><td><b>40</b></td><td>oíra au i-hakaariki-ai e totáûa matu’a mo ro’ou o te mahiŋo;</td><td>por eso me ha hecho rey nuestro padre, para que yo cuide de las familias;</td></tr>
+<tr><td><b>41</b></td><td>akoe me’e rakerake”</td><td>pero tú eres malo”</td></tr>
+<tr><td><b>42</b></td><td>He-raŋi-hakaou te Ariki ki Oroi ki kipakipa:</td><td>Otra vez exclamó el Ariki para maldecir <abbr title="De manos limpias, intachable: tangata rima maitaki">(11)</abbr> a Oroi:</td></tr>
+<tr><td><b>43</b></td><td>“Taviri taviri, kiraro kiraro, ka-mate ka-mate!”</td><td>“¡Vuelta, vuelta, hacia abajo <abbr title="¡Cae al suelo, dándote vuelta, y muere!">(12)</abbr>, hacia abajo, muere, muere!”</td></tr>
+<tr><td><b>44</b></td><td>He-mate Oroi</td><td>Oroi murió</td></tr>
+<tr><td><b>45</b></td><td>E-û’i-no-mai-á he poki háŋai a Hotu Matu’a, ararua ko taana kenu</td><td>La hija adoptiva de Hotu Matu’a estaba viendo esto con su marido</td></tr>
+<tr><td><b>46</b></td><td>He-kakata, he-kî:</td><td>Se rieron de contento y dijeron:</td></tr>
+<tr><td><b>47</b></td><td>“Ku-mate-á Orói”</td><td>“Ha muerto Oroi”</td></tr>
+<tr><td><b>48</b></td><td>He-oho-mai te Ariki</td><td>El rey siguió su camino acá,</td></tr>
+<tr><td><b>49</b></td><td>He-tu’u ki Anakena</td><td>llegó a Anakena</td></tr>
+<tr><td><b>50</b></td><td>He-noho te Ariki</td><td>y ahí se quedó</td></tr>
+</table>
+<p>(1) El primero de los tres cerritos tras del Poike.</p>
+<p>(2) El marido de Teatea.</p>
+<p>(3) Como los loros.</p>
+<p>(4) Tangi es llorar, pero también cualquiera expresión de pena, por palabra, y, probablemente, el término por “emoción” en general. Tal vez seria mejor la traducción menos literal: Llegado ahí los saludó emocionado de alegría.</p>
+<p>(5) De la costa del sur-este a mi casa.</p>
+<p>(6) La playa de Hotu iti.</p>
+<p>(7) El característico cerrito puntiagudo cerca del Rano Raraku.</p>
+<p>(8) A Hoto Matu’a, pisando el cordel y se alegró pensando que ya iba a cogerlo.</p>
+<p>(9) Parece que arrastró por el suelo el cordel, tirándolo con los dedos de su pie, y junto con el cordel a Oroi que lo sujetaba en su mano.</p>
+<p>(10) De manos limpias, intachable: tangata rima maitaki.</p>
+<p>(11) Kipakipa es palabra desconocida a los nativos de hoy día, poro del contexto se puede deducir que debe haber significado “maldecir” o algo muy semejante.</p>
+<p>(12) ¡Cae al suelo, dándote vuelta, y muere!</p>
+</div>
+﻿<script type="text/javascript">
+            function showHide(element_id) {
+                if (document.getElementById(element_id)) { 
+                    var obj = document.getElementById(element_id); 
+                    if (obj.style.display != "block") { 
+                        obj.style.display = "block";
+                    }
+                    else obj.style.display = "none";
+                }
+                else alert("Элемент с id: " + element_id + " не найден!"); 
+            }   
+        </script>
+</body>
+</html>

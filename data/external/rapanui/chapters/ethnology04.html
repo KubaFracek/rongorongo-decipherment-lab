@@ -1,0 +1,214 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" 
+  "http://www.w3.org/TR/html4/strict.dtd"><html>
+<head>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon"/>
+<meta http-equiv="Content-Type" content="text/html; charset='utf-8'" >
+<title>
+Rapa Nui Corpus
+</title>
+<script src="http://code.jquery.com/jquery-latest.js"></script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-30089955-2', 'auto');
+  ga('send', 'pageview');
+</script>
+<style type="text/css">
+.row {cursor:pointer}
+h1 {font-family: Courier New, monospace}
+h3 {font-size:20px; font-family: Georgia, serif}
+h4 {font-family: Georgia, serif}
+p {font-family: Georgia, serif}
+A:link {color: black} 
+A:visited  {text-decoration: none;
+ color: black}
+A:active  {text-decoration: none;
+ color: black}
+A:hover  {text-decoration: none;
+ color: black;
+ cursor:pointer}
+.text{
+border: 2px solid #d2dfed;}
+.text td{
+border: 2px solid #d2dfed;
+}
+table{
+border-collapse: collapse;
+width:100%}
+td{
+padding: 8px;
+text-align: justify;
+font-family: Georgia, serif}
+.block1{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+position: fixed;
+width: 90%;
+height: 10%;
+top:0;
+left:11%;}
+.block2{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+padding-top: 2%;
+position: fixed;
+height:100%;
+width:8%;
+top:0;
+left:0;
+}
+.block3{
+background: white;
+border: solid 1px white;
+position:absolute;
+top:11%;
+height:88%;
+overflow: auto;
+width:89%;
+left:9%;}
+.reference{
+color: #2e8b57;}
+abbr{
+color:red;
+font-weight:bold;}
+.border {
+border: 2px solid;
+}
+}
+</style>
+</head>
+<body>
+<div class='block1'><h1 align="center">Rapa Nui Corpus</h1></div>
+<div class='block2' style="float:left; padding-left: 10px">
+<img src='logo.png' height=50>
+<h3><a href='http://rapanui.polycorpora.org'>Home</a></h3>
+<h3><a href='text'>Texts</a></h3>
+<h3><a href='search1'>Search</a></h3>
+</div><div class='block3' style="padding-left: 10px; padding-right: 10px">
+<p><b><a href='ethnology'>List of texts</a></b>
+<h3 align='center'><i>The war between Tuu and Hotu-Iti. Part 1.</i></h3>
+<h4 align='center'>Alfred Métraux 1940 Ethnology of Easter Island, Bernice P. Bishop Museum bulletin, 160, Honolulu, p. 74-76</h4>
+<table class="text" align='justify'>
+<tr><td><b>1</b></td><td>Erua kope o Makita, o Rokeaua, he oho, he tu ki Hotu-iti, he tu ki te hare o Kainga i Hanga-nui</td><td>Two young men, Makita and Rokeaua, went to Hotu-iti and arrived at the house of Kainga in Hanga-nui</td></tr>
+<tr><td><b>2</b></td><td>He uru ki roto ki te hare ararua kope, he hakaaroha ki a Kainga</td><td>Both young men entered the house and saluted Kainga</td></tr>
+<tr><td><b>3</b></td><td>He hakaaroha mai Kainga ki a Makita, ki a Rokeaua</td><td>Kainga welcomed Makita and Rokeaua</td></tr>
+<tr><td><b>4</b></td><td>He rangi Kainga:</td><td>Kainga said:</td></tr>
+<tr><td><b>5</b></td><td>Ka uru ki roto ki te hare</td><td>Come into the house</td></tr>
+<tr><td><b>6</b></td><td>He uru Makita, Rokeaua, he noho</td><td>Makita and Rokeaua went in and stayed</td></tr>
+<tr><td><b>7</b></td><td>He momoe ararua nga io, he hauru</td><td>The two young men lay down and slept</td></tr>
+<tr><td><b>8</b></td><td>He ka Kainga i te umu, he tute mai i te moa, he tingai, he unu i te huhuru, he rara, he hakate i te kokoma, he tata i te kokoma, he hatui ki runga ki te maea</td><td>Kainga lighted the oven, he took a fowl, killed it, plucked the feathers, singed the down, cleande the entrails, washed the entrails and roasted them upon the stones</td></tr>
+<tr><td><b>9</b></td><td>He oho te maanga hangai a Kainga, he mau i te kokoma ma Makita, ma Rokeaua</td><td>An orphan adopted by Kainga took the entrails for Makita and Rokeaua</td></tr>
+<tr><td><b>10</b></td><td>He tuu ki roto ki te hare tau maanga hangai era</td><td>The adopted orphan entered the house</td></tr>
+<tr><td><b>11</b></td><td>He vaai i te kokoma hatui ki a Rokeaua</td><td>He gave the roasted entrails to Rokeaua</td></tr>
+<tr><td><b>12</b></td><td>He ui mai Rokeaua:</td><td>Rokeaua asked:</td></tr>
+<tr><td><b>13</b></td><td>He aha te mee na?</td><td>What is that?</td></tr>
+<tr><td><b>14</b></td><td>He hakahoki te maanga hangai a Kainga,</td><td>The adopted orphan of Kainga answered:</td></tr>
+<tr><td><b>15</b></td><td>He kokoma moa</td><td>The chicken’s entrails</td></tr>
+<tr><td><b>16</b></td><td>He ki mai Rokeaua, etahi tangata e hauru ro(a) ana ko Makita</td><td>Rokeaua spoke while the other man, Makita was sleeping</td></tr>
+<tr><td><b>17</b></td><td>He ki Rokeaua:</td><td>Rokeaua said:</td></tr>
+<tr><td><b>18</b></td><td>Kaihanga maua mee, tae kai kokoma moa maua, mee kai kokoma tangata no maua</td><td>We do not want it, we do not eat chicken entrails, we only eat human entrails</td></tr>
+<tr><td><b>19</b></td><td>He to hakahou tau maanga hangai era a Kainga i tau hai kokoma moa era</td><td>The adopted orphan of Kainga returned with that chicken’s entrails</td></tr>
+<tr><td><b>20</b></td><td>He hoki, he ki ki a Kainga:</td><td>Returned he said to Kainga,</td></tr>
+<tr><td><b>21</b></td><td>Pe nei e ki mai era mee tae kai kokoma moa rauas</td><td>This is what those said, they do not eat chicken entrail</td></tr>
+<tr><td><b>22</b></td><td>Mee kai kokoma tangata no te e ki mai era ki a au"</td><td>The thing to eat is human entrails, is what they said to me" </td></tr>
+<tr><td><b>23</b></td><td>He ki Kainga</td><td>Kainga said,</td></tr>
+<tr><td><b>24</b></td><td>E ku mao a, ka iri, mahaki ka rangi, ka iri mai</td><td>It is good, go up and call [them] to come here</td></tr>
+<tr><td><b>25</b></td><td>He iri tau maanga hangai era</td><td>The adopted orphan went up</td></tr>
+<tr><td><b>26</b></td><td>He ea ki runga he rangi:</td><td>When he reached the top, he called:</td></tr>
+<tr><td><b>27</b></td><td>E maanga rakerake a Kainga, e ka iri koe, ka oho mai</td><td>Hey, you, the bad orphan of Kainga, come here</td></tr>
+<tr><td><b>28</b></td><td>He iri mai, he piri, he ki maanga rakerake a Kainga:</td><td>He came and when they met, the bad orphan of Katnga said:</td></tr>
+<tr><td><b>29</b></td><td>Ka po tahi raa i rangi hakariva ro mai</td><td>It is the first time you called me to do some good</td></tr>
+<tr><td><b>30</b></td><td>He tangi:</td><td>He began to cry:</td></tr>
+<tr><td><b>31</b></td><td>Ka moe mai te kainga tutae teatea i te mahore, aue te kainga e, ka moe mai raro te kainga tutae teatea i te mahore</td><td>Here is spread the land of the while excrements of the mahore fish Alas, the land, alas, here below spreads the land of the white excrements of the mahore</td></tr>
+<tr><td><b>32</b></td><td>Ko tangi ko ia</td><td>He cried</td></tr>
+<tr><td><b>33</b></td><td>He tuturu, he tuu ki mua ki te hare ki a Kainga</td><td>He went down and arrived at the front of Kainga's house</td></tr>
+<tr><td><b>34</b></td><td>He oho mai Kainga, he ki:</td><td>Kainga came out and said:</td></tr>
+<tr><td><b>35</b></td><td>Ka moe koe ki raro</td><td>You stretch yourself here below</td></tr>
+<tr><td><b>36</b></td><td>He moe Kainga poki</td><td>Kainga, the child, laid down</td></tr>
+<tr><td><b>37</b></td><td>He too mai Kainga matua, he tingai ia Kainga poki</td><td>Kainga the father acted, he killed Kainga the child</td></tr>
+<tr><td><b>38</b></td><td>He mate, he too, he oho, he rata, he maitaki, he hakatee i te kokoma he hatui i te kokoma</td><td>When [the child] was dead, he took his corpse, browned it, made it clean, cleaned the entrails and roasted the intestines</td></tr>
+<tr><td><b>39</b></td><td>He mau e tau maanga hangai era e Kainga, he vaai i te kokoma tangata</td><td>The other orphan raised by Kainga took in the human intestines</td></tr>
+<tr><td><b>40</b></td><td>He ui Rokeaua</td><td>Rokeaua saw them,</td></tr>
+<tr><td><b>41</b></td><td>He hakaara Rokeaua ia Makita:</td><td>Rokeaua woke Makita: </td></tr>
+<tr><td><b>42</b></td><td>Ka ara koe ki te taua kokoma kai</td><td>You get up, we shall eat intestines</td></tr>
+<tr><td><b>43</b></td><td>He ara Makita:</td><td>Makita got up:</td></tr>
+<tr><td><b>44</b></td><td>He Aha mee ena?</td><td>What is that?</td></tr>
+<tr><td><b>45</b></td><td>He ki Rokeaua:</td><td>Rokeaua said:</td></tr>
+<tr><td><b>46</b></td><td>He kokoma tangata</td><td>They are man's intestines</td></tr>
+<tr><td><b>47</b></td><td>He ea, he ea Makita, he ihi i te hare atua</td><td>Makita slipped out through a hole in the back of the house</td></tr>
+<tr><td><b>48</b></td><td>He iri, he tere mai, he mataku ku mate a te poki a Kainga</td><td>He ascended, he fled because the child of Kainga had been killed </td></tr>
+<tr><td><b>49</b></td><td>He ea takoa mai Rokeaua, e tere takoa mai</td><td>Rokeaua also rushed out and shouted</td></tr>
+<tr><td><b>50</b></td><td>He tikea e Kainga e te hoa poki he rangi:</td><td>Kainga and his boy companion saw and shouted :</td></tr>
+<tr><td><b>51</b></td><td>He hoa korua i te umu hiva ia Pepe, te vaivai parangia Rano-aroi</td><td>You threw away the foreign food of Kainga The keel is in Pepe, the caulking material in Rano-aroi</td></tr>
+<tr><td><b>52</b></td><td>He too Kainga i taana poki, he hata i runga i te rango, e noho, he rangi ki toona tangata:</td><td>Kainga took his child, he laid it on a stretcher and called his people:</td></tr>
+<tr><td><b>53</b></td><td>K(a) oho mai korua ki iri tatou ki te vaivai parangia, too mai ki te tino mo te vaka too mai</td><td>Let us go up to get [material for] caulking and a keel for the boat</td></tr>
+<tr><td><b>54</b></td><td>He ki te tangata kia Kainga:</td><td>The men answered</td></tr>
+<tr><td><b>55</b></td><td>Matu, ki iri</td><td>Let us go up</td></tr>
+<tr><td><b>56</b></td><td>He iri mai ananake ko te tangata, he tuu ki Rano-aroi, he too i te vaivai parangia</td><td>All the men went up to Rano-aroi and collected the caulking material</td></tr>
+<tr><td><b>57</b></td><td>He too i te tino mo te vaka</td><td>They also took a tree stump for the keel</td></tr>
+<tr><td><b>58</b></td><td>He amoamo</td><td>They carried it on their shoulders</td></tr>
+<tr><td><b>59</b></td><td>He hoki ananake ki mua ki te hare, he tuku i te vaka i kumi te vaka, e tarai i te tino, he hakamoe te tino, he hahau te miro o te vaka</td><td>They came back to the front of the house They built a large canoe They carved the long piece of wood, they laid down the keel, and tied the boards of the boat</td></tr>
+<tr><td><b>60</b></td><td>He tuku, he pae i kumi te vaka</td><td>They built it, the large boat was finished</td></tr>
+<tr><td><b>61</b></td><td>He popo te tangata</td><td>The people got into the boat</td></tr>
+<tr><td><b>62</b></td><td>He oho mai Rokeaua ararua ko Makita e opo</td><td>Rokeaua and Makita ran away</td></tr>
+<tr><td><b>63</b></td><td>He tetere te tangata, te vie, te poki ki haho ki te motu</td><td>The men, women, and children fled to the islands</td></tr>
+<tr><td><b>64</b></td><td>Ku maa a te tangata o Tuu i te vaka kumi o Kainga</td><td>The people of Tuu had heard of the long boat of Kainga</td></tr>
+<tr><td><b>65</b></td><td>Ko tetere a Anakena, a Kura, a Hango-teo, a Vai-mata, a Maitaki-te-moa, a Ohau, a Ahu-te-peu, a Motu-tautara, Ahu-kihi-rau-mea, Ahu-moko-piki, ananake te ahu o Tuu i oti tahi ro ai te tere ki te motu</td><td>All the people of Anakena, Kura, Hangoteo, Vai-mata, Maitaki-te-moa, Ohau, Ahu-te-peu, Motu-tautara, Ahu-kihi-rau-mea, Ahu-moko-piki, and of all the ahu of Tuu district fled, to the last one, to the islands</td></tr>
+<tr><td><b>66</b></td><td>He oho te vaka o Kainga, he tuu ki te motu, he mimiro kavarikarari, he hoki, te tuu ki te Kauvae</td><td>The boat of Kainga set out, and went to the island round which it sailed, then arrived at Kauvae</td></tr>
+<tr><td><b>67</b></td><td>He rangi Kainga:</td><td>Kainga called:</td></tr>
+<tr><td><b>68</b></td><td>Ko oho mai te tangata ki nei ki ui atu au</td><td>You people come here, I want to ask you something</td></tr>
+<tr><td><b>69</b></td><td>He oho mai te tangata, he ui Kainga, he rangi:</td><td>The people came, Kainga looked at them and shouted:</td></tr>
+<tr><td><b>70</b></td><td>Ina, ina</td><td>Not here, not here</td></tr>
+<tr><td><b>71</b></td><td>He rangi hakahou Kainga:</td><td>Kainga shouted again:</td></tr>
+<tr><td><b>72</b></td><td>E hia tangata toe?</td><td>How many people are left?</td></tr>
+<tr><td><b>73</b></td><td>Erua no toe</td><td>Two remain</td></tr>
+<tr><td><b>74</b></td><td>He rangi Kainga:</td><td>Kainga said:</td></tr>
+<tr><td><b>75</b></td><td>Ako raua a ararua, ka oho, ka unga mai</td><td>Those two are the two Go and bring them</td></tr>
+<tr><td><b>76</b></td><td>He oho te tangata, he hakaunga mai mai roto mai te ana o Motu-nui</td><td>The men went and took them from the cave of Motu-nui</td></tr>
+<tr><td><b>77</b></td><td>He ui Kainga, he tikea, he rangi:</td><td>Kainga looked, recongized and said:</td></tr>
+<tr><td><b>78</b></td><td>Ka mau mai na ko raua ararua</td><td>Bring these two men over to me</td></tr>
+<tr><td><b>79</b></td><td>He oho mai a Makita a Rokeaua</td><td>Makita and Rokeaua came</td></tr>
+<tr><td><b>80</b></td><td>He too mai ki runga ki te vaka, he too Kainga mo tingai</td><td>They were taken on the boat for Kainga to kill</td></tr>
+<tr><td><b>81</b></td><td>He ki:</td><td>They said:</td></tr>
+<tr><td><b>82</b></td><td>Ina koe, e ko tingai vave ia maua ki tikea mai a Manavai-mariri, te kainga hina turu i te maika</td><td>Do not kill us, allow us to see the hole Manavai-mariri where our long floating hair became white from eating bananas</td></tr>
+<tr><td><b>83</b></td><td>He ki Kainga:</td><td>Kainga said:</td></tr>
+<tr><td><b>84</b></td><td>Ka hahati te vaka, matu</td><td>Paddle, let us go</td></tr>
+<tr><td><b>85</b></td><td>He oho te vaka, he tuu ki te Ihu</td><td>The canoe arrived at Ihu</td></tr>
+<tr><td><b>86</b></td><td>He tikea a Manavai-mariri</td><td>They saw Manavai-mariri</td></tr>
+<tr><td><b>87</b></td><td>He tangi Rokeaua:</td><td>Rokeaua cried:</td></tr>
+<tr><td><b>88</b></td><td>Ka moe mae a Manavai-mariri te kainga hina turu i te maika</td><td>Here lies Manavai-mariri the country where my long floating hair became white from eating bananas</td></tr>
+<tr><td><b>89</b></td><td>He too mai Kainga, he puapua hai paoa, he mate</td><td>Kainga acted, struck him with a club [and] he died</td></tr>
+<tr><td><b>90</b></td><td>He oho te vaka, he tomo ki Hanga-nui</td><td>The canoe went and landed at Hanga-nui</td></tr>
+<tr><td><b>91</b></td><td>He noho, he kai te tu umu, he ootu te umu</td><td>They stayed, they lighted an earth oven and heated the stones</td></tr>
+<tr><td><b>92</b></td><td>He rara i te ika ko Rokeaua</td><td>They scorched the corpse of Rokeaua</td></tr>
+<tr><td><b>93</b></td><td>He oti te rara, he hakatee te kokoma, he hoa, he uru i te umu, he too mai te taueve</td><td>After scorching, the entrails were cleaned; they put them into the oven, spread stones over them, and covered the oven with grass</td></tr>
+<tr><td><b>94</b></td><td>He tao ia Rokeaua, he ootu, he maoa, he tuhaa ki toona tangata o Tupahotu ananake i kai ai i tuhahai ki toona tangata</td><td>They cooked Rokeaua; when he was cooked Rokeaua; when he was cooked, they took him out and distributed [his meat] among his Tupahotu people and every one ate his share</td></tr>
+</table>
+</div>
+﻿<script type="text/javascript">
+            function showHide(element_id) {
+                if (document.getElementById(element_id)) { 
+                    var obj = document.getElementById(element_id); 
+                    if (obj.style.display != "block") { 
+                        obj.style.display = "block";
+                    }
+                    else obj.style.display = "none";
+                }
+                else alert("Элемент с id: " + element_id + " не найден!"); 
+            }   
+        </script>
+</body>
+</html>

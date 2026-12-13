@@ -1,0 +1,10 @@
+{
+  "experiment": "exp04_cv_grid_solver",
+  "seed": 42,
+  "n_restarts": 8,
+  "n_steps_per_restart": 25000,
+  "polish": "exact_2opt_steepest_ascent",
+  "lambda_kl": 0.8,
+  "lambda_redup": 0.08,
+  "strict_pass_gate": "holdout_SeqGain > 0.15 AND holdout_fwd > rev (+0.05) AND z_SG >= 3.0 AND z_F-R >= 2.0 AND top20_restart_consensus >= 0.30"
+}

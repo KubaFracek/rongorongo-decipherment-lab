@@ -1,0 +1,514 @@
+{
+  "total_flanked_substitution_events": 326,
+  "unique_substituted_pairs": 193,
+  "frac_exact_200_300_rule": 0.0215,
+  "frac_exact_400_500_600_rule": 0.0552,
+  "frac_explained_by_pozdniakov_core": 0.0828,
+  "top40_pairs": [
+    {
+      "pair": [
+        "002",
+        "021"
+      ],
+      "count": 13,
+      "same_pozdniakov_core": false,
+      "examples": [
+        "A/H: 007 [002|021] 060",
+        "H/P: 344 [002|021] 001",
+        "H/P: 007 [021|002] 060"
+      ]
+    },
+    {
+      "pair": [
+        "400",
+        "600"
+      ],
+      "count": 11,
+      "same_pozdniakov_core": true,
+      "examples": [
+        "G/K: 700 [600|400] 004",
+        "G/K: 700 [600|400] 059",
+        "H/P: 116 [400|600] 116"
+      ]
+    },
+    {
+      "pair": [
+        "050",
+        "132"
+      ],
+      "count": 7,
+      "same_pozdniakov_core": false,
+      "examples": [
+        "H/Q: 200 [050|132] 001",
+        "H/Q: 200 [050|132] 001",
+        "H/Q: 240 [050|132] 022"
+      ]
+    },
+    {
+      "pair": [
+        "093",
+        "095"
+      ],
+      "count": 6,
+      "same_pozdniakov_core": false,
+      "examples": [
+        "A/H: 003 [095|093] 003",
+        "A/Q: 003 [095|093] 003",
+        "H/P: 003 [093|095] 003"
+      ]
+    },
+    {
+      "pair": [
+        "056",
+        "084"
+      ],
+      "count": 6,
+      "same_pozdniakov_core": false,
+      "examples": [
+        "H/P: 003 [084|056] 004",
+        "H/P: 020 [084|056] 003",
+        "H/P: 451 [084|056] 034"
+      ]
+    },
+    {
+      "pair": [
+        "254",
+        "256"
+      ],
+      "count": 6,
+      "same_pozdniakov_core": false,
+      "examples": [
+        "H/P: 048 [254|256] 755",
+        "H/P: 074 [256|254] 004",
+        "H/P: 290 [254|256] 046"
+      ]
+    },
+    {
+      "pair": [
+        "045",
+        "046"
+      ],
+      "count": 6,
+      "same_pozdniakov_core": false,
+      "examples": [
+        "H/P: 004 [046|045] 004",
+        "H/P: 052 [046|045] 004",
+        "H/P: 004 [046|045] 711"
+      ]
+    },
+    {
+      "pair": [
+        "254",
+        "741"
+      ],
+      "count": 4,
+      "same_pozdniakov_core": false,
+      "examples": [
+        "A/H: 003 [741|254] 003",
+        "A/H: 003 [741|254] 003",
+        "A/Q: 003 [741|254] 003"
+      ]
+    },
+    {
+      "pair": [
+        "093",
+        "445"
+      ],
+      "count": 4,
+      "same_pozdniakov_core": false,
+      "examples": [
+        "A/H: 003 [445|093] 003",
+        "A/H: 003 [445|093] 003",
+        "A/Q: 003 [445|093] 003"
+      ]
+    },
+    {
+      "pair": [
+        "048",
+        "049"
+      ],
+      "count": 4,
+      "same_pozdniakov_core": false,
+      "examples": [
+        "B/E: 008 [049|048] 007",
+        "H/P: 344 [048|049] 062",
+        "H/P: 200 [048|049] 010"
+      ]
+    },
+    {
+      "pair": [
+        "072",
+        "117"
+      ],
+      "count": 4,
+      "same_pozdniakov_core": false,
+      "examples": [
+        "H/P: 205 [072|117] 450",
+        "H/P: 381 [072|117] 450",
+        "P/Q: 205 [117|072] 450"
+      ]
+    },
+    {
+      "pair": [
+        "010",
+        "062"
+      ],
+      "count": 4,
+      "same_pozdniakov_core": false,
+      "examples": [
+        "H/P: 005 [062|010] 144",
+        "H/P: 005 [062|010] 200",
+        "H/Q: 002 [062|010] 144"
+      ]
+    },
+    {
+      "pair": [
+        "001",
+        "011"
+      ],
+      "count": 4,
+      "same_pozdniakov_core": false,
+      "examples": [
+        "H/P: 700 [011|001] 078",
+        "H/P: 019 [011|001] 010",
+        "H/Q: 011 [011|001] 095"
+      ]
+    },
+    {
+      "pair": [
+        "280",
+        "290"
+      ],
+      "count": 4,
+      "same_pozdniakov_core": false,
+      "examples": [
+        "H/P: 600 [280|290] 600",
+        "H/P: 027 [280|290] 081",
+        "H/Q: 027 [280|290] 081"
+      ]
+    },
+    {
+      "pair": [
+        "008",
+        "081"
+      ],
+      "count": 4,
+      "same_pozdniakov_core": false,
+      "examples": [
+        "H/P: 010 [008|081] 022",
+        "H/Q: 200 [081|008] 200",
+        "P/Q: 200 [081|008] 200"
+      ]
+    },
+    {
+      "pair": [
+        "700",
+        "710"
+      ],
+      "count": 4,
+      "same_pozdniakov_core": false,
+      "examples": [
+        "H/P: 046 [700|710] 005",
+        "H/Q: 011 [700|710] 003",
+        "H/Q: 034 [700|710] 204"
+      ]
+    },
+    {
+      "pair": [
+        "600",
+        "605"
+      ],
+      "count": 3,
+      "same_pozdniakov_core": false,
+      "examples": [
+        "A/Q: 003 [605|600] 003",
+        "H/P: 780 [605|600] 032",
+        "H/Q: 430 [605|600] 004"
+      ]
+    },
+    {
+      "pair": [
+        "431",
+        "631"
+      ],
+      "count": 3,
+      "same_pozdniakov_core": true,
+      "examples": [
+        "H/P: 001 [631|431] 065",
+        "H/P: 002 [631|431] 099",
+        "P/Q: 002 [431|631] 099"
+      ]
+    },
+    {
+      "pair": [
+        "006",
+        "061"
+      ],
+      "count": 3,
+      "same_pozdniakov_core": false,
+      "examples": [
+        "H/P: 004 [006|061] 003",
+        "H/P: 061 [061|006] 050",
+        "P/Q: 004 [061|006] 003"
+      ]
+    },
+    {
+      "pair": [
+        "600",
+        "606"
+      ],
+      "count": 3,
+      "same_pozdniakov_core": false,
+      "examples": [
+        "H/P: 003 [600|606] 003",
+        "H/P: 446 [600|606] 034",
+        "P/Q: 003 [606|600] 003"
+      ]
+    },
+    {
+      "pair": [
+        "244",
+        "246"
+      ],
+      "count": 3,
+      "same_pozdniakov_core": false,
+      "examples": [
+        "H/P: 020 [246|244] 050",
+        "H/P: 001 [244|246] 004",
+        "P/Q: 020 [244|246] 050"
+      ]
+    },
+    {
+      "pair": [
+        "710",
+        "711"
+      ],
+      "count": 3,
+      "same_pozdniakov_core": false,
+      "examples": [
+        "H/P: 050 [711|710] 606",
+        "H/Q: 600 [711|710] 020",
+        "P/Q: 050 [710|711] 606"
+      ]
+    },
+    {
+      "pair": [
+        "034",
+        "045"
+      ],
+      "count": 3,
+      "same_pozdniakov_core": false,
+      "examples": [
+        "H/P: 600 [034|045] 256",
+        "H/P: 069 [034|045] 027",
+        "P/Q: 069 [045|034] 027"
+      ]
+    },
+    {
+      "pair": [
+        "200",
+        "205"
+      ],
+      "count": 3,
+      "same_pozdniakov_core": false,
+      "examples": [
+        "H/P: 062 [205|200] 700",
+        "H/Q: 254 [205|200] 020",
+        "H/Q: 062 [205|200] 700"
+      ]
+    },
+    {
+      "pair": [
+        "010",
+        "074"
+      ],
+      "count": 3,
+      "same_pozdniakov_core": false,
+      "examples": [
+        "H/Q: 001 [010|074] 001",
+        "H/Q: 001 [010|074] 007",
+        "P/Q: 050 [010|074] 008"
+      ]
+    },
+    {
+      "pair": [
+        "086",
+        "093"
+      ],
+      "count": 2,
+      "same_pozdniakov_core": false,
+      "examples": [
+        "A/H: 003 [093|086] 003",
+        "A/Q: 003 [093|086] 003"
+      ]
+    },
+    {
+      "pair": [
+        "060",
+        "254"
+      ],
+      "count": 2,
+      "same_pozdniakov_core": false,
+      "examples": [
+        "A/H: 003 [254|060] 003",
+        "A/Q: 003 [254|060] 003"
+      ]
+    },
+    {
+      "pair": [
+        "040",
+        "050"
+      ],
+      "count": 2,
+      "same_pozdniakov_core": false,
+      "examples": [
+        "A/H: 003 [040|050] 003",
+        "A/Q: 003 [040|050] 003"
+      ]
+    },
+    {
+      "pair": [
+        "027",
+        "681"
+      ],
+      "count": 2,
+      "same_pozdniakov_core": false,
+      "examples": [
+        "A/H: 003 [681|027] 003",
+        "A/Q: 003 [681|027] 003"
+      ]
+    },
+    {
+      "pair": [
+        "060",
+        "095"
+      ],
+      "count": 2,
+      "same_pozdniakov_core": false,
+      "examples": [
+        "A/H: 003 [095|060] 003",
+        "A/Q: 003 [095|060] 003"
+      ]
+    },
+    {
+      "pair": [
+        "008",
+        "551"
+      ],
+      "count": 2,
+      "same_pozdniakov_core": false,
+      "examples": [
+        "A/H: 052 [008|551] 003",
+        "A/Q: 052 [008|551] 003"
+      ]
+    },
+    {
+      "pair": [
+        "380",
+        "520"
+      ],
+      "count": 2,
+      "same_pozdniakov_core": false,
+      "examples": [
+        "B/E: 048 [380|520] 044",
+        "B/E: 007 [520|380] 044"
+      ]
+    },
+    {
+      "pair": [
+        "405",
+        "605"
+      ],
+      "count": 2,
+      "same_pozdniakov_core": true,
+      "examples": [
+        "G/K: 004 [605|405] 004",
+        "H/P: 280 [605|405] 009"
+      ]
+    },
+    {
+      "pair": [
+        "090",
+        "091"
+      ],
+      "count": 2,
+      "same_pozdniakov_core": false,
+      "examples": [
+        "G/K: 003 [091|090] 773",
+        "H/Q: 591 [091|090] 455"
+      ]
+    },
+    {
+      "pair": [
+        "001",
+        "025"
+      ],
+      "count": 2,
+      "same_pozdniakov_core": false,
+      "examples": [
+        "H/P: 280 [001|025] 065",
+        "H/P: 065 [025|001] 594"
+      ]
+    },
+    {
+      "pair": [
+        "001",
+        "004"
+      ],
+      "count": 2,
+      "same_pozdniakov_core": false,
+      "examples": [
+        "H/P: 123 [004|001] 005",
+        "P/Q: 045 [004|001] 052"
+      ]
+    },
+    {
+      "pair": [
+        "430",
+        "431"
+      ],
+      "count": 2,
+      "same_pozdniakov_core": false,
+      "examples": [
+        "H/P: 002 [430|431] 065",
+        "P/Q: 002 [431|430] 030"
+      ]
+    },
+    {
+      "pair": [
+        "670",
+        "671"
+      ],
+      "count": 2,
+      "same_pozdniakov_core": false,
+      "examples": [
+        "H/P: 700 [671|670] 020",
+        "P/Q: 700 [670|671] 020"
+      ]
+    },
+    {
+      "pair": [
+        "220",
+        "226"
+      ],
+      "count": 2,
+      "same_pozdniakov_core": false,
+      "examples": [
+        "H/P: 060 [220|226] 005",
+        "P/Q: 060 [226|220] 005"
+      ]
+    },
+    {
+      "pair": [
+        "201",
+        "202"
+      ],
+      "count": 2,
+      "same_pozdniakov_core": false,
+      "examples": [
+        "H/P: 064 [201|202] 003",
+        "H/Q: 064 [201|202] 003"
+      ]
+    }
+  ]
+}

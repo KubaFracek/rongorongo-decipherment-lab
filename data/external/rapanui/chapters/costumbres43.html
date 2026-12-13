@@ -1,0 +1,158 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" 
+  "http://www.w3.org/TR/html4/strict.dtd"><html>
+<head>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon"/>
+<meta http-equiv="Content-Type" content="text/html; charset='utf-8'" >
+<title>
+Rapa Nui Corpus
+</title>
+<script src="http://code.jquery.com/jquery-latest.js"></script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-30089955-2', 'auto');
+  ga('send', 'pageview');
+</script>
+<style type="text/css">
+.row {cursor:pointer}
+h1 {font-family: Courier New, monospace}
+h3 {font-size:20px; font-family: Georgia, serif}
+h4 {font-family: Georgia, serif}
+p {font-family: Georgia, serif}
+A:link {color: black} 
+A:visited  {text-decoration: none;
+ color: black}
+A:active  {text-decoration: none;
+ color: black}
+A:hover  {text-decoration: none;
+ color: black;
+ cursor:pointer}
+.text{
+border: 2px solid #d2dfed;}
+.text td{
+border: 2px solid #d2dfed;
+}
+table{
+border-collapse: collapse;
+width:100%}
+td{
+padding: 8px;
+text-align: justify;
+font-family: Georgia, serif}
+.block1{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+position: fixed;
+width: 90%;
+height: 10%;
+top:0;
+left:11%;}
+.block2{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+padding-top: 2%;
+position: fixed;
+height:100%;
+width:8%;
+top:0;
+left:0;
+}
+.block3{
+background: white;
+border: solid 1px white;
+position:absolute;
+top:11%;
+height:88%;
+overflow: auto;
+width:89%;
+left:9%;}
+.reference{
+color: #2e8b57;}
+abbr{
+color:red;
+font-weight:bold;}
+.border {
+border: 2px solid;
+}
+}
+</style>
+</head>
+<body>
+<div class='block1'><h1 align="center">Rapa Nui Corpus</h1></div>
+<div class='block2' style="float:left; padding-left: 10px">
+<img src='logo.png' height=50>
+<h3><a href='http://rapanui.polycorpora.org'>Home</a></h3>
+<h3><a href='text'>Texts</a></h3>
+<h3><a href='search1'>Search</a></h3>
+</div><div class='block3' style="padding-left: 10px; padding-right: 10px">
+<p><b><a href='englert2'>List of texts</a> <a href='costumbres43or'>Original</a></b>
+<h3 align='center'>43. He êi. <i>El canto de insulto.</i></h3>
+<h4 align='center'>Referido por <a href='autores#JuanTepano'>Juan Tepano</a></h4>
+<h4 align='center'>Sebastian Englert 1939 He huru Rapanui, costumbres de la Isla de Pascua // Revista chilena de Historia y Geografía, №87, p. 221-223</h4>
+<table class="text" align='justify'>
+<tr><td><b>1</b></td><td>Te me’e he êi he tai rakerake mo hakeme’eme’e, mo hakariri, mo hakae’ete o te manava</td><td>El êi es un cantar malo con el fin de burlarse de alguien, causarle enojo y herir sus sentimientos</td></tr>
+<tr><td><b>2</b></td><td>Erna taŋata he-tatake, he-tu’u ki te vanaŋa rakerake, he kâkai te taû’a</td><td>Dos hombres tienen una controversia, llegan a palabras ofensivas y riñen con palabras</td></tr>
+<tr><td><b>3</b></td><td>He-rakerake-atu te manava o te rua kope, he-raŋi-mai i te vanaŋa rakerake;</td><td>Se irrita el otro <abbr title="Contra el primero que ha provocado la riña">(1)</abbr> y grita palabras muy malas;</td></tr>
+<tr><td><b>4</b></td><td>he-ké te ure</td><td>se acabó la amistad (entre ellos) <abbr title="La traducción de esta frase oscura en su verdadero significado es tal vez ésta: “Se alteran (he-ké) las relaciones (te ure)”">(2)</abbr></td></tr>
+<tr><td><b>5</b></td><td>Ku-Kava-á te manava, he-raŋi-mai:</td><td>Está agriado el corazón del uno y él grita:</td></tr>
+<tr><td><b>6</b></td><td>“Ku-mao-á, he-êi au i te êi mo ou”</td><td>“Bueno, yo voy a cantar un éi para ti”</td></tr>
+<tr><td><b>7</b></td><td>He-hakahoki-mai te rua kope:</td><td>Le replica el otro:</td></tr>
+<tr><td><b>8</b></td><td>“Kumao-á, êi-ró-atu hoki au moou, ana ra’e-mai koe ki au”</td><td>“¡Muy bien, yo también voy a cantar un êi para ti, si tú lo cantas primero a mí!”</td></tr>
+<tr><td><b>9</b></td><td>He-oho te taŋata aana te êi, he-ká i te umu, he-ta’o i te kumara, i te moa</td><td>El hombre que hace el êi va,, enciende el umu y cuece camotes y pollos</td></tr>
+<tr><td><b>10</b></td><td>Ki ootu te umu, he-maoa, he-ma’u ki te taŋata i-haŋa e-îa, hehakauru kiroto ki te hare, he-kî:</td><td>Cuando está cocido el umu, lo destapa y lo lleva al hombre que el necesita <abbr title="Lit. traducido: que él ha querido sc. elegir para dirigir la función del êi">(3)</abbr>; deja el umu dentro de la casa y le dice (a ese hombre):</td></tr>
+<tr><td><b>11</b></td><td>“Kitaaku êi ako koe!”</td><td>“¡Por mi êi que tú has de cantar!”</td></tr>
+<tr><td><b>12</b></td><td>He-oho te taŋata ia’îa te parehaoŋa, he-to’o-mai i te vî’e, i te taŋata, mo katikati i te êi, he-avai i te umu</td><td>Este hombre que ha recibido el umu parehaoŋa, busca mujeres y hombres para ensayar el éi y les entrega el umu</td></tr>
+<tr><td><b>13</b></td><td>He-tu’u-mai te taŋata, te vî’e, he-popo-mai kiroto ki te haré, he kati-kati</td><td>Los hombres y las mujeres llegan, entran en la casa y ensayan el êi</td></tr>
+<tr><td><b>14</b></td><td>Kioti te katikati, he-oho te êi, he-topa</td><td>Después de ensayarlo, va a ser ejecutado el êi</td></tr>
+<tr><td><b>15</b></td><td>Eatahi paiŋa etahi kauŋa o te ihi, etahi kauŋa o te pere;</td><td>Por un lado hay una fila de mujeres, las ihi, y una de hombres, los pere;</td></tr>
+<tr><td><b>16</b></td><td>i te tahi paiŋa peirá</td><td>por el otro lado también</td></tr>
+<tr><td><b>17</b></td><td>He ihó mo mu‘a;</td><td>Las ihi están adelante,</td></tr>
+<tr><td><b>18</b></td><td>he pere mo tu’a</td><td>los pere atrás</td></tr>
+<tr><td><b>19</b></td><td>He hatu mo mu’a o te ihi, te moko miro, te moai miro i te rima</td><td>El hatu (director) está delante de las ihi con lagartijas de palo y figuras (humanas) de palo en las manos</td></tr>
+<tr><td><b>20</b></td><td>He va’e mo tu’a o te ihi</td><td>El va’e <abbr title="va’e = pié, sc. el hombre que actúa de tambor, tamboreando con los pies">(4)</abbr> (tambor) está tras de las ihi</td></tr>
+<tr><td><b>21</b></td><td>He-keri te rua mo te va’e</td><td>Se excava un foso para el va’e</td></tr>
+<tr><td><b>22</b></td><td>Kioti te keri i te rua, hehakapú, etahi pú ira-ro i te rua, mo hahao o te haha kiraro</td><td>Después se hace un hoyo, en el fondo del foso y se pone una calabaza adentro</td></tr>
+<tr><td><b>23</b></td><td>He-to’o i te keho, he-hakatopa kiraro ki te pú kiruŋa ki te kaha, mo hakahetu hai va’e</td><td>Toman una piedra pizarra y la colocan abajo sobre el hoyo, encima de la calabaza, para que se pueda sonar con los pies</td></tr>
+<tr><td><b>24</b></td><td>Ku-tá-á te hakari o te ihi, o te pere o te hatu, o te va’e hai ŋarahu, hai ki’ea, hai pua, hai vaivai paraŋía; ké te taŋata mo tá hai ŋarahu, hai marikuru hoki, mo haka tutuhi o te hakari</td><td>El cuerpo de las ihi de los pere, del hatu y del va’e está pintado con tizne, con ki’ea, con púa y con greda de color ceniza <abbr title="Greda que hay en el Volcán Aroi">(1)</abbr>; otros <abbr title="Quiere decir: algunos de ellos están pintados con tizne, ki’ea, púa etc., otros con greda blanca y tizne">(2)</abbr> están pintados con tizne y con greda blanca en forma de listas (negras y blancas) por el cuerpo</td></tr>
+<tr><td><b>25</b></td><td>Te hare mo ako o te êi hare koro</td><td>La casa para cantar el êi es la “casa koro” <abbr title="“Hare Koro” (=casa de fiesta, casa koro) es el nombre de casas que hacían antiguamente, no para habitarlas, sino con el único fin de celebrar fiestas de baile y cantos en ellas.">(3)</abbr></td></tr>
+<tr><td><b>26</b></td><td>He-ako-mai te êi ra’e etahi paiŋa</td><td>Un grupo canta el primer êi</td></tr>
+<tr><td><b>27</b></td><td>Kioti te ako, he-ako-hakaou-mai te rua paiŋa;</td><td>Después canta también el otro grupo;</td></tr>
+<tr><td><b>28</b></td><td>he-topa taana tai, he-pu’a-mai i te tai o te êi ra’e</td><td>este canto va como antistrofa del primer êi</td></tr>
+<tr><td><b>29</b></td><td>E-ako-nó-mai te êi ka- otea-ró, he-marere, he-oho ki te hare</td><td>Así siguen cantando hasta el amanecer; entonces se desparraman y van a su casa</td></tr>
+<tr><td><b>30</b></td><td>I te porua raá ka-hoki-hakaou-mai i te ahiahi, ka-ako-hakaou ararua êi</td><td>El segundo día vuelven otra vez en la tarde y cantan ambos grupos nuevamente el êi</td></tr>
+</table>
+<p>(1) Contra el primero que ha provocado la riña.</p>
+<p>(2) La traducción de esta frase oscura en su verdadero significado es tal vez ésta: “Se alteran (he-ké) las relaciones (te ure)”.</p>
+<p>(3) Lit. traducido: que él ha querido sc. elegir para dirigir la función del êi.</p>
+<p>(4) va’e = pié, sc. el hombre que actúa de tambor, tamboreando con los pies.</p>
+<p>(1) Greda que hay en el Volcán Aroi.</p>
+<p>(2) Quiere decir: algunos de ellos están pintados con tizne, ki’ea, púa etc., otros con greda blanca y tizne.</p>
+<p>(3) “Hare Koro” (=casa de fiesta, casa koro) es el nombre de casas que hacían antiguamente, no para habitarlas, sino con el único fin de celebrar fiestas de baile y cantos en ellas.</p>
+</div>
+﻿<script type="text/javascript">
+            function showHide(element_id) {
+                if (document.getElementById(element_id)) { 
+                    var obj = document.getElementById(element_id); 
+                    if (obj.style.display != "block") { 
+                        obj.style.display = "block";
+                    }
+                    else obj.style.display = "none";
+                }
+                else alert("Элемент с id: " + element_id + " не найден!"); 
+            }   
+        </script>
+</body>
+</html>

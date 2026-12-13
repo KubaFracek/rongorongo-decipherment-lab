@@ -1,0 +1,156 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" 
+  "http://www.w3.org/TR/html4/strict.dtd"><html>
+<head>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon"/>
+<meta http-equiv="Content-Type" content="text/html; charset='utf-8'" >
+<title>
+Rapa Nui Corpus
+</title>
+<script src="http://code.jquery.com/jquery-latest.js"></script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-30089955-2', 'auto');
+  ga('send', 'pageview');
+</script>
+<style type="text/css">
+.row {cursor:pointer}
+h1 {font-family: Courier New, monospace}
+h3 {font-size:20px; font-family: Georgia, serif}
+h4 {font-family: Georgia, serif}
+p {font-family: Georgia, serif}
+A:link {color: black} 
+A:visited  {text-decoration: none;
+ color: black}
+A:active  {text-decoration: none;
+ color: black}
+A:hover  {text-decoration: none;
+ color: black;
+ cursor:pointer}
+.text{
+border: 2px solid #d2dfed;}
+.text td{
+border: 2px solid #d2dfed;
+}
+table{
+border-collapse: collapse;
+width:100%}
+td{
+padding: 8px;
+text-align: justify;
+font-family: Georgia, serif}
+.block1{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+position: fixed;
+width: 90%;
+height: 10%;
+top:0;
+left:11%;}
+.block2{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+padding-top: 2%;
+position: fixed;
+height:100%;
+width:8%;
+top:0;
+left:0;
+}
+.block3{
+background: white;
+border: solid 1px white;
+position:absolute;
+top:11%;
+height:88%;
+overflow: auto;
+width:89%;
+left:9%;}
+.reference{
+color: #2e8b57;}
+abbr{
+color:red;
+font-weight:bold;}
+.border {
+border: 2px solid;
+}
+}
+</style>
+</head>
+<body>
+<div class='block1'><h1 align="center">Rapa Nui Corpus</h1></div>
+<div class='block2' style="float:left; padding-left: 10px">
+<img src='logo.png' height=50>
+<h3><a href='http://rapanui.polycorpora.org'>Home</a></h3>
+<h3><a href='text'>Texts</a></h3>
+<h3><a href='search1'>Search</a></h3>
+</div><div class='block3' style="padding-left: 10px; padding-right: 10px">
+<p><b><a href='englert2'>List of texts</a> <a href='costumbres24or'>Original</a></b>
+<h3 align='center'>24. He momoe-haŋa. <i>El casamiento.</i></h3>
+<h4 align='center'>Referido por <a href='autores#MateoVeriveri'>Mateo Veriveri</a></h4>
+<h4 align='center'>Sebastian Englert 1939 He huru Rapanui, costumbres de la Isla de Pascua // Revista chilena de Historia y Geografía, №86, p. 211-212</h4>
+<table class="text" align='justify'>
+<tr><td><b>1</b></td><td>I te nohoŋa tûai-era-á te poki ina ekó kimi i te vî’e e-îa-á;</td><td>En los tiempos antiguos el hijo no podía buscarse él mismo una mujer;</td></tr>
+<tr><td><b>2</b></td><td>mo te matu’a e-kimi te vî’e mo te poki</td><td>el padre tenía que buscar una mujer para su hijo</td></tr>
+<tr><td><b>3</b></td><td>I te rikiriki-haŋa-á ana oho te matu’a, ana kimi-mai hai poki tama-hahine mo taana poki tamaaroa</td><td>En la infancia <abbr title="del hijo">(1)</abbr>, el padre iba a buscar una niña <abbr title="como futura esposa">(2)</abbr> para su hijo</td></tr>
+<tr><td><b>4</b></td><td>He-to’o-mai te matu’a o te poki tamaaroa i te poki tamahahine kiroto ki toona hare, he-tahu i te umu mo toona hunoŋa</td><td>El padre del hijo acogía a la niña en su casa <abbr title="para que viviera ahí hasta el casamiento, como si fuera su propia hija">(3)</abbr> y mantenía siempre el curanto para su nuera</td></tr>
+<tr><td><b>5</b></td><td>Ki nuinui, ai ka-moe ki taana poki tamaaroa</td><td>Cuando eran grandes, entonces casaba a su hijo (con la nuera)</td></tr>
+<tr><td><b>6</b></td><td>Ki moe taana poki tamaaroa ki te poki tamahahine, he-hatu te matu’a ki taana poki:</td><td>Al casar a su hijo con la niña, el padre aconsejaba a su hijo:</td></tr>
+<tr><td><b>7</b></td><td>“Ina ekó tiaŋi te hunoŋa o uri te mata;</td><td>“No maltrates a la nuera, que no tenga amoratados los ojos <abbr title="Por golpes dados">(4)</abbr></td></tr>
+<tr><td><b>8</b></td><td>e-tiŋa’i-poki-nó!”</td><td>con hijos no más puedes maltratarla <abbr title="Hazla sufrir solamente procurando que dé a lus numerosos hijos">(5)</abbr></td></tr>
+<tr><td><b>9</b></td><td>Ana ta’e haŋa te poki tamaaroa mo moe, he-tohi e te motu’a ki taana poki tamaaroa, he-tohu penei:</td><td>Si el hijo no quería casarse <abbr title="Con la niña que había escogido para él el padre">(6)</abbr>, maldecía el padre a su hijo, lo maldecía de esta manera:</td></tr>
+<tr><td><b>10</b></td><td>“Me’e kikîno ho koe!”</td><td>“¡Maldito seas tú!”</td></tr>
+<tr><td><b>11</b></td><td>He- tohu ki toona hunoŋa tamahahine:</td><td>El bendicía a su nuera <abbr title="A la niña que había escogido como nuera y esposa de su hijo">(7)</abbr> diciéndole:</td></tr>
+<tr><td><b>12</b></td><td>“Ekó raváa koe e-hunoŋa-ê, e-tetea-ró to’u mahiŋo!”</td><td>“¡No tengas mala suerte, oh nuera; que sea numerosa tu familia!”</td></tr>
+<tr><td><b>13</b></td><td>E-ro’ou-nó te huŋavai ki toona hunoŋa</td><td>Siempre cuidaba todavía el suegro a su nuera <abbr title="Dejándola durante un mes todavía en su casa">(8)</abbr></td></tr>
+<tr><td><b>14</b></td><td>Ki tu’u ki tahi marama he-puhi te umu e toona huŋavai</td><td>Al llegar otro mes, encendía el suegro un curanto</td></tr>
+<tr><td><b>15</b></td><td>He-ta’o te moa, te uhi;</td><td>Cocía pollos y yamas</td></tr>
+<tr><td><b>16</b></td><td>he-uŋa te roŋo ki te matu’a o te ûka;</td><td>y mandaba el aviso al padre de la niña;</td></tr>
+<tr><td><b>17</b></td><td>he-oho-mai te matu’a ki te umu kai o toona muko o te haka-hoki-haŋa i taana vovo</td><td>venía el padre a comer el curanto que hacía el padre del hijo por la despedida <abbr title="Hakahoki = devolver. Lit. traducido: por devolverse su niña.">(1)</abbr> de la niña</td></tr>
+<tr><td><b>18</b></td><td>Ki tu’u-mai toona matu’a, he-tari te kai, kai hakahoki i taana vovo ki te rima o toona matu’a</td><td>Al llegar el padre de la niña, le llevaban la comida, comida por devolver a la niña a las manos de su padre</td></tr>
+<tr><td><b>19</b></td><td>Kioti te umu te tari, he-taŋi te huŋavai mo toona hunoŋa;</td><td>Después de llevar el curanto, <abbr title="Para entregárselo al padre de la niña; quiere decir: después de entregarle la comida preparada en el curanto">(2)</abbr> lloraba el suegro por su nuera</td></tr>
+<tr><td><b>20</b></td><td>he-taŋi-mai te hunoŋa mo toona huŋavai</td><td>y lloraba la nuera por su suegro</td></tr>
+<tr><td><b>21</b></td><td>Kioti te taŋi, he-aroha ki toona huŋavai</td><td>Despuésde llorar, la nuera se despedía de su suegro</td></tr>
+<tr><td><b>22</b></td><td>Kioti te aroha, he-oho ararua ko toona matu’a ki te hare</td><td>Después de despedirse, se iban los dos, ella con su padre, a la casa</td></tr>
+<tr><td><b>23</b></td><td>Ina he matu’a o te poki tamaaroa ekó ro’ou-hakaou, pehé nohoŋa era-á, e-noho-era ararua ko toona hunoŋa</td><td>El padre del joven ya no cuidaba de él, como lo hacía, cuando los dos estaban juntos, él (el joven) y su nuera</td></tr>
+<tr><td><b>24</b></td><td>Te poki tamaaroa ina ekó rava’a te ta’u, ana mate-rá</td><td>El hijo no alcanzaba a vivir un año más; tenía que morirse pronto</td></tr>
+<tr><td><b>25</b></td><td>Me’e tohu o toona matu’a, ina ekó ora</td><td>Es por la maldición de su padre, que no poqía vivir</td></tr>
+</table>
+<p>(1) del hijo.</p>
+<p>(2) como futura esposa.</p>
+<p>(3) para que viviera ahí hasta el casamiento, como si fuera su propia hija.</p>
+<p>(4) Por golpes dados.</p>
+<p>(5) Hazla sufrir solamente procurando que dé a lus numerosos hijos.</p>
+<p>(6) Con la niña que había escogido para él el padre.</p>
+<p>(7) A la niña que había escogido como nuera y esposa de su hijo.</p>
+<p>(8) Dejándola durante un mes todavía en su casa.</p>
+<p>(1) Hakahoki = devolver. Lit. traducido: por devolverse su niña.</p>
+<p>(2) Para entregárselo al padre de la niña; quiere decir: después de entregarle la comida preparada en el curanto.</p>
+</div>
+﻿<script type="text/javascript">
+            function showHide(element_id) {
+                if (document.getElementById(element_id)) { 
+                    var obj = document.getElementById(element_id); 
+                    if (obj.style.display != "block") { 
+                        obj.style.display = "block";
+                    }
+                    else obj.style.display = "none";
+                }
+                else alert("Элемент с id: " + element_id + " не найден!"); 
+            }   
+        </script>
+</body>
+</html>

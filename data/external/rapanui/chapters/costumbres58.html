@@ -1,0 +1,183 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" 
+  "http://www.w3.org/TR/html4/strict.dtd"><html>
+<head>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon"/>
+<meta http-equiv="Content-Type" content="text/html; charset='utf-8'" >
+<title>
+Rapa Nui Corpus
+</title>
+<script src="http://code.jquery.com/jquery-latest.js"></script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-30089955-2', 'auto');
+  ga('send', 'pageview');
+</script>
+<style type="text/css">
+.row {cursor:pointer}
+h1 {font-family: Courier New, monospace}
+h3 {font-size:20px; font-family: Georgia, serif}
+h4 {font-family: Georgia, serif}
+p {font-family: Georgia, serif}
+A:link {color: black} 
+A:visited  {text-decoration: none;
+ color: black}
+A:active  {text-decoration: none;
+ color: black}
+A:hover  {text-decoration: none;
+ color: black;
+ cursor:pointer}
+.text{
+border: 2px solid #d2dfed;}
+.text td{
+border: 2px solid #d2dfed;
+}
+table{
+border-collapse: collapse;
+width:100%}
+td{
+padding: 8px;
+text-align: justify;
+font-family: Georgia, serif}
+.block1{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+position: fixed;
+width: 90%;
+height: 10%;
+top:0;
+left:11%;}
+.block2{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+padding-top: 2%;
+position: fixed;
+height:100%;
+width:8%;
+top:0;
+left:0;
+}
+.block3{
+background: white;
+border: solid 1px white;
+position:absolute;
+top:11%;
+height:88%;
+overflow: auto;
+width:89%;
+left:9%;}
+.reference{
+color: #2e8b57;}
+abbr{
+color:red;
+font-weight:bold;}
+.border {
+border: 2px solid;
+}
+}
+</style>
+</head>
+<body>
+<div class='block1'><h1 align="center">Rapa Nui Corpus</h1></div>
+<div class='block2' style="float:left; padding-left: 10px">
+<img src='logo.png' height=50>
+<h3><a href='http://rapanui.polycorpora.org'>Home</a></h3>
+<h3><a href='text'>Texts</a></h3>
+<h3><a href='search1'>Search</a></h3>
+</div><div class='block3' style="padding-left: 10px; padding-right: 10px">
+<p><b><a href='englert2'>List of texts</a> <a href='costumbres58or'>Original</a></b>
+<h3 align='center'>58. He umu pâpaku. <i>El curanto fúnebre. <abbr title="En esta relación se describen las costumbres actuales con motivo de la inhumación de un difunto, costumbres mezcladas aún con antiguas supersticiones">(1)</abbr></i></h3>
+<h4 align='center'>Referido por <a href='autores#MateoVeriveri'>Mateo Veriveri</a></h4>
+<h4 align='center'>Sebastian Englert 1939 He huru Rapanui, costumbres de la Isla de Pascua // Revista chilena de Historia y Geografía, №87, p. 241-245</h4>
+<table class="text" align='justify'>
+<tr><td><b>1</b></td><td>Ana mate te pâpaku, he-to’o-mai te taŋata hoa pâpaku, he-hakauru i te kahu;</td><td>Cuando muere un hombre gravemente enfermo, el dueño del difunto toma la mortaja y se la pone;</td></tr>
+<tr><td><b>2</b></td><td>he ra’e ana hakauru ki te mateŋa</td><td>se la pone antes ya, para la muerte</td></tr>
+<tr><td><b>3</b></td><td>Ki mate, he-pure te taŋata hoa pâpaku</td><td>Cuando ha muerto, el dueño del difunto hace oraciones</td></tr>
+<tr><td><b>4</b></td><td>Kioti te pure, he-tuta i te hakapura ki te puoko o te pâpaku</td><td>En seguida enciende velas por el lado de la cabeza del finado</td></tr>
+<tr><td><b>5</b></td><td>Etahi taŋata mo ara, mo tiaki i te pâpaku i te pó, etahi raá, etahi pó</td><td>Un hombre tiene que quedar despierto y velar al finado en la noche, un día y una noche</td></tr>
+<tr><td><b>6</b></td><td>Ki a tu’u ki te hora mate, ana ma’u-mai ki nu’a ki te hare pure</td><td>Cuando ha llegado la hora de la muerte, llevan al finado frente a la iglesia</td></tr>
+<tr><td><b>7</b></td><td>He ra’e ana haaki ki A’Pakarati, ai ka-ma’u-mai i te pâpaku kihaho o te hare pure</td><td>Primero avisan a Pakarati <abbr title="Timoteo Pakarati, es nativo, hombre casado y de intachable conducta. Por autorización del Obispo Castrense, es cuidador de la iglesia y atiende, cuando no hay sacerdote en la Isla,, las necesidades religiosas de los nativos, rezando todos los días con ellos, poniendo el agua bautismal a los infantes y asistiendo a la celebración de los matrimonios">(2)</abbr>, entonces llevan el cadáver hasta delante la puerta de la iglesia</td></tr>
+<tr><td><b>8</b></td><td>Ki tu’u-mai ki nu’a ki te haré puré, he-ea A’Pakarati mai roto i te hare pure, he-ea, he-pure i te pure o te pâpaku, kioti te pure ihaho i te hare pure, he-tupa i te pâpaku kiroto ki te hare pure</td><td>Llegando ellos frente a la iglesia, sale Pakarati desde el interior de la iglesia y reza las oraciones por el difunto. Después de rezar fuera de la iglesia, llevan el cadáver adentro</td></tr>
+<tr><td><b>9</b></td><td>Ki o’o kiroto, hehakapura i te morî, ehá morî, erna mo te puoko, erna mo te va’e;</td><td>Al entrar, encienden velas, cuatro velas, dos al lado de la cabeza, dos a los pies</td></tr>
+<tr><td><b>10</b></td><td>he peka mo vaeŋa o te puoko</td><td>En el medio, tras de la cabeza, se pone la cruz</td></tr>
+<tr><td><b>11</b></td><td>Kioti he-pure i te pure korone, erna paeŋa o te korone, o te korone;</td><td>En seguida rezan el rosario, dos misterios;</td></tr>
+<tr><td><b>12</b></td><td>etoru paeŋa i te turuŋa ana hakamao</td><td>(los restantes) tres misterios rezan al bajar (al cementerio)</td></tr>
+<tr><td><b>13</b></td><td>Etahi poki mo ma’u i te vai, etahi poki mo amo i te peka</td><td>Un niño tiene que llevar el agua (bendita), otro niño lleva sobre el hombro la cruz</td></tr>
+<tr><td><b>14</b></td><td>Ki ea te pâpaku mai roto mai te hare pure, te tahi himene, te tahi mo pure, mo hakamao i te korone</td><td>Después de salir el cadáver de la iglesia, unos cantan, otros rezan, para terminar el rosario</td></tr>
+<tr><td><b>15</b></td><td>Ki tu’u ki te menemá, he-hakarere i te pâpaku kiraro mai te rima, he-pure A’Pakarati i te pure</td><td>Llegados al cementerio, sueltan el (ataúd con el) cadáver de las manos y lo dejan en el suelo y Pakarati reza oraciones</td></tr>
+<tr><td><b>16</b></td><td>Kioti te pure, he-to’o-mai i te vai, he-hoa aruŋa a te avahata, he-hoa, tako’a araro a te rua</td><td>En seguida toma agua (bendita) y la echa sobre el ataúd y sobre la fosa</td></tr>
+<tr><td><b>17</b></td><td>Kioti he-to’o-mai, he-hakatopa kiraro ki te rua i te pâpaku</td><td>En seguida bajan el cadáver a la fosa</td></tr>
+<tr><td><b>18</b></td><td>Ki hakatopa kiraro ki te rua, he-to’o-mai te taŋata i te vai, he-hoa araro a te rua;</td><td>Al haberlo bajado a la fosa, la gente toma agua (bendita) y la echa sobre la fosa;</td></tr>
+<tr><td><b>19</b></td><td>he-rûrû ananake te taŋata, te vîe, te poki, te taŋata, te korohua, te mahine</td><td>toda la gente asperja la fosa, las mujeres, los niños, los hombres, los viejos y las viejas</td></tr>
+<tr><td><b>20</b></td><td>Kioti te rûrû’, he-to’o-mai i te ope, he-hoa i te oone kiraro ki te rua, mo pu’a, mo hakatitika o te rúa</td><td>Después de la aspersión toman palas y echan tierra en la fosa para cubrirla y emparejarla</td></tr>
+<tr><td><b>21</b></td><td>Kioti te tanu i te pâpaku, he-iri-mai ki te hare</td><td>Después de cubrir el cadáver (con tierra), vuelven arriba a su casa</td></tr>
+<tr><td><b>22</b></td><td>Ki a tu’u ki te rua raá, he-oho ki te maamoe, he-tari-mai</td><td>Al llegar el segundo día <abbr title="Después de haber acaecido el fallecimiento">(1)</abbr>, van a traer corderos</td></tr>
+<tr><td><b>23</b></td><td>Ki tu’u-mai ki te hare o te taŋata hoa pâpaka, he-âmo te umu, he-keri, he-penapena, he-tutu;</td><td>Llegando a la casa del dueño del finado, despejan la tierra, excavan hoyos ponen leña y la encienden;</td></tr>
+<tr><td><b>24</b></td><td>ki-ootu te umu, he-uru, he-to’o-mai i te rito, he-hahei kiraro ki te umu, he-to’o-mai i te kumara, he-hoa kiraro ki te umu;</td><td>al estar caliente el umu, sacan las piedras, toman hojas de plátanos, las ponen abajo, traen camotes y las echan abajo en el umu;</td></tr>
+<tr><td><b>25</b></td><td>mo ruŋa mo te kumara ana hakaeke-atu te maamoe, he-pu’apu’a hai ma’ea kiruŋa ki te maamoe, kiootu te maamoe, te kumara kioti te ma’ea te pu’a, he-pu’a te taûeve</td><td>encima de los camotes colocan carne de cordero y la cubren con pie dras para que puedan cocerse bien la carne y los camotes. Después dé poner las piedras, ponen encima una capa de hojas</td></tr>
+<tr><td><b>26</b></td><td>Kioti te taûeve te pu’a, he-to’o-mai i te ope, he-tanu i te umu</td><td>En seguida toman una pala y cubren el umu con tierra</td></tr>
+<tr><td><b>27</b></td><td>Te taŋata hoa pâpaku ima ekó kai i te umu o te pâpaku</td><td>El hombre dueño del finado no debe comer de los “umu pâpaku” <abbr title="Son varios los umu que se hacen: los “umu rikiriki” de la gente que asiste y hace por grupos o familias diversos umu pequeños; el “umu mau o te pâpaku” que el dueño del difunto entrega a sus hermanos, parientes y amigos; y el “umu takapú” que se hace especialmente para el dueño del difunto. Los umu rikiriki y umu mau o te pâpaku son umu pâpaku, curantos del finado, de los cuales no puede comer, en ciertos casos, el dueño del finado">(1)</abbr></td></tr>
+<tr><td><b>28</b></td><td>Ana taŋata he poki, he matu’a oona te me’e i-mate, ina ekó kai i te umu pâpaku;</td><td>Cuando la persona que ha muerto es su hijo o su padre, no puede comer el umu pâpaku;</td></tr>
+<tr><td><b>29</b></td><td>ana makupuna ka-kai;</td><td>si es nieto, puede comerlo;</td></tr>
+<tr><td><b>30</b></td><td>ana ta’ina ka-kai tako’a i te umu o te pâpaku</td><td>si es hermano, también puede comer el umu pâpaku</td></tr>
+<tr><td><b>31</b></td><td>Te taŋata ké e-kai-nó i te umu pâpaku</td><td>Las otras personas pueden comer en todo caáo el umu pâpaku</td></tr>
+<tr><td><b>32</b></td><td>Kiootu te umu o te vî’e, o te taŋata, he-maoa, he-apa, he-hue kiruŋa ki te heriki maitaki</td><td>Cuando están cocidos los umu de las mujeres y hombres, los destapan y los llevan a juntarlos sobre una alfombra limpia de pasto</td></tr>
+<tr><td><b>33</b></td><td>He-uŋa te roŋo ki te ta ŋata hoa pâpaku mo oho-mai</td><td>Se le avisa al hombre dueño del difunto para que venga</td></tr>
+<tr><td><b>34</b></td><td>Ki tu’u-mai te taŋata hoa pâpaku, he-tuhi i te umu ki te taŋata hoa pâpaku, ko te kai, ko te money</td><td>Cuando ha llegado, le señalan el umu (—es señal de entrega—), tanto la comida como también dinero <abbr title="No habiendo un término propio rapanui por dinero, usan la palabra inglesa money">(2)</abbr></td></tr>
+<tr><td><b>35</b></td><td>Te vî’e, te poki, te taŋata, te korohua, te nuahine ana ha’i i te money ki te taŋata hoa pâpaku</td><td>Las mujeres, los niños, los hombres, los viejos y las viejas le entregan dinero</td></tr>
+<tr><td><b>36</b></td><td>He-to’o-mai te taŋata hoa pâpaku, he-haka-takataka i te money</td><td>El hombre dueño del finado acepta y junta el dinero</td></tr>
+<tr><td><b>37</b></td><td>Kioti te umu rikiriki o te taŋata ké, he-tuha te pâpaku</td><td>Cuando la gente <abbr title="taŋata ké = la gente que no es del parentezco o amistad del finado">(3)</abbr> ha hecho los umu pequeños, el finado mismo hace ahora reparto <abbr title="Quiere decir: el hombre dueño del finado reparte, en nombre y representación del difunto e interpretando los deseos de él, la comida hecha en el umu mau o te pápaku, umu hecho a expensas del dueño de casa">(1)</abbr></td></tr>
+<tr><td><b>38</b></td><td>He-maoa-mai te taŋata hoa pâpaku i te umu mau o te pâpaku, he-tuha ki te kai o te pâpaku;</td><td>El dueño del finado abre el umu propio del finado y lo reparte a los convidados del finado;</td></tr>
+<tr><td><b>39</b></td><td>te kai o te pâpaku:</td><td>los convidados del finado son:</td></tr>
+<tr><td><b>40</b></td><td>he ta ina, he ta’ina kéké, he tumu, he repahoa, he ûkahoa rima hakaturu ki a îa</td><td>los hermanos y primos hermanos, los vecinos y los amigos y amigas que le han prestado servicios <abbr title="Literalmente: que han bajado las manos para él; que han movido sus manos, cuando se trataba de ayudarle o prestarle un servicio">(2)</abbr></td></tr>
+<tr><td><b>41</b></td><td>Te taŋata hoa pâpaku he-tuha i te pahu o te pâpaku, i te rua o te pâpaku ki te tumu;</td><td>El dueño del difunto reparte ahora el ataúd y la fosa (la sepultura) del difunto a vecinos <abbr title="Es un acto de cortesía con que se les declare dueños del ataúd y de la sepultura">(3)</abbr>;</td></tr>
+<tr><td><b>42</b></td><td>koîa te to’o o te pahu, o te rua!</td><td>ellos hacen la aceptación del ataúd y de la fosa</td></tr>
+<tr><td><b>43</b></td><td>Ana toe te kai, he-uru e te taŋata hoa pâpaku ki te ha’i o te pâpaku</td><td>Si sobre comida <abbr title="Si sobre carne; pues generalmente el dueño del difunto recibe grandes cantidades de carne y el mismo mata animales para este día. Una gran parte de la carne rio se cuece sino se reparte al final a los que han contribuido con carne para la comida, que son ha’i pâpaku = donadores del difunto.">(4)</abbr>, el dueño del difunto la obsequia a los donadores del difunto</td></tr>
+<tr><td><b>44</b></td><td>Te ha’i he taŋata te me’e he ha’i pâpaku</td><td>Los “ha’i” son las personas que han hecho un regalo al difunto</td></tr>
+<tr><td><b>45</b></td><td>Ki a ráûa ana uru te pâpaku;</td><td>A ellos los obsequia el difunto <abbr title="Es decir, el dueño del difunto en representación de éste">(5)</abbr>;</td></tr>
+<tr><td><b>46</b></td><td>ina ékó uru ki te taŋata kai tikea teariŋa e te taŋata hoa pâpaku</td><td>no obsequia a las personas cuya cara no ha visto el dueño del difunto <abbr title="Quienes no se han dejado ver en la celebración del umu pâpaku">(6)</abbr></td></tr>
+<tr><td><b>47</b></td><td>Te taŋata hoa pâpaku umu ké taana umu mo kai, umu takapú te iŋoa taana umu mo kai</td><td>El hombre dueño del difunto tiene otro umu para comer, se llama “umu takapú”</td></tr>
+<tr><td><b>48</b></td><td>Inaekó ká te umu takapú iraro i te umu te pâpaku, ikonuianá ká, hai ma’ea ta’e ká kiraro ki te umu pâpaku</td><td>No se debe hacer el umu takapú en el mismo hoyo del umu pápaku; lo hacen a distancia de éste y con piedras que no se han calentado en el umu pápaku</td></tr>
+<tr><td><b>49</b></td><td>Ana kai îa i te umu o te pâpaku, ana ká hai ma’ea oraro o te umu pápaku, e-mate-ró</td><td>Si él come del umu pâpaku o si hace su umu con piedras del umu pâpaku, tiene que morir pronto</td></tr>
+<tr><td><b>50</b></td><td>Ana ta’e kai i te umu o te pâpaku, e-roaroa-ró te haŋu, e-korohua-ró, e-tea-ró te hina ana mate</td><td>Si no come del umu pâpaku, tendrá larga vida, se envejecerá y estarán blancas sus canas cuando muera</td></tr>
+</table>
+<p>(1) En esta relación se describen las costumbres actuales con motivo de la inhumación de un difunto, costumbres mezcladas aún con antiguas supersticiones.</p>
+<p>(2) Timoteo Pakarati, es nativo, hombre casado y de intachable conducta. Por autorización del Obispo Castrense, es cuidador de la iglesia y atiende, cuando no hay sacerdote en la Isla,, las necesidades religiosas de los nativos, rezando todos los días con ellos, poniendo el agua bautismal a los infantes y asistiendo a la celebración de los matrimonios.</p>
+<p>(1) Después de haber acaecido el fallecimiento.</p>
+<p>(1) Son varios los umu que se hacen: los “umu rikiriki” de la gente que asiste y hace por grupos o familias diversos umu pequeños; el “umu mau o te pâpaku” que el dueño del difunto entrega a sus hermanos, parientes y amigos; y el “umu takapú” que se hace especialmente para el dueño del difunto. Los umu rikiriki y umu mau o te pâpaku son umu pâpaku, curantos del finado, de los cuales no puede comer, en ciertos casos, el dueño del finado.</p>
+<p>(2) No habiendo un término propio rapanui por dinero, usan la palabra inglesa money.</p>
+<p>(3) taŋata ké = la gente que no es del parentezco o amistad del finado.</p>
+<p>(1) Quiere decir: el hombre dueño del finado reparte, en nombre y representación del difunto e interpretando los deseos de él, la comida hecha en el umu mau o te pápaku, umu hecho a expensas del dueño de casa.</p>
+<p>(2) Literalmente: que han bajado las manos para él; que han movido sus manos, cuando se trataba de ayudarle o prestarle un servicio.</p>
+<p>(3) Es un acto de cortesía con que se les declare dueños del ataúd y de la sepultura.</p>
+<p>(4) Si sobre carne; pues generalmente el dueño del difunto recibe grandes cantidades de carne y el mismo mata animales para este día. Una gran parte de la carne rio se cuece sino se reparte al final a los que han contribuido con carne para la comida, que son ha’i pâpaku = donadores del difunto.</p>
+<p>(5) Es decir, el dueño del difunto en representación de éste.</p>
+<p>(6) Quienes no se han dejado ver en la celebración del umu pâpaku.</p>
+</div>
+﻿<script type="text/javascript">
+            function showHide(element_id) {
+                if (document.getElementById(element_id)) { 
+                    var obj = document.getElementById(element_id); 
+                    if (obj.style.display != "block") { 
+                        obj.style.display = "block";
+                    }
+                    else obj.style.display = "none";
+                }
+                else alert("Элемент с id: " + element_id + " не найден!"); 
+            }   
+        </script>
+</body>
+</html>

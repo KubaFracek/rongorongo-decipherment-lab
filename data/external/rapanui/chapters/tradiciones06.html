@@ -1,0 +1,176 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" 
+  "http://www.w3.org/TR/html4/strict.dtd"><html>
+<head>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon"/>
+<meta http-equiv="Content-Type" content="text/html; charset='utf-8'" >
+<title>
+Rapa Nui Corpus
+</title>
+<script src="http://code.jquery.com/jquery-latest.js"></script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-30089955-2', 'auto');
+  ga('send', 'pageview');
+</script>
+<style type="text/css">
+.row {cursor:pointer}
+h1 {font-family: Courier New, monospace}
+h3 {font-size:20px; font-family: Georgia, serif}
+h4 {font-family: Georgia, serif}
+p {font-family: Georgia, serif}
+A:link {color: black} 
+A:visited  {text-decoration: none;
+ color: black}
+A:active  {text-decoration: none;
+ color: black}
+A:hover  {text-decoration: none;
+ color: black;
+ cursor:pointer}
+.text{
+border: 2px solid #d2dfed;}
+.text td{
+border: 2px solid #d2dfed;
+}
+table{
+border-collapse: collapse;
+width:100%}
+td{
+padding: 8px;
+text-align: justify;
+font-family: Georgia, serif}
+.block1{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+position: fixed;
+width: 90%;
+height: 10%;
+top:0;
+left:11%;}
+.block2{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+padding-top: 2%;
+position: fixed;
+height:100%;
+width:8%;
+top:0;
+left:0;
+}
+.block3{
+background: white;
+border: solid 1px white;
+position:absolute;
+top:11%;
+height:88%;
+overflow: auto;
+width:89%;
+left:9%;}
+.reference{
+color: #2e8b57;}
+abbr{
+color:red;
+font-weight:bold;}
+.border {
+border: 2px solid;
+}
+}
+</style>
+</head>
+<body>
+<div class='block1'><h1 align="center">Rapa Nui Corpus</h1></div>
+<div class='block2' style="float:left; padding-left: 10px">
+<img src='logo.png' height=50>
+<h3><a href='http://rapanui.polycorpora.org'>Home</a></h3>
+<h3><a href='text'>Texts</a></h3>
+<h3><a href='search1'>Search</a></h3>
+</div><div class='block3' style="padding-left: 10px; padding-right: 10px">
+<p><b><a href='englert1'>List of texts</a></b>
+<h3 align='center'>Historia de Hotu Matu’a</h3>
+<h3 align='center'>I. Tierra natal de Hotu Matu'a. - Cataclismo. - Vision de Hau Maka</h3>
+<h4 align='center'>Referido por <a href='autores#AtruroTeao'>Arturo Teao</a></h4>
+<h4 align='center'>Sebastian Englert 1939 Tradiciones de la Isla de Pascua. Universidad de Chile, p. 23-25</h4>
+<table class="text" align='justify'>
+<tr><td><b>1</b></td><td>Te kaíŋa o Hotu Matu’a o Hiva te iŋoa Maori, iŋoa nuinui</td><td>El país de Hotu Matu'a (inmigrado) del Continente tiene el nombre Maori, nombre general</td></tr>
+<tr><td><b>2</b></td><td>Te kona noho o te Ariki Hotu Matu’a i Hiva Mara’e reŋa</td><td>El lugar donde vivía el Rey Hotu Matu’a en el Continente es Mara’e reŋa</td></tr>
+<tr><td><b>3</b></td><td>Te matu’a o Hotu Matu’a Ko Taane Arai</td><td>El padre de Hotu Matu’a era Taane Arai</td></tr>
+<tr><td><b>4</b></td><td>Ko Hotu Matu’a te poki i-hakaariki</td><td>Hotu Matu’a, el hijo, llegó a ser rey</td></tr>
+<tr><td><b>5</b></td><td>Te vî’e a Hotu Matu’a Vakai A’Heva</td><td>La mujer de Hotu Matu’a era Vakai A’Heva</td></tr>
+<tr><td><b>6</b></td><td>Te taina tamahahine o Hotu Matu’a Ava Reipua</td><td>La hermana de Hotu Matu’a era Ava Reipua</td></tr>
+<tr><td><b>7</b></td><td>Te kona noho o te Ariki tamahahine O’Ava Reipua i Hiva Mara’e tohía</td><td>El lugar donde vivía la Ariki Ava Reipua en el Continente es Mara’e tohía</td></tr>
+<tr><td><b>8</b></td><td>He-û’i te Ariki, ku-ŋaro-á te kaíŋa ki te vai kava</td><td>El rey vió que la tierra se había hundido en el mar</td></tr>
+<tr><td><b>9</b></td><td>Tai u’a he-ŋaro</td><td>Al subir el mar se hundió</td></tr>
+<tr><td><b>10</b></td><td>He pae te mahiŋo, he-mamate te taŋata, te vî’e, te poki, te korohua</td><td>Se acabaron las familias, se murieron hombres, mujeres, niños y ancianos</td></tr>
+<tr><td><b>11</b></td><td>He-oho-mai te taŋata Ko Hau Maka, Ariki</td><td>Vino aquí un hombre, Hau Maka, un Ariki <abbr title="Primero se dice en general que Hau Maka vino a la isla, después se explica de qué manera vino y que era sólo su espíritu el que viajó por esta tierra">(1)</abbr></td></tr>
+<tr><td><b>12</b></td><td>He-moe i te pó Hau Maka, he-haúru, he-oho-mai te kuhane, he-tomo a te motu te kuhane o Hau Maka</td><td>Se acostó Hau Maka en la noche, durmió y su espíritu vino aquí, arribando en los islotes <abbr title="Los islotes Motu nui, Motu iti y Motu kaokao frente a Orongo">(2)</abbr></td></tr>
+<tr><td><b>13</b></td><td>He-û’i Hau Maka ko te motu;</td><td>Hau Maka vió los islotes;</td></tr>
+<tr><td><b>14</b></td><td>he kî te kuhane o Hau Maka, he-nape te iŋoa o te motu:</td><td>el espíritu de Hau Maka dijo, poniendo un nombre a los islotes:</td></tr>
+<tr><td><b>15</b></td><td>“Ko ŋa Kope tutu’u vai a Te Taaŋa, a Hau Maka i Hiva”</td><td>“Los mozalbetes de pie en el agua, hijos de Te Taanga, nietos de Hau Maka en el Continente” <abbr title="Los tres islotes hacen recordar a Hau Maka sus tres nietos, hijos de su hijo Te Taanga">(3)</abbr></td></tr>
+<tr><td><b>16</b></td><td>He-oho-mai te kuhane o Hau Maka, he-tomo kiuta ki te karikari, he-û’i ko te pú mahore A’Hau Maka, he-oho te kuhane o Hau Maka kiruŋa, he-tike’a te rano</td><td>Pasando acá subió el espíritu de Hau Maka hacia el rebaje <abbr title="En la parte sur forma la circunferencia del volcán una curva o cavidad, un rebaje">(4)</abbr> (de la circunferencia del volcán) <abbr title="Que hoy día llaman Rano Kau">(5)</abbr>; vió (abajo) los hoyos (lagimitas) con peces mahore <abbr title="Un pez pequeño, en pozas de agua en la costa. El relator llama siempre, desde el punta en que él está (leprosería, región de Hangaroa) la costa este, sur-este, nordeste, “el otro lado” de la isla">(6)</abbr>; se fué arriba el espíritu de Hau Maka y vió el volcán</td></tr>
+<tr><td><b>17</b></td><td>He-nape i te iŋoa o te rano:</td><td>Puso el nombre del volcán <abbr title="Que hoy día llaman Rano Kau">(5 a)</abbr>:</td></tr>
+<tr><td><b>18</b></td><td>“Ko te Poko uri a Hau Maka i Hiva”</td><td>“La hoya oscura de Hau Maka (que vive) en el Continente”</td></tr>
+<tr><td><b>19</b></td><td>He-oho te kuhane a te aro era, e-rarama-á i te maara mo tomo kiuta O’Hotu Matu’a</td><td>Fué el espíritu por el otro lado <abbr title="Kohe es una planta">(7)</abbr> inspeccionando las partes planas donde podría desembarcar Hotu Matu’a</td></tr>
+<tr><td><b>20</b></td><td>He-oho a te ara, he-tikea te kohe;</td><td>Yendo por el camino, encontró kohe <abbr title="Taharoa, playita entre La Pérouse y la subida al Poike">(8)</abbr>;</td></tr>
+<tr><td><b>21</b></td><td>he-rei hai va’e, he-hati te kohe, he-kî te kuhane o Hau Maka:</td><td>la pisoteó, se quebró la kohe y el espíritu de Hau Maka dijo:</td></tr>
+<tr><td><b>22</b></td><td>“Ko te hatiŋa o te kohe a Hau Maka i Hiva”</td><td>“Quebranto de kohe de Hau Maka (que vive) en el Continente”</td></tr>
+<tr><td><b>23</b></td><td>He-oho, he-tu’u ki Poike, he-vari ki te aro nei;</td><td>Fué, llegó a Poike y dió vuelta hacia este lado;</td></tr>
+<tr><td><b>24</b></td><td>he-oho-mai a te aro nei, he-tu’u ki Taharoa</td><td>yendo por este lado, llegó a Taharoa</td></tr>
+<tr><td><b>25</b></td><td>He-kî te kuhane o Hau Maka:</td><td>Dijo el espíritu de Hau Maka:</td></tr>
+<tr><td><b>26</b></td><td>“I-ana nei te maara o te Ariki”</td><td>“Aquí, pues, una parte plana para el Rey”</td></tr>
+<tr><td><b>27</b></td><td>He-oho-mai, he-tu’u ki Haŋa Hoonu;</td><td>Fué y llegó a Haŋa Hoonu <abbr title="Hanga Hoonu, el nombre nativo por Bahía La Pérouse">(9)</abbr>;</td></tr>
+<tr><td><b>28</b></td><td>he-tikea te one omu’a o te haŋa, he-kî hakaou:</td><td>vió la arena frente a la bahía y dijo otra vez:</td></tr>
+<tr><td><b>29</b></td><td>“I-ana nei te maara o te Ariki, Ko Hotu Matu’a”</td><td>“Aquí, pues, una parte plana para el Rey, Hotu Matu’a”</td></tr>
+<tr><td><b>30</b></td><td>He-oho-mai, he-tu’u ki Ovahe, he-tikea te one, one uraúra, he-vari-mai ki Anakena, he-tikea te one, he-kî Hau Maka:</td><td>Fué, llegó a Ovahe <abbr title="Ovahe, una pequeña playa entre La Pérouse y Anakena">(10)</abbr>, vió la arena, arena colorada, dió vuelta hacia Anakena, vió la arena y dijo (Hau Maka):</td></tr>
+<tr><td><b>31</b></td><td>“I-ana nei te maara nuinui, te haŋa nuinui, mo tomo o te Ariki O’Hotu Matu’a”</td><td>“Aquí mismo la parte plana, grande, la bahía grande para que desembarque el Rey, Hotu Matu’a”</td></tr>
+<tr><td><b>32</b></td><td>He-ŋaro ki Hiva, he-veveri, he-ara, he-á, he-koa</td><td>Se fué (el espíritu de Hau Maka) al Continente, se sobresaltó, se despertó, exclamó: ¡ah!, y sintió contento</td></tr>
+<tr><td><b>33</b></td><td>He-û’i-mai te taŋata, te iŋoa Ko Ira, ki a Hau Maka:</td><td>Un hombre, de nombre Ira, preguntó a Hau Maka:</td></tr>
+<tr><td><b>34</b></td><td>“Pehé koe e-á-ena?”</td><td>“¿Por qué estás diciendo ¡ah!?”</td></tr>
+<tr><td><b>35</b></td><td>He-kî Hau Maka:</td><td>Dijo Hau Maka:</td></tr>
+<tr><td><b>36</b></td><td>“E-ara-nó-ana okoe?”</td><td>“¿Estabas tú despierto?”</td></tr>
+<tr><td><b>37</b></td><td>He-kî-mai A’Ira:</td><td>Ira dijo:</td></tr>
+<tr><td><b>38</b></td><td>“E-ara-nó-ana au”</td><td>“Yo estaba siempre despierto”</td></tr>
+<tr><td><b>39</b></td><td>He-û’i-mai A’Ira:</td><td>Ira preguntó:</td></tr>
+<tr><td><b>40</b></td><td>“He-aha koe, e-á-ena?”</td><td>“¿Qué te pasa que dices ¡ah!?”</td></tr>
+<tr><td><b>41</b></td><td>He-kî Hau Maka:</td><td>Dijo Hau Maka:</td></tr>
+<tr><td><b>42</b></td><td>“He kaíŋa iroto i te raá, iruŋa!</td><td>“¡La isla sol adentro, arriba! <abbr title="La expresión “sol adentro, arriba” significa, sin duda, “hacia el este”, subir desde el suroeste (donde el sol se pone y se baja tras el mar) hacia el sol oriente. Iroto i te raá es, literalmente traducido, “dentro del sol”">(11)</abbr></td></tr>
+<tr><td><b>43</b></td><td>Ka-oho korua, ka-û’i i te kaíŋa mo noho o te Ariki O’Hotu Matu’a!”</td><td>¡Id vosotros, ved la isla a donde irá a vivir el Rey Hotu Matu’a!”</td></tr>
+</table>
+<p>(1) Primero se dice en general que Hau Maka vino a la isla, después se explica de qué manera vino y que era sólo su espíritu el que viajó por esta tierra.</p>
+<p>(2) Los islotes Motu nui, Motu iti y Motu kaokao frente a Orongo.</p>
+<p>(3) Los tres islotes hacen recordar a Hau Maka sus tres nietos, hijos de su hijo Te Taanga.</p>
+<p>(4) En la parte sur forma la circunferencia del volcán una curva o cavidad, un rebaje.</p>
+<p>(5 y 5 a) Que hoy día llaman Rano Kau.</p>
+<p>(6) Un pez pequeño, en pozas de agua en la costa. El relator llama siempre, desde el punta en que él está (leprosería, región de Hangaroa) la costa este, sur-este, nordeste, “el otro lado” de la isla.</p>
+<p>(7) Kohe es una planta.</p>
+<p>(8) Taharoa, playita entre La Pérouse y la subida al Poike.</p>
+<p>(9) Hanga Hoonu, el nombre nativo por Bahía La Pérouse.</p>
+<p>(10) Ovahe, una pequeña playa entre La Pérouse y Anakena.</p>
+<p>(11) La expresión “sol adentro, arriba” significa, sin duda, “hacia el este”, subir desde el suroeste (donde el sol se pone y se baja tras el mar) hacia el sol oriente. Iroto i te raá es, literalmente traducido, “dentro del sol”.</p>
+</div>
+﻿<script type="text/javascript">
+            function showHide(element_id) {
+                if (document.getElementById(element_id)) { 
+                    var obj = document.getElementById(element_id); 
+                    if (obj.style.display != "block") { 
+                        obj.style.display = "block";
+                    }
+                    else obj.style.display = "none";
+                }
+                else alert("Элемент с id: " + element_id + " не найден!"); 
+            }   
+        </script>
+</body>
+</html>

@@ -1,0 +1,213 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" 
+  "http://www.w3.org/TR/html4/strict.dtd"><html>
+<head>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon"/>
+<meta http-equiv="Content-Type" content="text/html; charset='utf-8'" >
+<title>
+Rapa Nui Corpus
+</title>
+<script src="http://code.jquery.com/jquery-latest.js"></script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-30089955-2', 'auto');
+  ga('send', 'pageview');
+</script>
+<style type="text/css">
+.row {cursor:pointer}
+h1 {font-family: Courier New, monospace}
+h3 {font-size:20px; font-family: Georgia, serif}
+h4 {font-family: Georgia, serif}
+p {font-family: Georgia, serif}
+A:link {color: black} 
+A:visited  {text-decoration: none;
+ color: black}
+A:active  {text-decoration: none;
+ color: black}
+A:hover  {text-decoration: none;
+ color: black;
+ cursor:pointer}
+.text{
+border: 2px solid #d2dfed;}
+.text td{
+border: 2px solid #d2dfed;
+}
+table{
+border-collapse: collapse;
+width:100%}
+td{
+padding: 8px;
+text-align: justify;
+font-family: Georgia, serif}
+.block1{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+position: fixed;
+width: 90%;
+height: 10%;
+top:0;
+left:11%;}
+.block2{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+padding-top: 2%;
+position: fixed;
+height:100%;
+width:8%;
+top:0;
+left:0;
+}
+.block3{
+background: white;
+border: solid 1px white;
+position:absolute;
+top:11%;
+height:88%;
+overflow: auto;
+width:89%;
+left:9%;}
+.reference{
+color: #2e8b57;}
+abbr{
+color:red;
+font-weight:bold;}
+.border {
+border: 2px solid;
+}
+}
+</style>
+</head>
+<body>
+<div class='block1'><h1 align="center">Rapa Nui Corpus</h1></div>
+<div class='block2' style="float:left; padding-left: 10px">
+<img src='logo.png' height=50>
+<h3><a href='http://rapanui.polycorpora.org'>Home</a></h3>
+<h3><a href='text'>Texts</a></h3>
+<h3><a href='search1'>Search</a></h3>
+</div><div class='block3' style="padding-left: 10px; padding-right: 10px">
+<p><b><a href='solar'>List of texts</a></b>
+<h3 align='center'><i>Te poki Rapanui.</i> El Niño pascuense.</h3>
+<h3 align='center'><i>Etahi Pene.</i> Primera Parte.</h3>
+<h4 align='center'>Jose Ignacio Vives Solar 1923 Te poki Rapanui. Santiago de Chile p. 6-15</h4>
+<table class="text" align='justify'>
+<tr><td><b>1</b></td><td>1) He kainga viriviri pahe anani;</td><td>1) El mundo es redondo como una naranja,</td></tr>
+<tr><td><b>2</b></td><td>pararaha e rua painga</td><td>un poco achatado por los polos</td></tr>
+<tr><td><b>3</b></td><td>2) E ha tokerau nui nui:</td><td>2) Los puntos cardinales son: </td></tr>
+<tr><td><b>4</b></td><td>Papakina, Puhirongo, Marengorengo, Lui hi ha ho.</td><td>Norte, Sur, Este y Oeste.</td></tr>
+<tr><td><b>5</b></td><td>Etahi tagnata e ni ki te e angamai otera a anacamai teraa a te marengorengo;</td><td>Una persona mirando hacia donde sale el sol, tendrá el Este, frente a su cara,</td></tr>
+<tr><td><b>6</b></td><td>itua ite tuaibi a LU HI HA HO, ite painga mani o te rima, a te papakina ite painga matau o te rima, a te puhiorongo. </td><td>el Oeste a su espalda, el Norte a la izquierda y el Sur a la derecha.</td></tr>
+<tr><td><b>7</b></td><td>Irunga ite mapa ite painga irunga a ta papakina, ite puturaro o te painga maui a LU HI HA HO</td><td>En los mapas se pone el Norte arriba; el Sur abajo, el Es te a la derecha y el Oeste a la izquierda</td></tr>
+<tr><td><b>8</b></td><td>3) Etahi motu evai nó ka vari ro</td><td>3) Isla es una porción de tierra rodeada de agua por todas partes</td></tr>
+<tr><td><b>9</b></td><td>4) Etahi ihu motu poakitearo o te henua</td><td>4) Península es una porción de tierra rodeada de agua por todas partes menos por una que la une al continente</td></tr>
+<tr><td><b>10</b></td><td>5) Etahi karikari o te henua painga poá o tau henua era</td><td>5) Istmo, es la faja (cinta) de tierra que une dos porciones de tierras</td></tr>
+<tr><td><b>11</b></td><td>6) Etahi i avavai a rúa painga anaca</td><td>6) Canal es una faja de agua, que separa dos porciones de tierra</td></tr>
+<tr><td><b>12</b></td><td>7) Ahipié coiá mearahi te motu haka taka taka te motu</td><td>7) Archipiélago es una reunión de islas</td></tr>
+<tr><td><b></b></td><td>* * *</td><td>* * *</td></tr>
+<tr><td><b>13</b></td><td>8) He kainga e rima henua:</td><td>8) El mundo se divide en cinco partes que son:</td></tr>
+<tr><td><b>14</b></td><td>Amerika, Uropa, Atia Afrika Otaenia.</td><td>América, Europa, Asia, Africa y Oceanía. </td></tr>
+<tr><td><b>15</b></td><td>9) He Amerika e toru henua:</td><td>9) América, se divide en tres partes que son:</td></tr>
+<tr><td><b>16</b></td><td>he Amerika o Papakina he Amerika o Baenga, he Amerika o Puhiorongo.</td><td>América del Norte, América del Centro, y América del Sur.</td></tr>
+<tr><td><b>17</b></td><td>10) He Amerika o Papakina é:</td><td>10) América del Norte se divide en:</td></tr>
+<tr><td><b>18</b></td><td>Kanadá ite paratane, Estados Unidos, Méjiko</td><td>Canadá que pertenece a los ingleses, Estados Unidos y México</td></tr>
+<tr><td><b>19</b></td><td>Ite Kanadá ite Estados Unidos reo paratane ite Méjiko reo español</td><td>En Estados Unidos hablan el inglés y en México el español</td></tr>
+<tr><td><b>20</b></td><td>11) He Amerika o Baenga é rima henua iti reo español</td><td>11) América del Centro, se-divide en cinco repúblicas pequeñas que hablan el español</td></tr>
+<tr><td><b>21</b></td><td>12) He Amerika oPuhiorongo hoeahuru mohoe henua coia a tehatu, afa Guayanas</td><td>12) América del Sur, se divide en once Repúblicas y las Guayanas</td></tr>
+<tr><td><b>22</b></td><td>He nua coia a te hatu-é:</td><td>Las repúblicas son:</td></tr>
+<tr><td><b>23</b></td><td>Panama, Venezuela, Kolombia, Ekuador Perú Bolivia, Chile, Argentina, Uruguay, Paraguay, Brasil, Ananake reo español, he Brasil reo portuguez.</td><td>Panamá, Venezuela, Colombia, Ecuador, Perú, Bolivia, Chile, Argentina Uruguay, Paraguay, Brasil, en todas hablan el español menos en Brasil que hablan portugués</td></tr>
+<tr><td><b></b></td><td>* * *</td><td>* * *</td></tr>
+<tr><td><b>24</b></td><td>13) Koai te henua puoko o Europa é:</td><td>13) Los principales países de la Europa son:</td></tr>
+<tr><td><b>25</b></td><td>Inglaterra virerahi Londres:</td><td>Inglaterra capital Londres;</td></tr>
+<tr><td><b>26</b></td><td>Francia virerahi Paris;</td><td>Francia capital París;</td></tr>
+<tr><td><b>27</b></td><td>Alemania viretrahi Berlín;</td><td>Alemania capital Berlín, </td></tr>
+<tr><td><b>28</b></td><td>Austria virerahi Viena;</td><td>Austria capital Viena;</td></tr>
+<tr><td><b>29</b></td><td>Rusia virerahi Petrograd;</td><td>Rusia capital Petrograd;</td></tr>
+<tr><td><b>30</b></td><td>Italia virerahi Roma,</td><td>Italia capital Roma;</td></tr>
+<tr><td><b>31</b></td><td>España virerah: Madrid</td><td>España capital Madrid;</td></tr>
+<tr><td><b>32</b></td><td>Portugal virerahi Lisboa;</td><td>Portugal capital Lisboa;</td></tr>
+<tr><td><b>33</b></td><td>Turkia virerahi Konstantinopla;</td><td>Turquía capital Constantinopla;</td></tr>
+<tr><td><b>34</b></td><td>Suecia virerahi Estocolmo;</td><td>Suecia capital Estocolmo;</td></tr>
+<tr><td><b>35</b></td><td>Noruega virerahi Kristiania;</td><td>Noruega capital Cristianía;</td></tr>
+<tr><td><b>36</b></td><td>Suiza virerahi Berna;</td><td>Suiza capital Berna;</td></tr>
+<tr><td><b>37</b></td><td>Belhika virerahi Bruselas;</td><td>Bélgica capital Bruselas;</td></tr>
+<tr><td><b>38</b></td><td>Holanda virerahi Amsterdam;</td><td>Holanda capital Amsterdam;</td></tr>
+<tr><td><b>39</b></td><td>Dinamarka virerahi Kopenaue e te henua Balkanes koai puoko e Grecia virerahi Atenas</td><td>Dinamarca capital Copenahue y los países balcánicos de los cuales el principal es Grecia capital Atenas</td></tr>
+<tr><td><b></b></td><td>* * *</td><td>* * *</td></tr>
+<tr><td><b>40</b></td><td>14) Koai te henua puoko o Asia é:</td><td>14) Los principales países del Asia son:</td></tr>
+<tr><td><b>41</b></td><td>Siberia ite rusos;</td><td>Siberia que pertenece a los rusos;</td></tr>
+<tr><td><b>42</b></td><td>Persia, Turkia Asiatika, Arabia, Indostan ite paratane, Siam, China Japón</td><td>Persia; Turquía asiatíca; Arabia; Indostán que pertenece a los ingleses; Siam; China y Japón</td></tr>
+<tr><td><b>43</b></td><td>15) Ite Afrika mea iti te he nua coia a te hatu</td><td>15) En el Africa hay muy pocos países independientes</td></tr>
+<tr><td><b>44</b></td><td>Ananake henua nui nui o Europa mearahi te hatu orunga otoua henua era</td><td>Todas las grandes naciones de la Europa tienen colonias allí</td></tr>
+<tr><td><b>45</b></td><td>16) He Oceania á:</td><td>16) La Oceania la componen:</td></tr>
+<tr><td><b>46</b></td><td>Australia ite paratane o motu ahipie itupuaki o Australia</td><td>La Australia que pertenece a los ingleses con sus islas y archipiélagos vecinos</td></tr>
+<tr><td><b>47</b></td><td>Motu mata mua coiá:</td><td>Las principales islas son:</td></tr>
+<tr><td><b>48</b></td><td>Nueva Zelandia, Salomon, Fiyi coia a kote paratane te hatu</td><td>Nueva Zelandia, Salomón, Fiyi que pertenecen a los ingleses</td></tr>
+<tr><td><b>49</b></td><td>Samoa coia a kote alemane te hatu</td><td>Samoa que pertenece a los Alemanes</td></tr>
+<tr><td><b>50</b></td><td>Nueva Guinea etahi painga ite alemani, etahi painga ite paratane</td><td>Nueva Guinea que pertenece mitad a los ingleses, mitad a los alemanes</td></tr>
+<tr><td><b>51</b></td><td>Nueva Kaledonia, Tahiti, ahipié Tuamotu cote harani te hatu</td><td>Nueva Caledonia, Tahiti y el Archipiélago de Tuamotu que pertenece a los franceses</td></tr>
+<tr><td><b>52</b></td><td>Hawai virerahi Honolulu, kote marikani te hatu</td><td>Haway capital Honolulu que pertenece a los Estados Unidos</td></tr>
+<tr><td><b>53</b></td><td>Rapa Nui cote chileno te hatu</td><td>Pascua que pertenece a Chile</td></tr>
+<tr><td><b></b></td><td>* * *</td><td>* * *</td></tr>
+<tr><td><b>54</b></td><td>17) Chile virerahi Santiago</td><td>17) Chile capital Santiago</td></tr>
+<tr><td><b>55</b></td><td>Haa purahi o Chile, Valparaíso</td><td>Su puerto principal Valparaíso</td></tr>
+<tr><td><b>56</b></td><td>E piti a huru mamaha ha pura ovitía etahi tenitu</td><td>Se divide en 23 provincias y un territorio</td></tr>
+<tr><td><b>57</b></td><td>Coia á te hatu:</td><td>Las provincias son:</td></tr>
+<tr><td><b>58</b></td><td>Tacna virerahi Tacna:</td><td>Tacna capital Tacna;</td></tr>
+<tr><td><b>59</b></td><td>Tarapaká virerahi Ikike;</td><td>Tarapacá capital Iquique;</td></tr>
+<tr><td><b>60</b></td><td>Antofagasta virerahi Antofagasta,</td><td>Antofagasta capital Antofagasta;</td></tr>
+<tr><td><b>61</b></td><td>Atakama virerahi Kopiapó;</td><td>Atacama capital Copiapó;</td></tr>
+<tr><td><b>62</b></td><td>Kokimbo virerahi La Serena;</td><td>Coquimbo capital La Serena;</td></tr>
+<tr><td><b>63</b></td><td>Akonkaua virerahi San Felipe;</td><td>Aconcagua capital San Feplipe;</td></tr>
+<tr><td><b>64</b></td><td>Valparaíto virerahi Valparaíto;</td><td>Valparaíso capital Valparaiso;</td></tr>
+<tr><td><b>65</b></td><td>Santiago virerahi Santiago;</td><td>Santiago capital Santiago;</td></tr>
+<tr><td><b>66</b></td><td>O'Higgins virerahi Rankahua;</td><td>O'Higgins capital Rancagua;</td></tr>
+<tr><td><b>67</b></td><td>Kolchahua virerahi San Fernando;</td><td>Colchagua capital San Fernando;</td></tr>
+<tr><td><b>68</b></td><td>Kurikó virerahi Kurikó;</td><td>Curicó capital Curicó;</td></tr>
+<tr><td><b>69</b></td><td>Talka virerahi Talka;</td><td>Talca capital Talca;</td></tr>
+<tr><td><b>70</b></td><td>Linares virerahi Linares;</td><td>Linares capital Linares;</td></tr>
+<tr><td><b>71</b></td><td>Maule virerahi Kaukenes;</td><td>Maule capital Cauquenes;</td></tr>
+<tr><td><b>72</b></td><td>Ñuble virerahi Chillán;</td><td>Ñuble capital Chillán;</td></tr>
+<tr><td><b>73</b></td><td>Koncepción virerahi Koncepción;</td><td>Concepción capital Concepción;</td></tr>
+<tr><td><b>74</b></td><td>Bio-Bio virerahi Los Angeles;</td><td>Bío-Bío capital Los Angeles;</td></tr>
+<tr><td><b>75</b></td><td>Arauco virerahi Lebu;</td><td>Arauco capital Lebu;</td></tr>
+<tr><td><b>76</b></td><td>Maieko virerahi Angol;</td><td>Malleco capital Angol;</td></tr>
+<tr><td><b>77</b></td><td>Kautin virerahi Temuco;</td><td>Cautín capital Temuco;</td></tr>
+<tr><td><b>78</b></td><td>Valdivia virerahi Valdivia;</td><td>Valdivia capital Valdivia;</td></tr>
+<tr><td><b>79</b></td><td>Iankihue virerahi Puerto Montt;</td><td>Llanquihue capital Puerto Montt;</td></tr>
+<tr><td><b>80</b></td><td>Chiloé virerahi Ankud;</td><td>Chiloé capital Ancud;</td></tr>
+<tr><td><b>81</b></td><td>Territu Magaianes virerahi Punta Arenas</td><td>Territorio de Magallanes capital Punta Arenas</td></tr>
+<tr><td><b>82</b></td><td>18) Etahi tavana o Chile coia a te hatu ote tagnatu ananake te tagnata oraroai oona te tanturu ite tabana rahi o Chile</td><td>18) Chile está mandado por un Presidente elegido por el pueblo y ayudado de sus ministros y empleados, dirige la Nación</td></tr>
+<tr><td><b>83</b></td><td>Haka taka taka toutoru ite feiá toroa ananake Mohaka tuu etahi parau rahi</td><td>El Congreso compuesto de la gente principal hace las leyes y los jueces administran justicia</td></tr>
+<tr><td><b>84</b></td><td>Ovitía he piha toona ote puhapa He puhapa te hatu o governaore</td><td>Las provincias son mandadas por un Intendente y se dividen en departamentos que son mandados por un Gobernador</td></tr>
+<tr><td><b>85</b></td><td>He puhapa he piha toona Subdelegación</td><td>y éstas se dividen en Subdelegaciones</td></tr>
+<tr><td><b>86</b></td><td>He subdelegación te hatu o subdelegado</td><td> que son mandadas por un Subdelegado</td></tr>
+<tr><td><b>87</b></td><td>19) Hapaora a Katolika, Apololika, Romana o Chile</td><td>19) La religión de Chile es la Católica Apostólica Romana</td></tr>
+<tr><td><b>88</b></td><td>20) Rapa Nui he motu oia Oteano Ratifico o te henua Chile coiá te hatu ote puhapa o Valparaiso</td><td>20) Pascua es una isla situada en el Océano Pacífico que está agregada al territorio chileno y es la subdelegación sexta del departamento de Valparaíso</td></tr>
+</table>
+</div>
+﻿<script type="text/javascript">
+            function showHide(element_id) {
+                if (document.getElementById(element_id)) { 
+                    var obj = document.getElementById(element_id); 
+                    if (obj.style.display != "block") { 
+                        obj.style.display = "block";
+                    }
+                    else obj.style.display = "none";
+                }
+                else alert("Элемент с id: " + element_id + " не найден!"); 
+            }   
+        </script>
+</body>
+</html>

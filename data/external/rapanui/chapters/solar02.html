@@ -1,0 +1,157 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" 
+  "http://www.w3.org/TR/html4/strict.dtd"><html>
+<head>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon"/>
+<meta http-equiv="Content-Type" content="text/html; charset='utf-8'" >
+<title>
+Rapa Nui Corpus
+</title>
+<script src="http://code.jquery.com/jquery-latest.js"></script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-30089955-2', 'auto');
+  ga('send', 'pageview');
+</script>
+<style type="text/css">
+.row {cursor:pointer}
+h1 {font-family: Courier New, monospace}
+h3 {font-size:20px; font-family: Georgia, serif}
+h4 {font-family: Georgia, serif}
+p {font-family: Georgia, serif}
+A:link {color: black} 
+A:visited  {text-decoration: none;
+ color: black}
+A:active  {text-decoration: none;
+ color: black}
+A:hover  {text-decoration: none;
+ color: black;
+ cursor:pointer}
+.text{
+border: 2px solid #d2dfed;}
+.text td{
+border: 2px solid #d2dfed;
+}
+table{
+border-collapse: collapse;
+width:100%}
+td{
+padding: 8px;
+text-align: justify;
+font-family: Georgia, serif}
+.block1{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+position: fixed;
+width: 90%;
+height: 10%;
+top:0;
+left:11%;}
+.block2{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+padding-top: 2%;
+position: fixed;
+height:100%;
+width:8%;
+top:0;
+left:0;
+}
+.block3{
+background: white;
+border: solid 1px white;
+position:absolute;
+top:11%;
+height:88%;
+overflow: auto;
+width:89%;
+left:9%;}
+.reference{
+color: #2e8b57;}
+abbr{
+color:red;
+font-weight:bold;}
+.border {
+border: 2px solid;
+}
+}
+</style>
+</head>
+<body>
+<div class='block1'><h1 align="center">Rapa Nui Corpus</h1></div>
+<div class='block2' style="float:left; padding-left: 10px">
+<img src='logo.png' height=50>
+<h3><a href='http://rapanui.polycorpora.org'>Home</a></h3>
+<h3><a href='text'>Texts</a></h3>
+<h3><a href='search1'>Search</a></h3>
+</div><div class='block3' style="padding-left: 10px; padding-right: 10px">
+<p><b><a href='solar'>List of texts</a></b>
+<h3 align='center'><i>Te poki Rapanui.</i> El Niño pascuense.</h3>
+<h3 align='center'><i>Erua Pene.</i> Parte Segunda.</h3>
+<h4 align='center'>Jose Ignacio Vives Solar 1923 Te poki Rapanui. Santiago de Chile p. 16-23</h4>
+<table class="text" align='justify'>
+<tr><td><b>1</b></td><td>21) Kuangaroai te Atua ite Kainga e no mahana ite hitu mahana y haka orai</td><td>21) Dios hizo al mundo en seis días, el séptimo descansó</td></tr>
+<tr><td><b>2</b></td><td>22) Kuanga a te Atua ite tagunati peia á te huru</td><td>22) Dios hizo al hombre a su imagen y semejanza;</td></tr>
+<tr><td><b>3</b></td><td>Kupoporoai ite oona paheha kari, kuhiroai ite hagnu</td><td>de una pelota de barro hizo el cuerpo y de un soplido hizo el alma.</td></tr>
+<tr><td><b>4</b></td><td>23) Kuangaroai te Atamu.</td><td>23) El primer hombre se llamó Adán.</td></tr>
+<tr><td><b>5</b></td><td>24) Kutoroa kutoromai ai ite kavakava o Atamu ko Eva</td><td>24) De una costilla de Adán, hizo Dios a la primera mujer que se llamó Eva</td></tr>
+<tr><td><b>6</b></td><td>25) Kutoroai te Atua ia Atamu e ia Eva etahi kona hakaheu maitaki</td><td>25) Dios puso a Adán y Eva en un jardín muy hermoso que se llamaba Paraíso</td></tr>
+<tr><td><b>7</b></td><td>26) I oi Etene ananake huri o te kai, o te miro o te tiare ote pipikino</td><td>26) En el Paraíso había toda clase de comida, árboles, flores y animales</td></tr>
+<tr><td><b>8</b></td><td>27) Atamu eo Eva ino kai haka rongo a ite bananga i te Atua, Ku haka utuaroi ete Atua ia Atamu ia Eva kuhakaangaroai ite o Etene</td><td>27) Adán y Eva desobedecieron a Dios, y Dios los castigó echándolos del Paraíso</td></tr>
+<tr><td><b>9</b></td><td>28) Kukiroai Atamu:</td><td>28) Y le dijo a Adán:</td></tr>
+<tr><td><b>10</b></td><td>anirá e anga tanba kiraroa mai o te kai, kukake heuroai ite mauka, mo puneki mai o te kai</td><td>en adelante tendréis que trabajar para poder comer y sacar el pasto para poder cosechar</td></tr>
+<tr><td><b>11</b></td><td>29) Kukiroavai Eva:</td><td>29) Y a Eva le dijo:</td></tr>
+<tr><td><b>12</b></td><td>e matero koe ite haka au ite poki, haka rongo ite bananga ota au kena.</td><td>parirás tus hijos con dolor y tendrás que obedecer a tu marido.</td></tr>
+<tr><td><b>13</b></td><td>30) Atamu Eva e nua poki ko Kainga ko Apera</td><td>30) Adán y Eva tuvieron dos hijos que se llamaron Caín y Abel</td></tr>
+<tr><td><b>14</b></td><td>31) Kainga e ete noá te manava ki Apera kutinairoavai kumateroai</td><td>31) Caín tuvo envidia de Abel y lo mató</td></tr>
+<tr><td><b>15</b></td><td>32) Kupohiroai te manava o te Atua haka kutihiroai ite korae o Kainga ina etahi mee moa motu arunga kuteteroavai kaoho kirá noera</td><td>32) Dios castigó a Caín poniéndole una señal en la frente para que nadie lo saludase y lo mandó a andar por el mundo</td></tr>
+<tr><td><b>16</b></td><td>33) Kurahiroaai te poki a Atamu a Eva maira á i hakaroai ite tagnata</td><td>33) Después Adán y Eva tuvieron más hijos y principió a poblarse el mundo de gente</td></tr>
+<tr><td><b>17</b></td><td>34) Kurakerakeroai te tagnata, kugnaroroai te ture a te Atua</td><td>34) La gente se puso mala y olvidó los mandamientos de Dios</td></tr>
+<tr><td><b>18</b></td><td>35) Kukiroai te Atua:</td><td>35) Dios dijo:</td></tr>
+<tr><td><b>19</b></td><td>Anatae hareimai korua kiaau, evai atuau etahi na nui nui ki a korua mo ha ka gnaro.</td><td>porque la gente no me conoce, voy a mandar una lluvia tan grande que borre todo lo que hay sobre la tierra.</td></tr>
+<tr><td><b>20</b></td><td>36) Kumao a ko te tagnata rivariva, kukiroai te Atua haka anga etahi miro nui nui o mateora to au poki eta au vie</td><td>36) Pero como Noé era bueno le mandó que hiciese un buque muy grande para que no muriese ni él ni sus hijos</td></tr>
+<tr><td><b>21</b></td><td>37) Haka rongoroai a Noa kuhaka hekeroai ite vie, ite poki ite mauhuru manu te tane e te vahine</td><td>37) Noé obedeció y se encerró en el buque con su mujer, sus hijos, las mujeres de sus hijos y una pareja de cada especie de animales</td></tr>
+<tr><td><b>22</b></td><td>38) Kuhoaroai te ua eha te anga huru otea eha teanga te ao nui, kuokoroai ananake coia iora kotou nuaera oroto ote miro o Noa</td><td>38) Llovió cuarenta días y cuarenta noches y todos murieron en la tierra, menos los que habían entrado en el buque de Noé</td></tr>
+<tr><td><b>23</b></td><td>39) Kuangaroai ite kainga ho ou, kuhokiroai te tagnata oroto a te rakerake kuhevahevaroai a tiké e tota hako ouromai, kuangaroai atahi tupa nui nui kaearo kite rangi</td><td>39) Y se pobló el mundo de nuevo. La gente se volvió a poner mala y temiendo otro diluvio se puso a edificar una torre tan alta que llegase al cielo</td></tr>
+<tr><td><b>24</b></td><td>40) Kupohiroai te manava o te Atua kuhaka mangaroai ite reo, y haka manga ite reo kuhakareroroai kaiagna hako ou, kumarereroai ananake tagnata ki te henuake</td><td>40) Dios para castigar su soberbia les confundió las lenguas y como no pudieron entenderse se separaron y se repartieron por las diversas partes del mundo</td></tr>
+<tr><td><b>25</b></td><td>41) Abrahama purapu o Temu o te poki a Noa Haakiromai te Atua, kiroai he Abrahama:</td><td>41) Y Dios dijo a Abraham descendiente de Sem hijo de Noé:</td></tr>
+<tr><td><b>26</b></td><td>ko e a te tagnata riva movaai ite bananga matooe kona nui era</td><td>apártate de la gente mala; te haré padre de un gran pueblo que sabrá guardar mis leyes</td></tr>
+<tr><td><b>27</b></td><td>42) Kuohoroai Abrahama koia koto ona mahingo ira ananoho y Tanaana</td><td>42) Abraham se fué con su familia a vivir a la tierra de Canaam.</td></tr>
+<tr><td><b>28</b></td><td>43) Kuhinihiniroai ira a ananiho o Ehipto kuhakatuaroa ananake</td><td>43) Después los descendientes de Abrahaitf se fueron a vivir a Egipto donde los trataron como esclavos</td></tr>
+<tr><td><b>29</b></td><td>44) Hakaungaroai te Atua ia Moté kaoho koe ki tou mahingo o Ehipto</td><td>44) Entonces Dios mandó a Moisés que libertase a su pueblo y éste lo sacó del Egipto</td></tr>
+<tr><td><b>30</b></td><td>45) Irunga ite maunga Sinai, te Atua iniai ia Moté ukiroai te Atua ma au he roau ite bananga riva riva.</td><td>45) En el monte Sinaí, Dios se le apareció a Moisés y le dictó las tablas de la ley que son los diez mandamientos.</td></tr>
+<tr><td><b>31</b></td><td>46) Te heu o Abrahama te ignoa raelita kunohoroai o Paletina, hakatuuroai, etahi koua uno haka rahi ite oiré</td><td>46) Los descendientes de Abraham que se llamaban israelitas, se establecieron en Palestina donde fundaron un reino y edificaron muchas ciudades</td></tr>
+<tr><td><b>32</b></td><td>47) Te oirerahi o Paletina koua Korutarema</td><td>47) La capital de Israel se llamó Jerusalem</td></tr>
+<tr><td><b>33</b></td><td>48) Te raelita hudio, kunohoroai capihi eapihi te mata hite i Paletina</td><td>48) En Palestina vivieron muchos cientos de años los israelitas llamados también judíos</td></tr>
+<tr><td><b>34</b></td><td>49) Inoho era riva riva era tantoraroai te Atua kuriroroai te ao, kutoparoai te manu kukoarpai te tagnata</td><td>49) Cuando se portaban bien, Dios les ayudaban y triunfaban en sus guerras, tenían mucha comida y eran felices</td></tr>
+<tr><td><b>35</b></td><td>50) Inoho era rakerake kuhakatuaroai te Atua Kunaru akiroai te tagnata, he hokiroai te taua era o terua painga era e kukiroai</td><td>50) Cuando se portaban mal, Dios los castigaba y pasaban hambres y tenían que ser esclavos de otros pueblos</td></tr>
+<tr><td><b>36</b></td><td>51) Ira kuhakarere te Atua ia koma, ote me koma noai ite Atua ite nuuera ia korua e to po atu te tamaiti a te Atua mahama e oho mai hakakore ite kimonga nui nui</td><td>51) Pero Dios no dejó de cuidarlos nunca porque era el único pueblo en el mundo que conocía la verdadera ley del Señor y de este pueblo debía nacer su Hijo que vendría a borrar los pecados del mundo</td></tr>
+</table>
+</div>
+﻿<script type="text/javascript">
+            function showHide(element_id) {
+                if (document.getElementById(element_id)) { 
+                    var obj = document.getElementById(element_id); 
+                    if (obj.style.display != "block") { 
+                        obj.style.display = "block";
+                    }
+                    else obj.style.display = "none";
+                }
+                else alert("Элемент с id: " + element_id + " не найден!"); 
+            }   
+        </script>
+</body>
+</html>

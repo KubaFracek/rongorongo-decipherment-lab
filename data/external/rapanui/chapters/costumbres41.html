@@ -1,0 +1,164 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" 
+  "http://www.w3.org/TR/html4/strict.dtd"><html>
+<head>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon"/>
+<meta http-equiv="Content-Type" content="text/html; charset='utf-8'" >
+<title>
+Rapa Nui Corpus
+</title>
+<script src="http://code.jquery.com/jquery-latest.js"></script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-30089955-2', 'auto');
+  ga('send', 'pageview');
+</script>
+<style type="text/css">
+.row {cursor:pointer}
+h1 {font-family: Courier New, monospace}
+h3 {font-size:20px; font-family: Georgia, serif}
+h4 {font-family: Georgia, serif}
+p {font-family: Georgia, serif}
+A:link {color: black} 
+A:visited  {text-decoration: none;
+ color: black}
+A:active  {text-decoration: none;
+ color: black}
+A:hover  {text-decoration: none;
+ color: black;
+ cursor:pointer}
+.text{
+border: 2px solid #d2dfed;}
+.text td{
+border: 2px solid #d2dfed;
+}
+table{
+border-collapse: collapse;
+width:100%}
+td{
+padding: 8px;
+text-align: justify;
+font-family: Georgia, serif}
+.block1{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+position: fixed;
+width: 90%;
+height: 10%;
+top:0;
+left:11%;}
+.block2{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+padding-top: 2%;
+position: fixed;
+height:100%;
+width:8%;
+top:0;
+left:0;
+}
+.block3{
+background: white;
+border: solid 1px white;
+position:absolute;
+top:11%;
+height:88%;
+overflow: auto;
+width:89%;
+left:9%;}
+.reference{
+color: #2e8b57;}
+abbr{
+color:red;
+font-weight:bold;}
+.border {
+border: 2px solid;
+}
+}
+</style>
+</head>
+<body>
+<div class='block1'><h1 align="center">Rapa Nui Corpus</h1></div>
+<div class='block2' style="float:left; padding-left: 10px">
+<img src='logo.png' height=50>
+<h3><a href='http://rapanui.polycorpora.org'>Home</a></h3>
+<h3><a href='text'>Texts</a></h3>
+<h3><a href='search1'>Search</a></h3>
+</div><div class='block3' style="padding-left: 10px; padding-right: 10px">
+<p><b><a href='englert2'>List of texts</a> <a href='costumbres41or'>Original</a></b>
+<h3 align='center'>41. He Paína. <i>Fiesta de maniquí. <abbr title="En la traducción de este relato pondremos siempre el término “paína” sin traducirlo, porque significa tanto el maniquí mismo, como también la fiesta correspondiente que es fiesta de comida de pollos (ijoijoro), semejante, en cuanto a la comida a la que se describe en el capítulo 42">(5)</abbr></i></h3>
+<h4 align='center'>Referido por <a href='autores#JuanTepano'>Juan Tepano</a></h4>
+<h4 align='center'>Sebastian Englert 1939 He huru Rapanui, costumbres de la Isla de Pascua // Revista chilena de Historia y Geografía, №87, p. 217-219</h4>
+<table class="text" align='justify'>
+<tr><td><b>1</b></td><td>Te me’e he paína o te poki mo te matu’a tamaaroa, mo te matu’a tamahahine</td><td>Paína es una fiesta que celebra el hijo para su padre o para su madre</td></tr>
+<tr><td><b>2</b></td><td>He-to’o-mai te îka, te koreha, te kahi, te pe’i, te ura</td><td>(Primero) saca pescado, anguilas, atunes, pe'is, langostas</td></tr>
+<tr><td><b>3</b></td><td>He-puhi te umu</td><td>Enciende el “umu”</td></tr>
+<tr><td><b>4</b></td><td>He-vaai te hope ki te taŋata aŋa o te pa’ina</td><td>y entrega la comida a los hombres que trabajan el paína</td></tr>
+<tr><td><b>5</b></td><td>He-hakatu’u te tama o te paína, he-kaukau;</td><td>Estos levantan los palos verticales del paína y ponen los palos horizontales.</td></tr>
+<tr><td><b>6</b></td><td>he-pu’o hai mahute ahaho Ka-vari-ró ki tu’a, ki mu’a ananake kona ana pu’o hai mahute</td><td>Entonces los cubren con mahute, envolviendo (la figura) adelante y atrás; la figura entera la cubren con mahute</td></tr>
+<tr><td><b>7</b></td><td>E-aŋa-ké-ró te tama o te ariŋa, o te puoko;</td><td>Otros hacen el envarillado de la cara, de la cabeza;</td></tr>
+<tr><td><b>8</b></td><td>maori ké mo aŋa-mai i te ariŋa</td><td>son otros maestros que hacen la cabeza <abbr title="Arina es cara; pero el relator se refiere a la cabeza en general">(1)</abbr></td></tr>
+<tr><td><b>9</b></td><td>He-oti te paína, he-oti-tako’a-mai te ariŋa</td><td>Terminan el paína y la cabeza</td></tr>
+<tr><td><b>10</b></td><td>He-haha’u te rauoho kiruŋa ki te puoko hai huhuru moa, te hihi hai huhuru moa, te verevere o te ariŋa hai huhuru moa</td><td>y amarran encima de la cabeza cabellos, las cejas y la barba, usando plumas de aves para este fin</td></tr>
+<tr><td><b>11</b></td><td>He-oti, he-hakauru te ariŋa</td><td>Al fin, encajan la cabeza en el paína</td></tr>
+<tr><td><b>12</b></td><td>He-oho, he tupa i te paína;</td><td>Ahora van a llevar el paína;</td></tr>
+<tr><td><b>13</b></td><td>ki tupuaki ki te ahu ana keri te rua mo hakatu’u o te paína</td><td>al llegar cerca de un ahu excavan un hoyo para parar en él el paína</td></tr>
+<tr><td><b>14</b></td><td>Erua, maroa te parera o te rúa keri-era</td><td>El hoyo excavado tiene dos brazados de profundidad</td></tr>
+<tr><td><b>15</b></td><td>He-here te ta’ura ki te ŋao o te paína, he-haro te ta’ura, he-hakatu’u te paína</td><td>En el cuello del paína amarran una soga; la tiran para arriba y ponen de pie el paína</td></tr>
+<tr><td><b>16</b></td><td>He-û’imai te kio mo here o te ta’ura o te paína:</td><td>Se fijan en las estacas para amarrar en ellas las sogas del paína:</td></tr>
+<tr><td><b>17</b></td><td>ehá ta’ura, amu’a, atu’a, a te mata’u a te maûi;</td><td>son cuatro sogas, adelante, atrás, a la derecha y a la izquierda;</td></tr>
+<tr><td><b>18</b></td><td>ehá kio</td><td>cuatro estacas también</td></tr>
+<tr><td><b>19</b></td><td>Kioti te hakatu’u iŋanirá, apó te ŋoŋoro</td><td>Al colocar hoy el paína, se hace mañana la fiesta</td></tr>
+<tr><td><b>20</b></td><td>He-here i te moa mo te paína</td><td>Amarran los pollos para la fiesta</td></tr>
+<tr><td><b>21</b></td><td>He-oho-mai te riu, te ate atua, te êi, te ate manara mate, te koro hakaopo, te koro vaiareŋa;</td><td>Vienen los cantores del riu, del ate atuá, del êi, del ate manava mate, los bailadores de koro y de vai areŋa <abbr title="No nos, ha sido posible conseguir una descripción exacta de los diversos cantos, del koro y del vaiareŋa. Véanse en el diccionario los pocos datos que hemos logrado obtener. En el koro y vaiareŋa se canta y se baila a la vez.">(2)</abbr></td></tr>
+<tr><td><b>21</b></td><td>ananake mata he-ahotahi-mai</td><td>Todas las tribus vienen, una por una</td></tr>
+<tr><td><b>22</b></td><td>He-kai i te kai</td><td>Primero se come</td></tr>
+<tr><td><b>23</b></td><td>He oho te hoa paína, he-vaai i te kai ki te taŋata:</td><td>El dueño del paína entrega a la gente la comida:</td></tr>
+<tr><td><b>24</b></td><td>i te uhi, i te maîka, i te toa, i te kumara, ananake te îka ohaho te tai</td><td>las yamas, los plátanos, las cañas de azúcar, los camotes y todo el pescado que se ha sacado del mar</td></tr>
+<tr><td><b>25</b></td><td>He-ako-mai, he-pó, he-otea-haka-ou;</td><td>Ahora cantan, pasan cantando durante la noche y durante el día;</td></tr>
+<tr><td><b>26</b></td><td>ekó ha’uru te taŋata ako riu, ako ate atua, akoêi, ako koro, ako vaiareŋa;</td><td>no duermen los cantadores del riu, del ate atua, del êi, del koro, del vai areŋa;</td></tr>
+<tr><td><b>27</b></td><td>ehá raá o te reka o te pa’ina</td><td>son cuatro días de fiesta de paína</td></tr>
+<tr><td><b>28</b></td><td>Te poki atariki i-hakatu’u-ai i te paína mo toona matu’a, mo koro mo te matu’a tamaaroa;</td><td>El hijo mayor es el que ha levantado el paína para su padre, para festejar a su padre;</td></tr>
+<tr><td><b>29</b></td><td>moona te paina i-ó-ai</td><td>para él ha inaugurado la fiesta</td></tr>
+<tr><td><b>30</b></td><td>He-ea-hakaou-niai te rúa poki, he-ó i te paína mo nua, mo te matu’a tamahahine</td><td>Va también el segundo hijo y celebra el paína en honor de la madre <abbr title="Lo hace en otra ocasió">(1)</abbr></td></tr>
+<tr><td><b>31</b></td><td>E-uru-ró te poki hoa pa’ina atu’a o te paína ana mataki-mai</td><td>El hijo, dueño del paína, se mete por atrás en el paína, en una parte que dejaban abierta</td></tr>
+<tr><td><b>32</b></td><td>Ku-hakarere-ana te haha mo uru kiroto, mo eke, mo iri aruŋa o te kaukau</td><td>Han dejado una abertura para entrar, para subir encima de los palos horizontales</td></tr>
+<tr><td><b>33</b></td><td>He-ea kiruŋa, he-oŋa mai aroto a te haha o te paína;</td><td>El sube y se asoma por la boca del paína;</td></tr>
+<tr><td><b>34</b></td><td>he-raŋimai mo toona repahoa mo avaai i te moa hakakio ki aîa</td><td>el llama (ahora) a su amigo para entregarle los pollos de retribución</td></tr>
+<tr><td><b>35</b></td><td>E-raŋi-mai era ana vaai ki te hakakio o te oŋe, o te taû’a, o te taŋata kai, tiŋa’iŋa’i</td><td>Le entrega éstos llamándolo, para retribuirle los servicios prestados en tiempo de escasez, en tiempo de guerra, o por defensa contra hombres caníbales que querían matarlo</td></tr>
+<tr><td><b>36</b></td><td>Ko-taŋi koîa e-raŋi-mai-era, koekieki koîa e-raŋi-mai-era, e-ohu-mai-era mairoto mai te haha o te paína</td><td>Llorando lo llama, sollozando lo llama <abbr title="Llorando y sollozando, porque recuerda en este momento la penuria pasada o los peligros en que el amigo le ha servido de fensor y amparo">(2)</abbr>, gritando desde el interior de la boca del paína</td></tr>
+<tr><td><b>37</b></td><td>He-oho-mai tou kope era, repahoa era maana e-to’o tou moa hakakio era</td><td>Ese hombre, ese amigo va a recibir esos pollos de retribución (de servicios prestados)</td></tr>
+</table>
+<p>(5) En la traducción de este relato pondremos siempre el término “paína” sin traducirlo, porque significa tanto el maniquí mismo, como también la fiesta correspondiente que es fiesta de comida de pollos (ijoijoro), semejante, en cuanto a la comida a la que se describe en el capítulo 42</p>
+<p>(1) Arina es cara; pero el relator se refiere a la cabeza en general.</p>
+<p>(2) No nos, ha sido posible conseguir una descripción exacta de los diversos cantos, del koro y del vaiareŋa. Véanse en el diccionario los pocos datos que hemos logrado obtener. En el koro y vaiareŋa se canta y se baila a la vez.</p>
+<p>(1) Lo hace en otra ocasió.</p>
+<p>(2) Llorando y sollozando, porque recuerda en este momento la penuria pasada o los peligros en que el amigo le ha servido de fensor y amparo.</p>
+</div>
+﻿<script type="text/javascript">
+            function showHide(element_id) {
+                if (document.getElementById(element_id)) { 
+                    var obj = document.getElementById(element_id); 
+                    if (obj.style.display != "block") { 
+                        obj.style.display = "block";
+                    }
+                    else obj.style.display = "none";
+                }
+                else alert("Элемент с id: " + element_id + " не найден!"); 
+            }   
+        </script>
+</body>
+</html>

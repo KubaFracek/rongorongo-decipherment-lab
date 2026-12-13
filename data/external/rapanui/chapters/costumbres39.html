@@ -1,0 +1,153 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" 
+  "http://www.w3.org/TR/html4/strict.dtd"><html>
+<head>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon"/>
+<meta http-equiv="Content-Type" content="text/html; charset='utf-8'" >
+<title>
+Rapa Nui Corpus
+</title>
+<script src="http://code.jquery.com/jquery-latest.js"></script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-30089955-2', 'auto');
+  ga('send', 'pageview');
+</script>
+<style type="text/css">
+.row {cursor:pointer}
+h1 {font-family: Courier New, monospace}
+h3 {font-size:20px; font-family: Georgia, serif}
+h4 {font-family: Georgia, serif}
+p {font-family: Georgia, serif}
+A:link {color: black} 
+A:visited  {text-decoration: none;
+ color: black}
+A:active  {text-decoration: none;
+ color: black}
+A:hover  {text-decoration: none;
+ color: black;
+ cursor:pointer}
+.text{
+border: 2px solid #d2dfed;}
+.text td{
+border: 2px solid #d2dfed;
+}
+table{
+border-collapse: collapse;
+width:100%}
+td{
+padding: 8px;
+text-align: justify;
+font-family: Georgia, serif}
+.block1{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+position: fixed;
+width: 90%;
+height: 10%;
+top:0;
+left:11%;}
+.block2{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+padding-top: 2%;
+position: fixed;
+height:100%;
+width:8%;
+top:0;
+left:0;
+}
+.block3{
+background: white;
+border: solid 1px white;
+position:absolute;
+top:11%;
+height:88%;
+overflow: auto;
+width:89%;
+left:9%;}
+.reference{
+color: #2e8b57;}
+abbr{
+color:red;
+font-weight:bold;}
+.border {
+border: 2px solid;
+}
+}
+</style>
+</head>
+<body>
+<div class='block1'><h1 align="center">Rapa Nui Corpus</h1></div>
+<div class='block2' style="float:left; padding-left: 10px">
+<img src='logo.png' height=50>
+<h3><a href='http://rapanui.polycorpora.org'>Home</a></h3>
+<h3><a href='text'>Texts</a></h3>
+<h3><a href='search1'>Search</a></h3>
+</div><div class='block3' style="padding-left: 10px; padding-right: 10px">
+<p><b><a href='englert2'>List of texts</a> <a href='costumbres39or'>Original</a></b>
+<h3 align='center'>39. He maori îka. <i>Los cirujanos.</i></h3>
+<h4 align='center'>Referido por <a href='autores#JuanTepano'>Juan Tepano</a></h4>
+<h4 align='center'>Sebastian Englert 1939 He huru Rapanui, costumbres de la Isla de Pascua // Revista chilena de Historia y Geografía, №87, p. 214-216</h4>
+<table class="text" align='justify'>
+<tr><td><b>1</b></td><td>He-motu te haoa, ina kai mate</td><td>Un hombre es herido <abbr title="Lit. traducido: Es cortado un herido (herido un herido), pero no muere. La palabra “haoa” se usa en este capítulo por el relator tanto por “herida” como también por “el herido”, que se traduce más correctamente: taŋata haoa.">(2)</abbr>, pero no mortalmente</td></tr>
+<tr><td><b>2</b></td><td>He-oho te matu’a o te haoa, he-haka-uŋa ki te maori Ko Marioaoa</td><td>El padre del herido va a avisar al cirujano Marioaoa</td></tr>
+<tr><td><b>3</b></td><td>He kî-mai ko-Marioaoa:</td><td>Este le dice:</td></tr>
+<tr><td><b>4</b></td><td>“Ka-hoki, ka-tunu te ma’ea mo hakahopu o te haoa”</td><td>“¡Vuelve (a la casa) y calienta piedras para lavar la herida!”</td></tr>
+<tr><td><b>5</b></td><td>He-oho-mai Marioaoa, hevere i te mahute o te haoa, he-û’i he-hakahopu mo to’o-mai i te tu’uría matá mai roto i te haoa</td><td>Marioaoa viene (a la casa del herido), desata la venda de mahute para ver la herida y lavarla con el fin de sacar el pedazo de obsidiana</td></tr>
+<tr><td><b>6</b></td><td>He-tata ka-maitaki-ró, he-to’o-mai i te ivi, ivi o te ŋatu o te ivi heheu, ivi reherehe, mo rivariva ana kaûi hai ûáûa o te kioe</td><td>La limpia muy bien y toma una aguja, aguja hecha de la mandíbula del pez heheu, aguja flexible que se presta bien cuando se quiera suturar con vena de ratón</td></tr>
+<tr><td><b>7</b></td><td>He-kî Marioaoa ki te hoa îka:</td><td>Marioaoa dice al padre del herido:</td></tr>
+<tr><td><b>8</b></td><td>“He me’e o vaai-hía ki te tahi maori;</td><td>“¡No entregues esto a cualquier otro cirujano!</td></tr>
+<tr><td><b>9</b></td><td>maaku-ana e-hoki-mai, e-û’i”</td><td>Yo mismo volveré y veré (la herida)”</td></tr>
+<tr><td><b>10</b></td><td>Ana îka pú more o té kopú, ku-momore-ana te kokoma;</td><td>Cuando el herido tiene una cortadura en el vientre, están cortados los intestinos;</td></tr>
+<tr><td><b>11</b></td><td>e-rivariva-nó i A’Marioaoa, ana-to’o-mai i te kokoma mai roto mai te manava, ana-hakapiripiri te tahi potupotu o te kokoma, ana-kaûi hai ûáûa o te kioe, hai ivi o te ŋatu o te ivi hehe’u</td><td>entonces puede sanar sólo por arte de Marioaoa que saca los instestinos de adentro, junta los diversos cortes de los intestinos y los (cose), sutura con vena de ratón y aguja de la mandíbula del hehe’u <abbr title="Cierto pez">(1)</abbr></td></tr>
+<tr><td><b>12</b></td><td>Ekó rivariva te potu rikiriki o te kokoma ana kaûi;</td><td>No sirven los cortes chicos de los intestinos para coserlos;</td></tr>
+<tr><td><b>13</b></td><td>ana potu rivariva-nó, ka-kaûi hai ûáûa kioe</td><td>sólo los cortes buenos <abbr title="Los cortes largos">(2)</abbr> puede coser con vena de ratón</td></tr>
+<tr><td><b>14</b></td><td>He-hakahopu, he-rere i te haoa</td><td>Después lava y venda la herida</td></tr>
+<tr><td><b>15</b></td><td>Etoru raá ana mâtaki-hakaou</td><td>A los tres días la abre otra vez <abbr title="Se saca la venda">(3)</abbr></td></tr>
+<tr><td><b>16</b></td><td>He-to’o-mai i te uhi, he-ta’o, he-ootu te umu, he-maoa</td><td>Ahora toma yama, la cuece en el curanto y abre el curanto</td></tr>
+<tr><td><b>17</b></td><td>He-to’o-mai i te uhi etahi e Marioaoa-ana, he-hâŋai hai uhi ki te taŋata haoa</td><td>Marioaoa saca una yama y da de comerla al hombre herido</td></tr>
+<tr><td><b>18</b></td><td>He-kai</td><td>Este la come</td></tr>
+<tr><td><b>19</b></td><td>He-ûi Marioaoa:</td><td>Marioaoa le pregunta:</td></tr>
+<tr><td><b>20</b></td><td>“Ka-hakaroŋo, ana topa, ana oho ki tou kona kaûi-atu-era e-au?”</td><td>“¿Lo sientes cuando baja (la yama) y llega a esta parte que yo te había cosido?”</td></tr>
+<tr><td><b>21</b></td><td>He-ki-mai te taŋata haoa:</td><td>El herido le dice:</td></tr>
+<tr><td><b>22</b></td><td>“Ku-topa-rivariva-ana tou uhi-nei”</td><td>“Ha bajado bien esta yama”</td></tr>
+<tr><td><b>23</b></td><td>He-kî Marioaoa:</td><td>Dice Marioaoa:</td></tr>
+<tr><td><b>24</b></td><td>“He-riva koe”</td><td>“Estás sanando ya”</td></tr>
+<tr><td><b>25</b></td><td>He-oti; he-ea, he-hakaaroha Marioaoa, he-hoki ki toona hare</td><td>Con esto ya termina; se levanta Marioaoa, se despide y va a su casa</td></tr>
+<tr><td><b>26</b></td><td>I te toru o te raá ana-mâtaki-hakaou</td><td>Después de tres días abre otra vez la venda</td></tr>
+<tr><td><b>27</b></td><td>Koro riva-ró, ekó hoki-hakaou-mai Marioaoa</td><td>Si está bien, no viene más Marioaoa</td></tr>
+<tr><td><b>28</b></td><td>Ka-kau-atu te maori îka o Niru, te maori rivariva ko Marioaoa te iŋoa</td><td>Muchos eran los cirujanos de los Miru, pero el mejor de ellos se llamaba Marioaoa</td></tr>
+</table>
+<p>(2) Lit. traducido: Es cortado un herido (herido un herido), pero no muere. La palabra “haoa” se usa en este capítulo por el relator tanto por “herida” como también por “el herido”, que se traduce más correctamente: taŋata haoa.</p>
+<p>(1) Cierto pez.</p>
+<p>(2) Los cortes largos.</p>
+<p>(3) Se saca la venda.</p>
+</div>
+﻿<script type="text/javascript">
+            function showHide(element_id) {
+                if (document.getElementById(element_id)) { 
+                    var obj = document.getElementById(element_id); 
+                    if (obj.style.display != "block") { 
+                        obj.style.display = "block";
+                    }
+                    else obj.style.display = "none";
+                }
+                else alert("Элемент с id: " + element_id + " не найден!"); 
+            }   
+        </script>
+</body>
+</html>

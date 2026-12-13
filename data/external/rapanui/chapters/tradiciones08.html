@@ -1,0 +1,205 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" 
+  "http://www.w3.org/TR/html4/strict.dtd"><html>
+<head>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon"/>
+<meta http-equiv="Content-Type" content="text/html; charset='utf-8'" >
+<title>
+Rapa Nui Corpus
+</title>
+<script src="http://code.jquery.com/jquery-latest.js"></script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-30089955-2', 'auto');
+  ga('send', 'pageview');
+</script>
+<style type="text/css">
+.row {cursor:pointer}
+h1 {font-family: Courier New, monospace}
+h3 {font-size:20px; font-family: Georgia, serif}
+h4 {font-family: Georgia, serif}
+p {font-family: Georgia, serif}
+A:link {color: black} 
+A:visited  {text-decoration: none;
+ color: black}
+A:active  {text-decoration: none;
+ color: black}
+A:hover  {text-decoration: none;
+ color: black;
+ cursor:pointer}
+.text{
+border: 2px solid #d2dfed;}
+.text td{
+border: 2px solid #d2dfed;
+}
+table{
+border-collapse: collapse;
+width:100%}
+td{
+padding: 8px;
+text-align: justify;
+font-family: Georgia, serif}
+.block1{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+position: fixed;
+width: 90%;
+height: 10%;
+top:0;
+left:11%;}
+.block2{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+padding-top: 2%;
+position: fixed;
+height:100%;
+width:8%;
+top:0;
+left:0;
+}
+.block3{
+background: white;
+border: solid 1px white;
+position:absolute;
+top:11%;
+height:88%;
+overflow: auto;
+width:89%;
+left:9%;}
+.reference{
+color: #2e8b57;}
+abbr{
+color:red;
+font-weight:bold;}
+.border {
+border: 2px solid;
+}
+}
+</style>
+</head>
+<body>
+<div class='block1'><h1 align="center">Rapa Nui Corpus</h1></div>
+<div class='block2' style="float:left; padding-left: 10px">
+<img src='logo.png' height=50>
+<h3><a href='http://rapanui.polycorpora.org'>Home</a></h3>
+<h3><a href='text'>Texts</a></h3>
+<h3><a href='search1'>Search</a></h3>
+</div><div class='block3' style="padding-left: 10px; padding-right: 10px">
+<p><b><a href='englert1'>List of texts</a></b>
+<h3 align='center'>III. Llegada de Hotu Matu'a - Cinco de los primeros exploradores vuelven a su tierra</h3>
+<h4 align='center'>Referido por <a href='autores#AtruroTeao'>Arturo Teao</a></h4>
+<h4 align='center'>Sebastian Englert 1939 Tradiciones de la Isla de Pascua. Universidad de Chile, p. 33-37</h4>
+<table class="text" align='justify'>
+<tr><td><b>1</b></td><td>He-popohaga</td><td>Llegó la madrugada</td></tr>
+<tr><td><b>2</b></td><td>He-kî A’Ira, A’Rapareŋa:</td><td>Entonces dijo Ira y Rapareŋa:</td></tr>
+<tr><td><b>3</b></td><td>“Ka-oho, ka-oŋa te miro o te Ariki O’Hotu Matu’a!”</td><td>“¡Id a avistar el barco del rey Hotu Matu’a!”</td></tr>
+<tr><td><b>4</b></td><td>He-oho, he-oŋa, he-û’i ki Motu Nui;</td><td>Fueron y echaron un vistazo mirando hacia Motu Nui;</td></tr>
+<tr><td><b>5</b></td><td>ko te miro e-hakapipiri-ró-á ararua</td><td>ambas naves estaban juntas ahí <abbr title="La nave del Ariki (rey) Hotu Matu’a y la de la Ariki (princesa, noble) Ava Reipua, hermana de Hotu Matu’a que vino con él desde Maori">(1)</abbr></td></tr>
+<tr><td><b>6</b></td><td>He-raŋi-mai:</td><td>Entonces gritaron:</td></tr>
+<tr><td><b>7</b></td><td>“I te miro-á o te Ariki”</td><td>“¡Ahí están las naves del rey!”</td></tr>
+<tr><td><b>8</b></td><td>He-oho A’Ira, A’Raparega, he-oŋa, he-û’i mai Oroŋo ko te miro</td><td>Fueron Ira y Raparega a echar su vistazo y vieron desde Oroŋo las naves</td></tr>
+<tr><td><b>9</b></td><td>He-raŋi:</td><td>Ellos gritaron:</td></tr>
+<tr><td><b>10</b></td><td>“E haho ê! Kaíŋa kîno, kahukahu oheke mai te unu, kahukahu oheke mai te vere, kahukahu oheke ka-toe”</td><td>“¡Aló, gente que estáis en el mar afuera! Es isla mala, maleza <abbr title="Los nativos no conocen el significado exacto del término kahukahu oheke, pero suponen que es el nombre de una clase de maleza o de maleza en general">(2)</abbr> crece donde uno la arranca <abbr title="Unu y vere son términos anticuados que significan “arrancar con la raíz, desarraigar”, pero no se conoce ya exactamente la diferencia entre el uno y otro. El verbo unu es, hoy dia, beber. Hay un buen número de tales vocablos homófonos que indican influencia de dos o más idiomas en la formación del idioma rapanui.">(3)</abbr>, maleza donde uno la desarraiga, maleza es lo que sobra”</td></tr>
+<tr><td><b>11</b></td><td>He-kî te taŋata oruŋa o te miro o te Ariki:</td><td>Los hombres arriba en la nave del Rey dijeron:</td></tr>
+<tr><td><b>12</b></td><td>“Ku-raŋi mai-á A’Ira a Rapareŋa i te kî rakerake”</td><td>“Ira y Raparega gritaron dándonos malas noticias”</td></tr>
+<tr><td><b>13</b></td><td>He-kî te Ariki:</td><td>El Rey dijo:</td></tr>
+<tr><td><b>14</b></td><td>“Ka-hakahoki:</td><td>“Contestadles:</td></tr>
+<tr><td><b>15</b></td><td>Kaíŋa kîno hoki, kahukahu oheke, tai u’a ka-okooko, tai pâ-paku ka-ora”</td><td>Nuestra tierra también es mala, hay también malezas; la marea alta arrasa con todo; bajando la marea hay salvación <abbr title="Tal vez es más correcta la traducción: “Al subir el mar, arrasó con todo (produjo el hundimiento de una gran parte del Continente), al bajar el mar, hubo salvación (se salvó una parte)">(4)</abbr>”</td></tr>
+<tr><td><b>16</b></td><td>He-raŋi:</td><td>Ellos gritaron:</td></tr>
+<tr><td><b>17</b></td><td>“Kaíŋa kîno hoki, kahukahu o heke, tai u’a ka-okooko, tai pâpaku ka-ora”</td><td>“Nuestra tierra también es mala; hay también malezas; la marea alta arrasa con todo; bajando la marea hay salvación”</td></tr>
+<tr><td><b>18</b></td><td>He-kî A’Ira:</td><td>Ira dijo:</td></tr>
+<tr><td><b>19</b></td><td>“Ki a tâtou a tâtou ka-raŋi-tahaŋa-nó”</td><td>“Es inútil que gritemos” (No nos hacen caso) <abbr title="No se dejan desanimar, mientras que nosotros queremos irnos ya de este isla">(5)</abbr></td></tr>
+<tr><td><b>20</b></td><td>He-raŋi Ira:</td><td>Ira gritó:</td></tr>
+<tr><td><b>21</b></td><td>“Miro tamaaroa mo oho a Hotu Iti, miro tamahahine mo oho anei;</td><td>“La nave del Rey, que vaya por Hotu Iti, la nave de la Ariki por aquí</td></tr>
+<tr><td><b>22</b></td><td>o Hotu Matu’a te miro e-oho ará, o Ava Reipua anei”</td><td>La nave de Hotu Matu’a vaya por allá, la nave de Ava Reipua por aquí” <abbr title="No da explicación por qué aconseja a Ava Reipua ir por el camino corto y derecho a Anakena y a Hotu Matu’a dar la vuelta por la costa sureste de la isla">(6)</abbr></td></tr>
+<tr><td><b>23</b></td><td>He-raŋi Ira:</td><td>También gritó Ira:</td></tr>
+<tr><td><b>24</b></td><td>“Ahaho-á te miro ana oho; te îka kîno, te ihu roroa o Tama</td><td>“¡Bien afuera las naves, cuando van!, hay partes peligrosas, los escollos de Tama” <abbr title="Ihu roroa o Tama, cerca de Hotu iti, son escollos que se internan en el mar, lit. traducido: “narices largas”">(7)</abbr></td></tr>
+<tr><td><b>25</b></td><td>He-oho;</td><td>Se fueron (las naves);</td></tr>
+<tr><td><b>26</b></td><td>he-hakamanamana te Ariki tamaaroa Hotu Matu’a i te Hakanonoŋa</td><td>el Rey Hotu Matu’a ejerció un poder hechicero sobre Hakanonoŋa <abbr title="Parte en el mar donde tenia que pasar Ava Reipua, para que no se adelantase">(8)</abbr></td></tr>
+<tr><td><b>27</b></td><td>He-oho-mai te miro a te aro era, a te aro nei</td><td>Se vinieron las naves por el otro lado y este lado</td></tr>
+<tr><td><b>28</b></td><td>He-oŋa-mai te miro o Hotu Matu’a ki variŋa te Toremo</td><td>La nave de Hotu Matu’a se asomó ya por la vuelta de Toremo <abbr title="Dando vuelta hacia este lado (lado norte) de la isla. Toremo es un promontorio cerca del Ma’unga Parehe en Poike, llamado así según un islote en Maori. Véase Cap. VIII.">(9)</abbr></td></tr>
+<tr><td><b>29</b></td><td>He-û’i-mai te Ariki, ku-tu’u-atu-ana te miro o Ava Reipua, Ariki tamahahine, ki Motu Kau</td><td>El Rey vió que la nave de Ava Reipua, la Ariki, había llegado ya a Motu Kau <abbr title="Islote cerca de Hanga Oteo">(10)</abbr></td></tr>
+<tr><td><b>30</b></td><td>He-rutu-mai Hotu Matu’a:</td><td>Hotu Matu’a recitó (las palabras hechiceras):</td></tr>
+<tr><td><b>31</b></td><td>“Ka-hakama’u te konekone”</td><td>“¡Que la detenga el konekone!” <abbr title="Desconocido el significado de “konekone”, probablemente un espíritu">(11)</abbr></td></tr>
+<tr><td><b>32</b></td><td>He-oho-mai ki Taharoa, he-poreko te ha’aha’a roroa;</td><td>Al llegar a Taharoa salieron mucosidades vaginales <abbr title="De la mujer de Hotu Matu’a">(12)</abbr>;</td></tr>
+<tr><td><b>33</b></td><td>he-oho-mai ki Haŋa Hoonu, he-poreko te kovare; he-o’o-mai ki Anakena, he-papakina te ranu</td><td>llegaron a Haŋa Hoonu y salió</td></tr>
+<tr><td><b>34</b></td><td>el tapón mocoso; entraron en Anakena y salió el liquido amniótico</td><td></td></tr>
+<tr><td><b>35</b></td><td>He-poreko te poki a te Ariki Ava Reipua</td><td>Nació (primero) una hija de la Ariki Ava Reipua</td></tr>
+<tr><td><b>36</b></td><td>He-raŋi Hotu Matu’a, he-û’i:</td><td>Hotu Matu’a gritó para preguntar:</td></tr>
+<tr><td><b>37</b></td><td>“Tamaaha te Ariki ena?”</td><td>“¿De qué sexo es el Ariki (recién nacido)?”</td></tr>
+<tr><td><b>38</b></td><td>He-raŋi-mai te taŋata:</td><td>Los hombres contestaron:</td></tr>
+<tr><td><b>39</b></td><td>“Tamahahine”</td><td>“Es mujer”</td></tr>
+<tr><td><b>40</b></td><td>He-poreko te Ariki tamaaroa Ko Tu’u Maheke</td><td>Nació el niño Ariki Tu’u Maheke <abbr title="Hijo de la mujer de Hotu Matu’a">(13)</abbr></td></tr>
+<tr><td><b>41</b></td><td>He-raŋi-atu Ava Reipua:</td><td>Los de Ava Reipua <abbr title="Los hombres en la nave de Ava Reipua">(14)</abbr> gritaron preguntando:</td></tr>
+<tr><td><b>42</b></td><td>“Tamaaha Ariki ena?”</td><td>“De qué sexo es ese Ariki?”</td></tr>
+<tr><td><b>43</b></td><td>He-raŋi-mai Hotu Matu’a:</td><td>Hotu Matu’a contestó:</td></tr>
+<tr><td><b>44</b></td><td>“Tamaaroa”</td><td>“Es hombre”</td></tr>
+<tr><td><b>45</b></td><td>He-tomo te Ariki tamaaroa ki Hiro Moko, he-tomo te Ariki tamahahine ki Haŋa Ohiro</td><td>El rey desembarcó en Hiro Moko, la Ariki en Hanga Ohiro <abbr title="Hiro Moko y Hanga Ohiro son dos lugares en la bahía de Anakena">(15)</abbr></td></tr>
+<tr><td><b>46</b></td><td>He-kî Hotu Matu’a ki te taŋata mo haha’u o te pito o te Ariki poki tamaaroa</td><td>Hotu Matu’a mandó a llamar un hombre que fuera a amarrar el cordón umbilical del niño</td></tr>
+<tr><td><b>47</b></td><td>Ina he taŋata ma’a</td><td>No había ninguno que lo sabía hacer</td></tr>
+<tr><td><b>48</b></td><td>Iruŋa i te miro o Ava Reipua te taŋata ma’a</td><td>En el buque de Ava Reipua había un hombre que lo sabía</td></tr>
+<tr><td><b>49</b></td><td>He-kî Ava Reipua:</td><td>Ava Reipua mandó a decir:</td></tr>
+<tr><td><b>50</b></td><td>“I te taŋata ai”</td><td>“Aquí hay un hombre”</td></tr>
+<tr><td><b>51</b></td><td>He-kî A’Hotu Matu’a:</td><td>Hotu Matu’a dijo:</td></tr>
+<tr><td><b>52</b></td><td>“Ka-hakaúŋa-mai!”</td><td>“¡Mándalo acá!”</td></tr>
+<tr><td><b>53</b></td><td>He-oho-mai, he-haha’u i te pito</td><td>Vino y amarró el cordón umbilical</td></tr>
+<tr><td><b>54</b></td><td>Te iŋoa o te taŋata haha’u pito Ko Riku Vai, Kava Vai, erua iŋoa</td><td>El nombre de ese hombre es Riku Vaio Kava Vai, tenía dos nombres</td></tr>
+<tr><td><b>55</b></td><td>He-nanaŋi i te pito, he-hokí-mai, he-haha’u iho i te pito o te poki a Ava Reipua</td><td>Cortó el cordón umbilical y volvió (al barco) a amarrar en seguida el cordón umbilical de la hija de Ava Reipua</td></tr>
+<tr><td><b>56</b></td><td>He-tomo te taŋata kiuta</td><td>Los hombres desembarcaron</td></tr>
+<tr><td><b>57</b></td><td>He-aŋa i te hare, hare Tupatu’u</td><td>Hicieron una casa, la casa Tupatu’u <abbr title="Para Hotu Matu’a">(16)</abbr></td></tr>
+<tr><td><b>58</b></td><td>He-noho etahi te piere te taŋata oruŋa o te miro o Hotu Matu’a, ko te vî’e, ko te poki, ko te taŋata; etahi te piere te taŋata oruŋa o te miro Ava Reipua, ko te vî’e, ko te poki, ko te taŋata</td><td>Quedaron mil <abbr title="Los numerales ciento y mil no expresan más que “un gran número”; pues el nativo tiene un concepto numérico muy reducido y usa estos numerales para cantidades grandes o para él grandes">(17)</abbr> personas de a bordo del barco de Hotu Matu’a (en esta isla), mujeres, niños y hombres, y mil personas de a bordo del barco de Ava Reipua, mujeres, niños y hombres</td></tr>
+<tr><td><b>59</b></td><td>I-tu’u-mai-era Hotu Matu’a, i-noho-era i Anakena, he-hoki A’Ira, A’Raparega, Ko Nonoma A’Huatava, Ko U’ure A’Huatava, Ko Mako’i Riŋiriŋi ki Hiva iruŋa i te miro</td><td>Cuando Hotu Matu’a había llegado y quedado en Anakena, volvieron Ira, Rapareŋa, Nonoma A’Huatava, U’ure A’Huatava y Mako’i Riŋiriŋi al Continente en un barco</td></tr>
+<tr><td><b>60</b></td><td>He-oho te miro, he-raŋi-atu A’Riŋiriŋi:</td><td>Al irse el barco, gritó Riŋiriŋi:</td></tr>
+<tr><td><b>61</b></td><td>“Ku-ŋaroa-mai-ana hoki e au:</td><td>“Yo también lo he oído:</td></tr>
+<tr><td><b>62</b></td><td>Ko Ruhi i te rara mata’u, Ko Pú ki te rara maû’i, etahi tuitui reipá i te ŋao o te moai O’Hinariru, etahi i Te Pei-á i-ŋaro-ró-ai, evaru kaukau ekó rava’a”</td><td>Ruhi está a la derecha, Pú a la izquierda, un collar de madreperla en el cuello del moai Hinariru, otro ha quedado en Te Peí, no lo encuentran ni muchas personas juntas”</td></tr>
+<tr><td><b>63</b></td><td>He-kî A’Ira:</td><td>Ira dijo:</td></tr>
+<tr><td><b>64</b></td><td>“Koho-mai ki hoki, ki tiŋa’i i a Riŋiriŋi!”</td><td>“¡Vamos a volver, a matar a Riŋiriŋi!”</td></tr>
+<tr><td><b>65</b></td><td>He-ki U’ure:</td><td>Pero U’ure dijo:</td></tr>
+<tr><td><b>66</b></td><td>“Ina, ka-hakarere to’u hokorua, ina tâtou ekó hoki, ekó tiŋa’i;</td><td>“No, ¡deja a tu compañero ahí, no volvamos, no lo matemos,</td></tr>
+<tr><td><b>67</b></td><td>ka-hakarere-atu!”</td><td>dejémoslo ahí!”</td></tr>
+</table>
+<p>(1) La nave del Ariki (rey) Hotu Matu’a y la de la Ariki (princesa, noble) Ava Reipua, hermana de Hotu Matu’a que vino con él desde Maori.</p>
+<p>(2) Los nativos no conocen el significado exacto del término kahukahu oheke, pero suponen que es el nombre de una clase de maleza o de maleza en general.</p>
+<p>(3) Unu y vere son términos anticuados que significan “arrancar con la raíz, desarraigar”, pero no se conoce ya exactamente la diferencia entre el uno y otro. El verbo unu es, hoy dia, beber. Hay un buen número de tales vocablos homófonos que indican influencia de dos o más idiomas en la formación del idioma rapanui.</p>
+<p>(4) Tal vez es más correcta la traducción: “Al subir el mar, arrasó con todo (produjo el hundimiento de una gran parte del Continente), al bajar el mar, hubo salvación (se salvó una parte).</p>
+<p>(5) No se dejan desanimar, mientras que nosotros queremos irnos ya de este isla.</p>
+<p>(6) No da explicación por qué aconseja a Ava Reipua ir por el camino corto y derecho a Anakena y a Hotu Matu’a dar la vuelta por la costa sureste de la isla.</p>
+<p>(7) Ihu roroa o Tama, cerca de Hotu iti, son escollos que se internan en el mar, lit. traducido: “narices largas”</p>
+<p>(8) Parte en el mar donde tenia que pasar Ava Reipua, para que no se adelantase.</p>
+<p>(9) Dando vuelta hacia este lado (lado norte) de la isla. Toremo es un promontorio cerca del Ma’unga Parehe en Poike, llamado así según un islote en Maori. Véase Cap. VIII.</p>
+<p>(10) Islote cerca de Hanga Oteo.</p>
+<p>(11) Desconocido el significado de “konekone”, probablemente un espíritu.</p>
+<p>(12) De la mujer de Hotu Matu’a.</p>
+<p>(13) Hijo de la mujer de Hotu Matu’a.</p>
+<p>(14) Los hombres en la nave de Ava Reipua.</p>
+<p>(15) Hiro Moko y Hanga Ohiro son dos lugares en la bahía de Anakena.</p>
+<p>(16) Para Hotu Matu’a.</p>
+<p>(17) Los numerales ciento y mil no expresan más que “un gran número”; pues el nativo tiene un concepto numérico muy reducido y usa estos numerales para cantidades grandes o para él grandes.</p>
+</div>
+﻿<script type="text/javascript">
+            function showHide(element_id) {
+                if (document.getElementById(element_id)) { 
+                    var obj = document.getElementById(element_id); 
+                    if (obj.style.display != "block") { 
+                        obj.style.display = "block";
+                    }
+                    else obj.style.display = "none";
+                }
+                else alert("Элемент с id: " + element_id + " не найден!"); 
+            }   
+        </script>
+</body>
+</html>

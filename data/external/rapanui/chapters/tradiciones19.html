@@ -1,0 +1,198 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" 
+  "http://www.w3.org/TR/html4/strict.dtd"><html>
+<head>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon"/>
+<meta http-equiv="Content-Type" content="text/html; charset='utf-8'" >
+<title>
+Rapa Nui Corpus
+</title>
+<script src="http://code.jquery.com/jquery-latest.js"></script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-30089955-2', 'auto');
+  ga('send', 'pageview');
+</script>
+<style type="text/css">
+.row {cursor:pointer}
+h1 {font-family: Courier New, monospace}
+h3 {font-size:20px; font-family: Georgia, serif}
+h4 {font-family: Georgia, serif}
+p {font-family: Georgia, serif}
+A:link {color: black} 
+A:visited  {text-decoration: none;
+ color: black}
+A:active  {text-decoration: none;
+ color: black}
+A:hover  {text-decoration: none;
+ color: black;
+ cursor:pointer}
+.text{
+border: 2px solid #d2dfed;}
+.text td{
+border: 2px solid #d2dfed;
+}
+table{
+border-collapse: collapse;
+width:100%}
+td{
+padding: 8px;
+text-align: justify;
+font-family: Georgia, serif}
+.block1{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+position: fixed;
+width: 90%;
+height: 10%;
+top:0;
+left:11%;}
+.block2{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+padding-top: 2%;
+position: fixed;
+height:100%;
+width:8%;
+top:0;
+left:0;
+}
+.block3{
+background: white;
+border: solid 1px white;
+position:absolute;
+top:11%;
+height:88%;
+overflow: auto;
+width:89%;
+left:9%;}
+.reference{
+color: #2e8b57;}
+abbr{
+color:red;
+font-weight:bold;}
+.border {
+border: 2px solid;
+}
+}
+</style>
+</head>
+<body>
+<div class='block1'><h1 align="center">Rapa Nui Corpus</h1></div>
+<div class='block2' style="float:left; padding-left: 10px">
+<img src='logo.png' height=50>
+<h3><a href='http://rapanui.polycorpora.org'>Home</a></h3>
+<h3><a href='text'>Texts</a></h3>
+<h3><a href='search1'>Search</a></h3>
+</div><div class='block3' style="padding-left: 10px; padding-right: 10px">
+<p><b><a href='englert1'>List of texts</a></b>
+<h3 align='center'>El trabajo de los moai ma'ea y su caída</h3>
+<h4 align='center'>Referido por <a href='autores#ArturoTeao'>Arturo Teao</a></h4>
+<h4 align='center'>Sebastian Englert 1939 Tradiciones de la Isla de Pascua. Universidad de Chile, p. 79-82</h4>
+<table class="text" align='justify'>
+<tr><td><b>1</b></td><td>Te moai i-aŋa-ai e te hanau momoko</td><td>Los “hanau momoko” han hecho los moai</td></tr>
+<tr><td><b>2</b></td><td>Te moai ra’e Ko Tai Ahare Atua</td><td>El primer moai era Tai Ahare Atua</td></tr>
+<tr><td><b>3</b></td><td>Ina kai rivariva</td><td>No resultó bueno</td></tr>
+<tr><td><b>4</b></td><td>O te maori O’Miru i-aŋa te moai, ina kai rava’a</td><td>El maestro Miru lo hizo, pero no tuvi buen éxito</td></tr>
+<tr><td><b>5</b></td><td>He-kî ki te taŋata hokoono:</td><td>Entonces dijo a seis hombres compañeros:</td></tr>
+<tr><td><b>6</b></td><td>“Ka-oho korua aono ki Te Veravera, ki te hare o Kave Heke o Marama, Marama o Tu’u</td><td>“¡Id los seis a Te Veravera, a la casa de Kave Heke de la tribu Marama, un Marama viviente en el lado Norte</td></tr>
+<tr><td><b>7</b></td><td>Ka-kî ki a Kave Heke, koîa te maori:</td><td>Preguntadle a Kave Heke – pues él es maestro:</td></tr>
+<tr><td><b>8</b></td><td>“Pehé te aŋaŋa o te moai?”</td><td>“¿Cómo se trabaja el moai?”</td></tr>
+<tr><td><b>9</b></td><td>He-oho-mai aono ŋáîo, he-tu’u ki te hare o Kave Heke</td><td>Los seis mozos fueron y llegaron a la casa de Kave Heke</td></tr>
+<tr><td><b>10</b></td><td>He-û’i-mai Kave Heke ko te repa riva hokoono:</td><td>Este vió los seis jóvenes compañeros y dijo:</td></tr>
+<tr><td><b>11</b></td><td>“I-á te repa riva!”</td><td>“¡Aquí vienen lindos mozos!”</td></tr>
+<tr><td><b>12</b></td><td>He-aroha te repa riva:</td><td>Los jóvenes le saludaron:</td></tr>
+<tr><td><b>13</b></td><td>“E korohua, hé koe?”</td><td>“Aló, viejo!”</td></tr>
+<tr><td><b>14</b></td><td>He-kî-mai Kave Heke:</td><td>Kave Heke contestó:</td></tr>
+<tr><td><b>15</b></td><td>“I au, kohomai korua ko ŋa kope!”</td><td>“Aquí estoy, bienvenidos seáis vosotros, jóvenes!”</td></tr>
+<tr><td><b>16</b></td><td>He-ea Kave Heke, he-ká i te umu</td><td>Kave Heke salió de la casa y encendió un curanto</td></tr>
+<tr><td><b>17</b></td><td>He-ahiahi, he-maoa, he-hakaúru;</td><td>En la tarde, lo destapó y llevó adentro, diciendo:</td></tr>
+<tr><td><b>18</b></td><td>ai ka-to’o, ka-kai mo hatu o mahaki</td><td>Tomandlo y comed, para que tengáis éxito en el trabajo”</td></tr>
+<tr><td><b>19</b></td><td>He-kî tou ŋáîo era eono;</td><td>Los jóvenes, esos seis, dijeron:</td></tr>
+<tr><td><b>20</b></td><td>“Ku-aŋiaŋi-á”</td><td>“Ya sabe (por qué hemos venido)”</td></tr>
+<tr><td><b>21</b></td><td>He-momoe i te pó, he-ûi Kave Heke:</td><td>Se acostaron en la noche y Kave Heke preguntó:</td></tr>
+<tr><td><b>22</b></td><td>“Ai, ai, ai, pehé korua ko ŋa kope i-oho-mai-ena?”</td><td>“Ay, ay, ay cómo habéis venido aquí, jóvenes?”</td></tr>
+<tr><td><b>23</b></td><td>He-uŋa-mai matou e te ho’ou, e Miru A’Hotu ki a koe</td><td>“Nos mandó el compañero Miru A’Hotu donde ti”</td></tr>
+<tr><td><b>24</b></td><td>He-ûi A’Kave Heke:</td><td>Kave Heke preguntó:</td></tr>
+<tr><td><b>25</b></td><td>“Ki te aha?”</td><td>“¿Para qué?”</td></tr>
+<tr><td><b>26</b></td><td>“Ki te aŋaŋa o te moai</td><td>“Por el trabajo de los moai</td></tr>
+<tr><td><b>27</b></td><td>Pehé te aŋahaŋa o te moai?”</td><td>¿Cómo se hace el trabajo de los moai?”</td></tr>
+<tr><td><b>28</b></td><td>Ina he reo kai rere o Kave Heke</td><td>Kave Heke no contestó ni una palabra</td></tr>
+<tr><td><b>29</b></td><td>He-moe i te pó, ka-potahi raá, ka-porua raá; ko te potoru raá i-aroha-ai</td><td>Se acostaron, pues, en la noche y así pasó un día, el segundo día y al tercer día se despidieron (los jóvenes)</td></tr>
+<tr><td><b>30</b></td><td>He-kî Kave Heke:</td><td>Pero Kave Heke les dijo:</td></tr>
+<tr><td><b>31</b></td><td>“Ka-noho anirá”</td><td>“¡Quedaos ahora todavía!”</td></tr>
+<tr><td><b>32</b></td><td>He-ká i te umu, he-maoa i te popohaŋa, he-hâŋao, he-aroha</td><td>El hizo un curanto y al amanecer lo destapó, les dió de comer y los despidió</td></tr>
+<tr><td><b>33</b></td><td>He-ea-mai tou ŋaŋata eono mai roto mai te hare kihaho, he-oho a te ara, he-tu’u ki te aro o te ma’ea Kihikihi</td><td>Los seis hombres salieron de la casa y yendo por el camino llegaron frente a la piedra de Kihikihi</td></tr>
+<tr><td><b>34</b></td><td>He-ea A’Kave Heke ki te tara o te hare, he-raŋi-mai:</td><td>Kave Heke salió hasta la esquina de su casa y gritó:</td></tr>
+<tr><td><b>35</b></td><td>“E kau-á repa ê!</td><td>“¡Eh, jóvenes,</td></tr>
+<tr><td><b>36</b></td><td>Ka-noho, ka-hakaroŋo-mai ki te vanaŋa, ka-raŋi-atu-ena au, e-hakaroŋo-rivariva-mai!”</td><td>esperad, escuchad a lo que os digo, escuchadme bien!”</td></tr>
+<tr><td><b>37</b></td><td>He-kîkî aono:</td><td>Los seis dijeron entre sí:</td></tr>
+<tr><td><b>38</b></td><td>“Ka-noho tâtou ki raŋi-mai te ho’ou A’Kave Heke!”</td><td>“Esperamos todos, pues el compañero Kave Heke nos hablará”</td></tr>
+<tr><td><b>39</b></td><td>He-nonoho, he-raŋi-mai Kave Heke:</td><td>Se quedaron y Kave Heke les gritó:</td></tr>
+<tr><td><b>40</b></td><td>“Ka-oho, e-kî ki te ho’ou ki a Miru A’Hotu ki a Taŋi Teako A’Hotu, iraro i akorua-ana te moai!”</td><td>“Id y decid al compañero Miru A’Hotu y a Taŋi Teako A’Hotu <abbr title="Estos dos eran escultores de estatuas">(1)</abbr>, abajo en vosotros está el moai” (el secreto de hacer bien el moai) <abbr title="En el miembro, es decir, en el sexo que se debe dar a conocer también en un moai; ahí está el secreto de hacer una perfecta figura humana">(2)</abbr></td></tr>
+<tr><td><b>41</b></td><td>He-oho, he-hipa etahi kope, he-mimi</td><td>Ellos se fueron y uno pasó al lado (del camino) a orinar</td></tr>
+<tr><td><b>42</b></td><td>He-raŋi:</td><td>Entonces clamó:</td></tr>
+<tr><td><b>43</b></td><td>“Ná iraro i a korua-ana ka-û’i, ka-û’i, ahara ka-ta’e haaki-mai te ho’ou A’Kave Heke;</td><td>“¡Ahí abajo en vosotros fijaos! <abbr title="En este momento de orinar comprendió a qué se refería Kave Heke">(3)</abbr> Ya sé por qué Kave Heke no nos ha explicado más,</td></tr>
+<tr><td><b>44</b></td><td>me’e rakerake, he kinoŋa, oíra i-ta’e-haaki-mai-ai”</td><td>pues es cosa mala, el miembro, por eso no nos ha ex plicado (más)”</td></tr>
+<tr><td><b>45</b></td><td>He-oho, he-tu’u ki te Rano Rarako</td><td>Se fueron y llegaron al Rano Rarako</td></tr>
+<tr><td><b>46</b></td><td>He-ûi-mai te matato’a:</td><td>El maestro les preguntó:</td></tr>
+<tr><td><b>47</b></td><td>“Pehé korua ŋa kope?”</td><td>“¿Cómo les fué, jóvenes?”</td></tr>
+<tr><td><b>48</b></td><td>He-kî ki a Miru:</td><td>Ellos dijeron a Miru:</td></tr>
+<tr><td><b>49</b></td><td>“Ka-tata-oho-mai matou</td><td>“Hemos venido aquí,</td></tr>
+<tr><td><b>50</b></td><td>I-raŋi-mai-ai te ho’ou A’Kave Heke:</td><td>pues el compañero Kave Heke nos ha dicho: Id y decid:</td></tr>
+<tr><td><b>51</b></td><td>Ka-oho, ka kî iraro i akorua-ana te moai!”</td><td>Abajo en vosotros está el secreto de hacer moai!”</td></tr>
+<tr><td><b>52</b></td><td>He-kî te taŋata aŋa moai:</td><td>El maestro escultor dijo ahora a los hombres:</td></tr>
+<tr><td><b>53</b></td><td>“Ka-pa’o te moai, ka-aŋa!”</td><td>“¡Cortad la piedra y trabajad un moai!”</td></tr>
+<tr><td><b>54</b></td><td>He-aŋa etahi moai tamaaroa, etahi moai tamahahine</td><td>Hicieron un moai de hombre y otro de mujer</td></tr>
+<tr><td><b>55</b></td><td>He-rivariva te moai</td><td>Resultaron bonitos los moai</td></tr>
+<tr><td><b>56</b></td><td>He-koa</td><td>Se alegraron los hombres</td></tr>
+<tr><td><b>57</b></td><td>He-oti te moai tamaaroa, te moai tamahahine</td><td>Al terminar el moai masculino y femenino,</td></tr>
+<tr><td><b>58</b></td><td>He-ma’u, he-hoa kihaho ki te tai</td><td>los llevaron y botaron al mar</td></tr>
+<tr><td><b>59</b></td><td>He-hoki-mai, he-aŋa-hakaou i te moai Ko Te Tokaŋa, he-aŋa i te moai Ko Toŋa Riki, he-aŋa i te moai Ko Piro Piro, he-aŋa ananake, ananake te moai</td><td>Volvieron e hicieron otro moai, llamado Te Tokaŋa; después hicieron el moai Toŋa Riki, el moai Piro Piro, y así hicieron todos los moai</td></tr>
+<tr><td><b>60</b></td><td>He-ma’u kiruŋa ki te hu pâpaku mo tiaki o te avaŋa o te ahu pâpaku, mo ira i-aŋa-ai</td><td>Los llevaan encima de los ahi de los muertos para que vigilaran los nichos de los mausoleums; para eso los hicieron</td></tr>
+<tr><td><b>61</b></td><td>He-kî:</td><td>Los hombres dijeron:</td></tr>
+<tr><td><b>62</b></td><td>“Ana i-mate A’Kave Heke, ina ekó aŋiaŋi-mai te aŋaŋa o te moai ma’ea”</td><td>“Si Kave Heke hubiera muerto, no sabríamos cómo se trabajan los moai de piedra”</td></tr>
+<tr><td><b>63</b></td><td>Etahi nuahine ká umu mo te taŋata aŋa moai;</td><td>Había una vieja para hacer el curanto para los trabajadores de los moai;</td></tr>
+<tr><td><b>64</b></td><td>ka-rau, ka-rau, ka-piere, ka-piere te taŋata aŋa moai</td><td>muchos eran estos trabajadores</td></tr>
+<tr><td><b>65</b></td><td>Ananake te raá e-tahu-era te nuahine ká unu mo te taŋata aŋa moai</td><td>Día tras día preparaba esa vieja cocinera el curanto para los trabajadores</td></tr>
+<tr><td><b>66</b></td><td>I-tu’u-era ki te tahi raá, kai tu’u-hia-mai te nuahine ká umu</td><td>Cierto día la vieja cocinera no llegó con la demás gente (a comer)</td></tr>
+<tr><td><b>67</b></td><td>I-maia-ró-ai i te umu e te taŋata; umu ura</td><td>Los hombres abrieron el curanto, curanto de langostas</td></tr>
+<tr><td><b>68</b></td><td>He-kai</td><td>y lo comieron</td></tr>
+<tr><td><b>69</b></td><td>He-tu’u-mai te nuahine</td><td>Después llegó la vieja</td></tr>
+<tr><td><b>70</b></td><td>He-û’i, ku-maoa-á te umu, kai toe te ura, i-kai-tahi-nó e te taŋata, he-pa’e</td><td>Vió que el curanto había sido abierto y que no sortaba langosta; pues los hombres habían comido todo y acabado con la comida</td></tr>
+<tr><td><b>71</b></td><td>Ina kai vaai i te kai mo te nuahine ká umu</td><td>No dieron de comer a la vieja</td></tr>
+<tr><td><b>72</b></td><td>He-taŋi te nuahihe, he-raŋi ki te moai:</td><td>Ella lloró y gritó hacia los moai:</td></tr>
+<tr><td><b>73</b></td><td>“Ka-papaŋaha’a korua ko ŋa kope, ka-hihiŋa kiraro!”</td><td>“¡Muchachos, caed abajo con todo vuestro peso!”</td></tr>
+<tr><td><b>74</b></td><td>He-hihiŋa te moai</td><td>Cayeron los moai</td></tr>
+</table>
+<p>(1) Estos dos eran escultores de estatuas.</p>
+<p>(2) En el miembro, es decir, en el sexo que se debe dar a conocer también en un moai; ahí está el secreto de hacer una perfecta figura humana.</p>
+<p>(3) En este momento de orinar comprendió a qué se refería Kave Heke.</p>
+</div>
+﻿<script type="text/javascript">
+            function showHide(element_id) {
+                if (document.getElementById(element_id)) { 
+                    var obj = document.getElementById(element_id); 
+                    if (obj.style.display != "block") { 
+                        obj.style.display = "block";
+                    }
+                    else obj.style.display = "none";
+                }
+                else alert("Элемент с id: " + element_id + " не найден!"); 
+            }   
+        </script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" 
+  "http://www.w3.org/TR/html4/strict.dtd"><html>
+<head>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon"/>
+<meta http-equiv="Content-Type" content="text/html; charset='utf-8'" >
+<title>
+Rapa Nui Corpus
+</title>
+<script src="http://code.jquery.com/jquery-latest.js"></script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-30089955-2', 'auto');
+  ga('send', 'pageview');
+</script>
+<style type="text/css">
+.row {cursor:pointer}
+h1 {font-family: Courier New, monospace}
+h3 {font-size:20px; font-family: Georgia, serif}
+h4 {font-family: Georgia, serif}
+p {font-family: Georgia, serif}
+A:link {color: black} 
+A:visited  {text-decoration: none;
+ color: black}
+A:active  {text-decoration: none;
+ color: black}
+A:hover  {text-decoration: none;
+ color: black;
+ cursor:pointer}
+.text{
+border: 2px solid #d2dfed;}
+.text td{
+border: 2px solid #d2dfed;
+}
+table{
+border-collapse: collapse;
+width:100%}
+td{
+padding: 8px;
+text-align: justify;
+font-family: Georgia, serif}
+.block1{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+position: fixed;
+width: 90%;
+height: 10%;
+top:0;
+left:11%;}
+.block2{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+padding-top: 2%;
+position: fixed;
+height:100%;
+width:8%;
+top:0;
+left:0;
+}
+.block3{
+background: white;
+border: solid 1px white;
+position:absolute;
+top:11%;
+height:88%;
+overflow: auto;
+width:89%;
+left:9%;}
+.reference{
+color: #2e8b57;}
+abbr{
+color:red;
+font-weight:bold;}
+.border {
+border: 2px solid;
+}
+}
+</style>
+</head>
+<body>
+<div class='block1'><h1 align="center">Rapa Nui Corpus</h1></div>
+<div class='block2' style="float:left; padding-left: 10px">
+<img src='logo.png' height=50>
+<h3><a href='http://rapanui.polycorpora.org'>Home</a></h3>
+<h3><a href='text'>Texts</a></h3>
+<h3><a href='search1'>Search</a></h3>
+</div><div class='block3' style="padding-left: 10px; padding-right: 10px">
+<p><b><a href='englert1'>List of texts</a></b>
+<h3 align='center'>1. Makemake. <i> Génesis. </i></h3>
+<h4 align='center'>Relación hecha por <a href='autores#JuanTepano'>Arturo Teao (leproso)</a></h4>
+<h4 align='center'>Sebastian Englert 1939 Tradiciones de la Isla de Pascua. Universidad de Chile, p. 17-18</h4>
+<table class="text" align='justify'>
+<tr><td><b>1</b></td><td>He-noho Makemake hokotahi-nó,</td><td>Makemake estaba solo;</td></tr>
+<tr><td><b>2</b></td><td>ina kui riva</td><td>esto no era bueno</td></tr>
+<tr><td><b>3</b></td><td>He-to’o-mai i te kaha vai, he-û’i aroto a te kaha vai</td><td>El tomó un calabacino <abbr title="Kaha, calabaza, calabacino, que sirve de depósito o vasija de agua">(1)</abbr> con agua y miró adentro</td></tr>
+<tr><td><b>4</b></td><td>He-o’o te kohu o Makemake kiroto ki te vai</td><td>Entonces la sombra do Makemake <abbr title="Su imagen reflejada en el agua">(2)</abbr>, entró en el agua</td></tr>
+<tr><td><b>5</b></td><td>He-û’i Makemake, ko toona kohu ariŋa ku-o’o-á kiroto ki te vai</td><td>Makemake vió como la sombra de su rostro había entrado en el agua</td></tr>
+<tr><td><b>6</b></td><td>He-kî Makemake, he-aroha ki toona kohu:</td><td>Makemake saludó su propia sombra, diciendo:</td></tr>
+<tr><td><b>7</b></td><td>“Aûé ropa ê!</td><td>“¡Salve, joven,</td></tr>
+<tr><td><b>8</b></td><td>Ka-maitaki koe ki a au”</td><td>qué hermoso eres, parecido a mí!”</td></tr>
+<tr><td><b>9</b></td><td>He-papakina-mai te manu ki te hoto mata’u o Makemake</td><td>Un pájaro se posó de golpe sobre el hombro derecho de Makemake</td></tr>
+<tr><td><b>10</b></td><td>He-veveri Makemake, he-û’i me’e ŋutu, me’e kará, me’e huruhuru</td><td>Este se asustó, viendo que era un ser con pico, alas y plumas</td></tr>
+<tr><td><b>11</b></td><td>He-to’o-mai e Makemake, he-hakapiri, he-hakarere</td><td>Tomó a los dos (sombra y pájaro) y los dejó juntos</td></tr>
+<tr><td><b>12</b></td><td>[He poki atariki te kohu o Makemake].</td><td>[La sombra de Makemake era su hijo primogénito] <abbr title="Véase la Introducción">(3)</a>.</td></tr>
+<tr><td><b>13</b></td><td>He-noho, he-mana’u Makemake mo aŋa i te taŋata, mo tu’u peîa, mo rere-mai o te reo, mo vanavanaŋa.</td><td>Después de un tiempo pensó Makemake en crear al hombre que fuera igual a El, que hablara y conversara.</td></tr>
+<tr><td><b>14</b></td><td>He-tuki Makemake kiroto ki te ma’ea;</td><td>Makemako fecundizó la piedra;</td></tr>
+<tr><td><b>15</b></td><td>Ina kai rivariva, ihoiho ki komea, me’e rakerake.</td><td>no hubo resultado... <abbr title="Ihoiho ki komea es una frase cuyo significado es desconocido hoy día. Esta es una prueba de la originalidad del texto.">(4)</abbr>, cosa mal hecha.</td></tr>
+<tr><td><b>16</b></td><td>He-tuki-hakaou kiroto ki te vai,</td><td>Entonces fecundizó el agua;</td></tr>
+<tr><td><b>17</b></td><td>i-ava, i-paroparoko</td><td>no resultó el trabajo, salieron sólo los peces “paroko” <abbr title="Paroko, cierto pez pequeño; paroparoko = salir muchos pececillos paroko">(5)</abbr></td></tr>
+<tr><td><b>18</b></td><td>He-tuki-hakaou Makemake ki-roto ki te oone rapo</td><td>(Al fin) fecundizó Makemake greda colorada</td></tr>
+<tr><td><b>19</b></td><td>He-poreko-mai te taŋata</td><td>De ahí nació el hombre</td></tr>
+<tr><td><b>20</b></td><td>He-û’i Makemake, ku-rivariva-á.</td><td>Makemake vió que estaba bien hecho.</td></tr>
+<tr><td><b>21</b></td><td>He-û’i-hakaou Makemake, kai riva, i-horeko</td><td>Otra vez miró Makemake y vió que no estaba bien, pues estaba solitario (el hombre)</td></tr>
+<tr><td><b>22</b></td><td>He-hakahaúru i te taŋata iroto i te hare</td><td>Entonces hizo dormir al hombre en la casa</td></tr>
+<tr><td><b>23</b></td><td>Ki haúru, he-oho-atu te Atua A’Makemake, he-tuki kiroto ki te ka-vakava o te kaokao maû’i</td><td>Al quedar éste dormido, fué Makemake y fecundizó sus costillas del lado izquierdo</td></tr>
+<tr><td><b>24</b></td><td>He-poreko-mai te vî’e</td><td>De ahí nació la mujer</td></tr>
+<tr><td><b>25</b></td><td>He-kî A’Makemake:</td><td>Makemake les dijo:</td></tr>
+<tr><td><b>26</b></td><td>“Vivina, vivina, hakapiro, e-ahu-ê!”</td><td>“Vivina, vivina, hakapiro, e ahuê!” <abbr title="Ni el relator mismo ni otros nativos a quienes hemos consultado, saben lo que significan estas palabras de Makemake. Creen que los términos hakapiro (hacer pudrir) y ahu (sepultura) indican que se trata de una sentencia de mortalidad humana. El término “vivina” es, hoy día, desconocido y, por lo tanto, prueba de la originalidad del texto.">(6)</abbr></td></tr>
+</table>
+<p>(1) Kaha, calabaza, calabacino, que sirve de depósito o vasija de agua.</p>
+<p>(2) Su imagen reflejada en el agua.</p>
+<p>(3) Véase la Introducción.</p>
+<p>(4) Ihoiho ki komea es una frase cuyo significado es desconocido hoy día. Esta es una prueba de la originalidad del texto.</p>
+<p>(5) Paroko, cierto pez pequeño; paroparoko = salir muchos pececillos paroko.</p>
+<p>(6) Ni el relator mismo ni otros nativos a quienes hemos consultado, saben lo que significan estas palabras de Makemake. Creen que los términos hakapiro (hacer pudrir) y ahu (sepultura) indican que se trata de una sentencia de mortalidad humana. El término “vivina” es, hoy día, desconocido y, por lo tanto, prueba de la originalidad del texto.</p>
+</div>
+﻿<script type="text/javascript">
+            function showHide(element_id) {
+                if (document.getElementById(element_id)) { 
+                    var obj = document.getElementById(element_id); 
+                    if (obj.style.display != "block") { 
+                        obj.style.display = "block";
+                    }
+                    else obj.style.display = "none";
+                }
+                else alert("Элемент с id: " + element_id + " не найден!"); 
+            }   
+        </script>
+</body>
+</html>

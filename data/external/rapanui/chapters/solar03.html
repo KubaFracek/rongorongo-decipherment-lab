@@ -1,0 +1,165 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" 
+  "http://www.w3.org/TR/html4/strict.dtd"><html>
+<head>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon"/>
+<meta http-equiv="Content-Type" content="text/html; charset='utf-8'" >
+<title>
+Rapa Nui Corpus
+</title>
+<script src="http://code.jquery.com/jquery-latest.js"></script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-30089955-2', 'auto');
+  ga('send', 'pageview');
+</script>
+<style type="text/css">
+.row {cursor:pointer}
+h1 {font-family: Courier New, monospace}
+h3 {font-size:20px; font-family: Georgia, serif}
+h4 {font-family: Georgia, serif}
+p {font-family: Georgia, serif}
+A:link {color: black} 
+A:visited  {text-decoration: none;
+ color: black}
+A:active  {text-decoration: none;
+ color: black}
+A:hover  {text-decoration: none;
+ color: black;
+ cursor:pointer}
+.text{
+border: 2px solid #d2dfed;}
+.text td{
+border: 2px solid #d2dfed;
+}
+table{
+border-collapse: collapse;
+width:100%}
+td{
+padding: 8px;
+text-align: justify;
+font-family: Georgia, serif}
+.block1{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+position: fixed;
+width: 90%;
+height: 10%;
+top:0;
+left:11%;}
+.block2{
+background: #d2dfed; /* Old browsers */
+background: -moz-linear-gradient(-45deg, #d2dfed 0%, #c8d7eb 26%, #bed0ea 51%, #a6c0e3 51%, #afc7e8 62%, #bad0ef 75%, #99b5db 88%, #799bc8 100%); /* FF3.6+ */
+background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#d2dfed), color-stop(26%,#c8d7eb), color-stop(51%,#bed0ea), color-stop(51%,#a6c0e3), color-stop(62%,#afc7e8), color-stop(75%,#bad0ef), color-stop(88%,#99b5db), color-stop(100%,#799bc8)); /* Chrome,Safari4+ */
+background: -webkit-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Chrome10+,Safari5.1+ */
+background: -o-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* Opera 11.10+ */
+background: -ms-linear-gradient(-45deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* IE10+ */
+background: linear-gradient(135deg, #d2dfed 0%,#c8d7eb 26%,#bed0ea 51%,#a6c0e3 51%,#afc7e8 62%,#bad0ef 75%,#99b5db 88%,#799bc8 100%); /* W3C */
+padding-top: 2%;
+position: fixed;
+height:100%;
+width:8%;
+top:0;
+left:0;
+}
+.block3{
+background: white;
+border: solid 1px white;
+position:absolute;
+top:11%;
+height:88%;
+overflow: auto;
+width:89%;
+left:9%;}
+.reference{
+color: #2e8b57;}
+abbr{
+color:red;
+font-weight:bold;}
+.border {
+border: 2px solid;
+}
+}
+</style>
+</head>
+<body>
+<div class='block1'><h1 align="center">Rapa Nui Corpus</h1></div>
+<div class='block2' style="float:left; padding-left: 10px">
+<img src='logo.png' height=50>
+<h3><a href='http://rapanui.polycorpora.org'>Home</a></h3>
+<h3><a href='text'>Texts</a></h3>
+<h3><a href='search1'>Search</a></h3>
+</div><div class='block3' style="padding-left: 10px; padding-right: 10px">
+<p><b><a href='solar'>List of texts</a></b>
+<h3 align='center'><i>Te poki Rapanui.</i> El Niño pascuense.</h3>
+<h3 align='center'><i>Etoru Pene.</i> Parte Tercera.</h3>
+<h4 align='center'>Jose Ignacio Vives Solar 1923 Te poki Rapanui. Santiago de Chile p. 24-33</h4>
+<table class="text" align='justify'>
+<tr><td><b>1</b></td><td>51) Otetauerá o teue kuagniagni ana i Europa, kona i Asia, painga o te papakina i Afrika</td><td>51) Antiguamente la gente civilizada sólo conocía la Europa, parte del Asia y el Norte de Africa</td></tr>
+<tr><td><b>2</b></td><td>52) Otetauera ai ka, hevaheva nó ananake tagnata hove hemea ona hora noa te kainga</td><td>52) Entonces todos creían que la tierra era plana</td></tr>
+<tr><td><b>3</b></td><td>53) Kuohoroai ai etahi atua hiva taliani ka Kristobal Kolon kumanauroai te kainga mee viriviri</td><td>53) Hubo un marino italiano llamado Cristóbal Colón que pensó que el mundo era redondo</td></tr>
+<tr><td><b>4</b></td><td>54) Kukiroai:</td><td>54) Decía:</td></tr>
+<tr><td><b>5</b></td><td>kuohoroai irunga ite poe poe aruhaho kumimiroroai itekainga Kutomoa i Asia</td><td>navegando de Europa hacia el Oeste daré la vuelta al mundo y llegaré al Asia</td></tr>
+<tr><td><b>6</b></td><td>55) Kuohoroai kite tuagnata ho nui ite miro moona mooho</td><td>55) Como era pobre y no tenía buque visitó a los principales reyes de Europa para que le prestasen una goleta para hacer el viaje</td></tr>
+<tr><td><b>7</b></td><td>56) Ananake tagnata ite i kakai moona e heva peaha</td><td>56) En todas partes se reían de él y lo creían loco</td></tr>
+<tr><td><b>8</b></td><td>57) He ariki vahine o pañole ka Itabela katolika i hakarongomai kite heva kutooroai itoona rei pipipipi mohakehere etoru miro</td><td>57) La reina de España llamada Isabel la Católica, le creyó y vendió sus alhajas para comprar tres goletas</td></tr>
+<tr><td><b>9</b></td><td>58) Kumaoa kutooroa ite miro kuvaairoa ite miro ki te Kolon caoho anatikea e koe te kainga mata nura he haka tuu koe ite reva pañola</td><td>58) Se las prestó a Colón para que hiciese el viaje con la condición de que todas las islas que encontrase fuesen para España</td></tr>
+<tr><td><b>10</b></td><td>59) Ite toru raa o Horaiti ite tau 1492 kueroi a Kolon mai inua mai te anga a Palos o Pañole kungoroai e toru miro rikiriki te ignoa «La Santa María» te ignoa «La Pinta» te ignoa «La Niña»</td><td>59) El 3 de Agosto del año 1492 salió Colón del puerto de Palos en España, al mando de tres goletas que se llamaban «La Santa María», «La Pinta» y «La Niña»</td></tr>
+<tr><td><b>11</b></td><td>60) Rorirohai ite poihu ihu a luhihaho kuhakato paroai ite kahu</td><td>60) Puso proa al Oeste y largó sus velas</td></tr>
+<tr><td><b>12</b></td><td>61) I ohoera Kuohoroai, kuroaroaroai kutuuuroai kiva enga era kumatakunroai te mahingo o te miro kukiroai matu kihoki atua</td><td>61) Después de haber navegado más de mil leguas sin ver tierras, los marineros tuvieron miedo y querían volverse</td></tr>
+<tr><td><b>13</b></td><td>62) Kukiroai Kolon e Kanalepa totoruno va atoe a tatou mooho anatae ite keamai e hoki tatou atua</td><td>62) Colón les dijo que tuviesen paciencia tres días más. Si a los tres días no veían islas se volvían</td></tr>
+<tr><td><b>14</b></td><td>63) Ite pomaraa ite keai te motu a hipié o Antillas kutoparoai ite ignoa San Salvador</td><td>63) Dos días después el 12 de Octubre del año 1492 llegaron a una isla del archipiélago de las Antillas que Colón le puso «San Salvador»</td></tr>
+<tr><td><b>15</b></td><td>64) I niera itikea Amerika</td><td>64) Y así quedó descubierta la América</td></tr>
+<tr><td><b>16</b></td><td>65) Kukinihiniroai haka ungaroai ite mirounai</td><td>65) En la América sólo vivían indios salvajes</td></tr>
+<tr><td><b>17</b></td><td>o Europa haka magnaro ite indio kunohoroai irá</td><td>Luego vinieron buques de los países de Europa a enseñar indios y vivir en América</td></tr>
+<tr><td><b>18</b></td><td>66) Kuohoroai te paratane toroai i Armerika o Papakina kuenai hoki panola kutoroai y Mehiko, Amerika o baenga Amerika puhi orongo, ina kai to o Brasil.</td><td>66) Los ingleses se tomaron la América del Norte, los españoles Méjico, la América del Centro y la América del Sur menos Brasil</td></tr>
+<tr><td><b>19</b></td><td>Portugueses ne too o Brasil.</td><td>Brasil que se tomaron los portugueses.</td></tr>
+<tr><td><b>20</b></td><td>67) Kuohoroai etahi matau o te panola ignoa Pedro Valdivia, kuturoai kia Chile</td><td>67) El capitán español Pedro de Valdivia fué el primero que vino con sus soldados a conquistar a Chile</td></tr>
+<tr><td><b>21</b></td><td>68) Ite angahuru mahana o te Hetu Upu ite tau 1541 hakaturoai puhuapa o Santiago</td><td>68) El 12 de Febrero del año 1541 fundó la ciudad de Santiago</td></tr>
+<tr><td><b>22</b></td><td>69) Kutaunroai ta taua ara rua koté indios araukanos</td><td>69) Tuvo que pelear mucho con los indios chilenos que se llaman araucanos</td></tr>
+<tr><td><b>23</b></td><td>70) Etahi taua kutignairoia o Petero Valdivia</td><td>70) En una batalla los araucanos dieron muerte a Pedro de Valdivia</td></tr>
+<tr><td><b>24</b></td><td>71) Te indio araukano guagnata guognotahanga a ananake Amerika</td><td>71) Los araucanos eran los indios más valientes de toda la América</td></tr>
+<tr><td><b>25</b></td><td>72) Kunohoroai te araukano baengo o Chile he ea mai etignai ite panola irunga ite raua kona</td><td>72) Vivían en el Sur de Chile y mataban a todos los españoles que entraban a sus tierras</td></tr>
+<tr><td><b></b></td><td>* * *</td><td>* * *</td></tr>
+<tr><td><b>26</b></td><td>73) E toru te angahuru te tau panola coiá te hatu o Chile</td><td>73) Durante trescientos años los españoles mandaron en Chile</td></tr>
+<tr><td><b>27</b></td><td>74) Kuangaroai movaai ki te panola</td><td>74) Pero no hacían nada para que adelantase el país</td></tr>
+<tr><td><b>28</b></td><td>75) I te anga huru maavau o Hora nui o 1810 ite matamua te tagnata o nui o Chile, haka taka taka romai ai ite tagnata horeoroai te rima o te tagnata ananake ina e kohoki hakaou te ariki o panola</td><td>75) El 18 de Setiembre de 1810 los principales caballeros chilenos hicieron una reunión y juraron no obedecer más al Rey de España,</td></tr>
+<tr><td><b>29</b></td><td>Anirá hakaturoau etahi tabana monoho iroto ite oire</td><td>sino a un presidente elegido por el pueblo</td></tr>
+<tr><td><b></b></td><td>* * *</td><td>* * *</td></tr>
+<tr><td><b>30</b></td><td>76) Inoho era etau ite kavau tau lana o te panola Kumatataoroi te Chile Kuhakatuuroai etahi tabana matau O'Higgins</td><td>76) Después de pelear ocho años con los españoles ganaron lo chilenos y elegieron Presidente al general O'Higgins</td></tr>
+<tr><td><b>31</b></td><td>77) I uiera á ite tavana rivariva, kukoaroai te tahgnata</td><td>77) Han elegido siempre Presidentes buenos que han hecho feliz a la gente</td></tr>
+<tr><td><b>32</b></td><td>78) I uiera a etahi tagnata nui puoko rivariva, te ignoa Diego Portales i irá i hakamaai hakarivarivaai</td><td>78) Tuvieron un ministro muy inteligente que se llamó Diego Portales, que hizo muy buenas leyes para que la gente viva tranquila</td></tr>
+<tr><td><b>33</b></td><td>79) He tau 1879 y ohomai ai te taua o te peru o te boliviano</td><td>79) El año 1879 vinieron los peruanos con los bolivianos a hacernos la guerra</td></tr>
+<tr><td><b>34</b></td><td>80) I hu taua era erua tau, ohutau aera e kukioroai te Peru e kumatatoaroai te Chile, kutooromaiai io i Lima oirerahi o Perú</td><td>80) La guerra duró dos años y después de muchas batallas ganó Chile y se tomó a Lima capital del Perú</td></tr>
+<tr><td><b></b></td><td>* * *</td><td>* * *</td></tr>
+<tr><td><b>35</b></td><td>81) Ite rúa anga huru ma hoe o Bai te potu, ite tau 1879 eahi miro nui nui taua o te Perú ta ignoa ko «Hauskar» kutikearoai etahi miro iti iti o te Chile, «Esmeralda» te ignoa, kuhaka rungaroai e Arturo Prat</td><td>81) El 21 de Mayo de 1879, un buque grande acorazado peruano que se llamaba «Huascar» se encontró con uno chico de vela, chileno que se llamaba «Esmeralda», mandado por el capitán Arturo Prat</td></tr>
+<tr><td><b>36</b></td><td>82) Aua he miro manenge aua pe «Huaskar» kuemuna ana hoki, Arturo Prat kutauroai ite taua kumateroai, kuhakamaaroai ki te tagnata anamate etahi o tau tou Chile ina eko haka topa ite reva</td><td>82) Aunque la Esmeralda era tanto más chica que el Huascar, Arturo Prat peleó hasta morir y enseñó a la gente que un chileno muere, pero no baja su bandera</td></tr>
+<tr><td><b>37</b></td><td>83) Ite anga huru tau e tabana ia ia te bananga ite ignoa ko Balmaceda ina he hakarongo kite Kongreso</td><td>83) Diez años después de la guerra el presidente que mandaba entonces y se llamaba Balmaceda, no quiso obedecer al Congreso</td></tr>
+<tr><td><b>38</b></td><td>84) Ku haka ungnaroai ite miro hakarongoroai ke a «Kongreso», i ira etauroai te taua o te tabana Balmaceda</td><td>84) Los diputados y senadores entonces sublevaron la escuadra y le hicieron la guerra a Balmaceda</td></tr>
+<tr><td><b>39</b></td><td>85) Kutauroai te taua evau marama ite chileno ite chileno ku matato-a-roai "Kongreso" kukiroai te tabana</td><td>85) Después de pelear ocho meses chilenos con chilenos, ganaron los del Congreso</td></tr>
+<tr><td><b>40</b></td><td>Kuaruroai ia Balmaceda kuhoaroai hakaturoai ia Jorge Monti</td><td>y botaron a Balmaceda y eligieron presidente a Jorge Montt</td></tr>
+<tr><td><b>41</b></td><td>86) Te ignoa o te tabana he ou Arturo Alessandri</td><td>86) El presidente que manda ahora se llama Arturo Alessandri</td></tr>
+</table>
+</div>
+﻿<script type="text/javascript">
+            function showHide(element_id) {
+                if (document.getElementById(element_id)) { 
+                    var obj = document.getElementById(element_id); 
+                    if (obj.style.display != "block") { 
+                        obj.style.display = "block";
+                    }
+                    else obj.style.display = "none";
+                }
+                else alert("Элемент с id: " + element_id + " не найден!"); 
+            }   
+        </script>
+</body>
+</html>

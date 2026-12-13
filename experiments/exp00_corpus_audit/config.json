@@ -1,0 +1,7 @@
+{
+  "experiment": "exp00_corpus_audit",
+  "seed": 42,
+  "primary_rr_source": "CEIPP XML (kohaumotu_corpus.xml) + rongorongo.top API v1 (tablet Z supplement)",
+  "rapanui_source": "Parallel Rapa Nui Corpus (95 pre-1941 chapters) + CEIPP Englert-Fuentes Dictionary",
+  "holdout_policy": "Tablet-level blind holdout (~28% of decomposed glyphs), keeping major parallel cluster H/P/Q intact in exploration and reserving Mamari (C), Santiago Staff (I), and minor independent tablets in blind holdout."
+}

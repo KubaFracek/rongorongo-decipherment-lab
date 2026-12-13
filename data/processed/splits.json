@@ -1,0 +1,52 @@
+{
+  "frozen_stage": "Stage A (exp00) \u2014 BEFORE any phonetic decoding",
+  "explore_tablets": [
+    "A",
+    "B",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "J",
+    "K",
+    "L",
+    "M",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "W",
+    "Z"
+  ],
+  "holdout_tablets": [
+    "C",
+    "I",
+    "N",
+    "O",
+    "V",
+    "X",
+    "Y"
+  ],
+  "explore_decomposed_glyphs": 10604,
+  "holdout_decomposed_glyphs": 3721,
+  "holdout_fraction": 0.2598,
+  "cross_split_5gram_overlap": 0.0014,
+  "parallel_clusters_protected": {
+    "HPQ_GreatTradition": [
+      "H",
+      "P",
+      "Q"
+    ],
+    "GK_SmallSantiago": [
+      "G",
+      "K"
+    ]
+  },
+  "holdout_anchors_reserved": {
+    "C_Mamari": "Lunar calendar Ca6-Ca9 + independent ritual prose",
+    "I_SantiagoStaff": "Triadic/delimited structure + longest single inscription"
+  }
+}
