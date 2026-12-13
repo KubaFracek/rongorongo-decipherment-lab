@@ -8,7 +8,8 @@
 A fully reproducible computational, linguistic, cryptographic, and epigraphic investigation of the **Rongorongo** script of Rapa Nui (Easter Island), built with strict anti-hallucination controls: frozen tablet-level blind holdout validation, calibrated positive/negative Polynesian controls (`0%` false positives), pure sequential information transfer (`SeqGain = lp2 − lp1`), forward-over-reverse (`fwd > rev`) tests, and multi-restart convergence gates.
 
 > **Full technical monograph:** **[`REPORT.md`](REPORT.md)**  
-> **Companion decipherment labs:** [`byblos-decipherment-lab`](https://github.com/KubaFracek/byblos-decipherment-lab) · [`khitan-small-script-decipherment-lab`](https://github.com/KubaFracek/khitan-small-script-decipherment-lab)
+> **Master Research Hub:** **[`ancient-scripts-decipherment-lab`](https://github.com/KubaFracek/ancient-scripts-decipherment-lab)**  
+> **Companion decipherment labs:** [`khitan-small-script-decipherment-lab`](https://github.com/KubaFracek/khitan-small-script-decipherment-lab) · [`byblos-decipherment-lab`](https://github.com/KubaFracek/byblos-decipherment-lab) · [`linear-a-decipherment-lab`](https://github.com/KubaFracek/linear-a-decipherment-lab)
 
 ---
 
