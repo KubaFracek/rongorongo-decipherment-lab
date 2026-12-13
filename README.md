@@ -2,6 +2,14 @@
 
 # Rongorongo of Rapa Nui
 
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](requirements.txt)
+[![Reproducible Seed](https://img.shields.io/badge/seed-42-brightgreen.svg)](data/processed/splits.json)
+[![Experiments](https://img.shields.io/badge/experiments-exp00--exp06-orange.svg)](experiments/)
+[![License: MIT](https://img.shields.io/badge/code%20license-MIT-lightgrey.svg)](LICENSE)
+[![CI](https://github.com/KubaFracek/rongorongo-decipherment-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/KubaFracek/rongorongo-decipherment-lab/actions/workflows/ci.yml)
+[![Cite this repository](https://img.shields.io/badge/cite-CITATION.cff-9cf.svg)](CITATION.cff)
+[![Codex setup](https://img.shields.io/badge/Codex-setup-087F73.svg)](#work-with-codex)
+
 **Which signs alternate in parallel passages on tablets H and P?**
 
 Parallel passages let us compare signs on two tablets at the same position in a sequence. The experiments test whether recurring substitutions could be variants of a single sign. A close match alone cannot establish a pronunciation.
@@ -76,7 +84,17 @@ python src/render_visual_guides.py
 - `data/processed/` — Frozen blind split (`splits.json`), unified corpus (`rongorongo_unified.json`), and empirical parallel allographs (`empirical_allographs.json`).
 - `experiments/exp00_*` – `exp06_*` — Self-contained experiments, each with `run.py`, `config.json`, `metrics.json`, `notes.md`, and PNG plots.
 
+## Work with Codex
+
+[Open Codex](https://chatgpt.com/codex/) · [Cloud setup](https://learn.chatgpt.com/docs/cloud) · [Agent instructions](AGENTS.md)
+
+Connect GitHub in Codex and grant access to `KubaFracek/rongorongo-decipherment-lab`, or open a local clone in the Codex app. Try this read-only task in a new chat.
+
+```text
+Open KubaFracek/rongorongo-decipherment-lab and read AGENTS.md.
+Read the exp00 corpus audit notes and metrics. Explain how the tablet split works using data/processed/splits.json. Cite file paths and flag any discrepancies. Make no changes.
+```
+
 ---
 
-[![CI](https://github.com/KubaFracek/rongorongo-decipherment-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/KubaFracek/rongorongo-decipherment-lab/actions/workflows/ci.yml)
-[Python 3.10+](requirements.txt) · [Code license](LICENSE) · [Credits](NOTICE) · [Contributing](CONTRIBUTING.md) · [Compare all four scripts](https://github.com/KubaFracek/ancient-scripts-decipherment-lab)
+[Credits](NOTICE) · [Contributing](CONTRIBUTING.md) · [Compare all four scripts](https://github.com/KubaFracek/ancient-scripts-decipherment-lab)
