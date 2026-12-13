@@ -1,35 +1,23 @@
-# Rongorongo Computational Decipherment & Epigraphic Research Lab
+[Ancient Scripts](https://github.com/KubaFracek/ancient-scripts-decipherment-lab)  /  **Rongorongo**
 
-[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](requirements.txt)
-[![Reproducible Seed](https://img.shields.io/badge/seed-42-brightgreen.svg)](data/processed/splits.json)
-[![Experiments](https://img.shields.io/badge/experiments-exp00--exp06-orange.svg)](experiments/)
-[![License: MIT](https://img.shields.io/badge/code%20license-MIT-lightgrey.svg)](LICENSE)
-[![CI](https://github.com/KubaFracek/rongorongo-decipherment-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/KubaFracek/rongorongo-decipherment-lab/actions/workflows/ci.yml)
-[![Cite this repository](https://img.shields.io/badge/cite-CITATION.cff-9cf.svg)](CITATION.cff)
+# Rongorongo of Rapa Nui
 
-A fully reproducible computational, linguistic, cryptographic, and epigraphic investigation of the **Rongorongo** script of Rapa Nui (Easter Island), built with strict anti-hallucination controls: frozen tablet-level blind holdout validation, calibrated positive/negative Polynesian controls (`0%` false positives), pure sequential information transfer (`SeqGain = lp2 − lp1`), forward-over-reverse (`fwd > rev`) tests, and multi-restart convergence gates.
+**Which signs alternate in parallel passages on tablets H and P?**
 
-> **Full technical monograph:** **[`REPORT.md`](REPORT.md)**  
-> **Master Research Hub:** **[`ancient-scripts-decipherment-lab`](https://github.com/KubaFracek/ancient-scripts-decipherment-lab)**  
-> **Companion decipherment labs:** [`khitan-small-script-decipherment-lab`](https://github.com/KubaFracek/khitan-small-script-decipherment-lab) · [`byblos-decipherment-lab`](https://github.com/KubaFracek/byblos-decipherment-lab) · [`linear-a-decipherment-lab`](https://github.com/KubaFracek/linear-a-decipherment-lab)
+Parallel passages let us compare signs on two tablets at the same position in a sequence. The experiments test whether recurring substitutions could be variants of a single sign. A close match alone cannot establish a pronunciation.
 
----
+[Research report](REPORT.md) · [Parallel passages](experiments/exp02_structural_analysis/) · [All experiments](experiments/) · [Data split](data/processed/splits.json) · [Cite](CITATION.cff)
 
-## What Does Rongorongo Look Like? (Visual Primer for General Readers)
+## Reading the signs
 
-Because **Rongorongo** (Easter Island / Rapa Nui, ~1200–1860 CE) is not yet in Unicode, technical papers usually show strings of 3-digit Barthel catalog numbers like `040-040-390.041-378` or `090.076-600-002`. Every glyph below is rendered using ClueSurf's open **MarkRongoRongo** typeface (`assets/fonts/MarkRongoRongo-Regular.otf`, SIL OFL 1.1) built from Thomas Barthel's (1958) authentic drawings so anyone can immediately see what is carved onto the wooden tablets:
+![Rongorongo inscriptions and annotated sign sequences](assets/rongorongo_script_primer_plates.png)
 
-- **Pictorial glyphs fused into compound ligatures:** Over **600 shapes** depicting humans (`200`), frigate birds (`600`), fish (`700`), turtles (`280`), crescent moons (`040/041`), hands (`006`), and staffs (`001`). **45.3% of all glyphs are fused into compound ligatures** (written with dots, e.g., `001.006` or `090.076`), which agree **91.8%** across parallel tablets (`κ = 0.798`).
-- **Reverse boustrophedon:** Scribes carved lines upside-down relative to each other — at the end of every line you literally rotate the wooden tablet 180° to keep reading!
-- **Real confirmed structures visible immediately:** Below you can see the verbatim **Mamari (`C`) Lunar Calendar** (`Ca7`, 6 moon crescents in a row, `p = 3.60 × 10⁻²⁰`), the **Santiago Staff (`I`) `X¹ Y Z` triads** (`Ia2`, marked every 3rd token by red `076`, `z = +25.85`), an **8-token verbatim parallel line** copied across two different museums' tablets (`Great Santiago H` vs. `Great St. Petersburg P`), and **6 empirical scribal allograph pairs** discovered automatically (`002 ↔ 021`, `400 ↔ 600`, `050 ↔ 132`, etc.).
+<details>
+<summary>Explore the glyph atlas</summary>
 
-### Plate 1 — How Rongorongo Works & Real Carved Passages (Mamari Calendar, Santiago Staff Triads & Parallel Tablets `H` vs. `P`)
-![How Rongorongo Looks & Works — Visual Primer](assets/rongorongo_script_primer_plates.png)
+![Rongorongo sign groups and candidate correspondences](assets/rongorongo_glyph_atlas_discoveries.png)
 
-### Plate 2 — Visual Glyph Atlas of Core Signs, Empirical Allograph Pairs & Anchors (`exp01`–`exp06`)
-![Visual Glyph Atlas of Rongorongo Core Signs, Allographs & Anchors](assets/rongorongo_glyph_atlas_discoveries.png)
-
----
+</details>
 
 ## Core Findings at a Glance
 
@@ -87,3 +75,8 @@ python src/render_visual_guides.py
 - `data/external/` — Raw downloaded primary Rongorongo, Old Rapa Nui, and Polynesian corpora.
 - `data/processed/` — Frozen blind split (`splits.json`), unified corpus (`rongorongo_unified.json`), and empirical parallel allographs (`empirical_allographs.json`).
 - `experiments/exp00_*` – `exp06_*` — Self-contained experiments, each with `run.py`, `config.json`, `metrics.json`, `notes.md`, and PNG plots.
+
+---
+
+[![CI](https://github.com/KubaFracek/rongorongo-decipherment-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/KubaFracek/rongorongo-decipherment-lab/actions/workflows/ci.yml)
+[Python 3.10+](requirements.txt) · [Code license](LICENSE) · [Credits](NOTICE) · [Contributing](CONTRIBUTING.md) · [Compare all four scripts](https://github.com/KubaFracek/ancient-scripts-decipherment-lab)
