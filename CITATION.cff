@@ -3,12 +3,12 @@ message: If you use this repository, please cite it as below.
 type: software
 title: "Rongorongo Computational Decipherment & Epigraphic Research Lab"
 authors:
-  - family-names: Fracek
-    given-names: Kuba
+  - family-names: Frąckiewicz
+    given-names: Jakub
 repository-code: "https://github.com/KubaFracek/rongorongo-decipherment-lab"
 url: "https://github.com/KubaFracek/ancient-scripts-decipherment-lab"
 abstract: >-
-  Reproducible computational, linguistic, cryptographic, and epigraphic investigation of the Rongorongo script of Rapa Nui (exp00–exp06).
+  Rongorongo of Rapa Nui. Compare parallel passages, ligatures and recurring sign patterns across 26 tablets with annotated plates and Python experiments.
 keywords:
   - computational-linguistics
   - decipherment
