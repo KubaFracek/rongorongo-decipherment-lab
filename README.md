@@ -8,7 +8,7 @@
 
 Line up two passages and look for a sign that changes while its neighbours stay in place. The lab found seven high-scoring matches between H and P. A substitution might reflect a different way of writing the same sign, or a difference in the words themselves.
 
-**26 tablets** · [Study notes](experiments/exp02_structural_analysis/notes.md) · [Study files](experiments/exp02_structural_analysis/) · [Experiments](experiments/) · [Cite this lab](CITATION.cff)
+**25 transcribed tablets** · [Study notes](experiments/exp02_structural_analysis/notes.md) · [Study files](experiments/exp02_structural_analysis/) · [Experiments](experiments/) · [Cite this lab](CITATION.cff)
 
 ## What the evidence shows
 

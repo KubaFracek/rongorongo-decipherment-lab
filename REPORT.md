@@ -7,7 +7,7 @@
 
 ## Executive Summary
 
-We conducted a six-stage (`exp00`–`exp06`), fully reproducible computational, typological, epigraphic, and cryptographic investigation of the complete public corpus of **Rongorongo** inscriptions from Rapa Nui (**26 tablets `A–Z`**, **314 lines**, **10,716 intact tokens**, **14,325 elementary Barthel glyphs**), benchmarked against **95 pre-1941 authentic Old Rapa Nui textual chapters** (**37,493 native words**, **68,186 exact `(C)V` open syllables**), the **CEIPP Englert–Fuentes Rapa Nui Dictionary** (**1,783 headwords**, **1,819 example phrases/chants**), sister Polynesian corpora (**Māori**, **Tahitian**, **Hawaiian**, **Samoan**), and non-Polynesian ancient script comparanda (**Linear B**, **Linear Elamite**, **Middle Egyptian**).
+We conducted a six-stage (`exp00`–`exp06`), fully reproducible computational, typological, epigraphic, and cryptographic investigation of the complete public corpus of **Rongorongo** inscriptions from Rapa Nui (**25 transcribed tablets `A–Y`**; tablet `Z` is catalogued without a transcription; **314 lines**, **10,716 intact tokens**, **14,325 elementary Barthel glyphs**), benchmarked against **95 pre-1941 authentic Old Rapa Nui textual chapters** (**37,493 native words**, **68,186 exact `(C)V` open syllables**), the **CEIPP Englert–Fuentes Rapa Nui Dictionary** (**1,783 headwords**, **1,819 example phrases/chants**), sister Polynesian corpora (**Māori**, **Tahitian**, **Hawaiian**, **Samoan**), and non-Polynesian ancient script comparanda (**Linear B**, **Linear Elamite**, **Middle Egyptian**).
 
 ### Headline Scientific Conclusions
 
@@ -42,7 +42,7 @@ To make all 3-digit Barthel codes, compound ligatures, lunar-calendar sequences,
 ## Stage A (`exp00_corpus_audit`): Corpus Acquisition, Parsing & Frozen Blind Split
 
 ### 1. Primary Corpora & Four Analytical Representations
-- **Rongorongo Unified Corpus (`data/processed/rongorongo_unified.json`):** Cross-verified from the official **CEIPP / Kohau Motu XML** (`kohaumotu_corpus.xml`, 5.57 MB, 25 tablets `A–Y`, preserving exact `-` separators vs `.`, `:`, `;`, `+` ligature linkers and damage flags) and **`rongorongo.top` API v1 JSON** (`rongorongo_top_corpus.json`, 2.86 MB, 26 tablets `A–Z`, supplying tablet `Z` Poike Palimpsest).
+- **Rongorongo Unified Corpus (`data/processed/rongorongo_unified.json`):** Cross-verified from the official **CEIPP / Kohau Motu XML** (`kohaumotu_corpus.xml`, 5.57 MB, 25 tablets `A–Y`, preserving exact `-` separators vs `.`, `:`, `;`, `+` ligature linkers and damage flags) and **`rongorongo.top` API v1 JSON** (`rongorongo_top_corpus.json`, 2.86 MB, 26 catalogue entries `A–Z`; its entry for tablet `Z` (Poike) contains no transcribed lines, so all 314 lines come from `A–Y`).
   - **Intact tokens (`intact`):** `10,716` tokens, `2,116` unique types (`1,581` needed for 95% coverage); **`45.3%`** of all glyph events occur inside ligatures.
   - **Decomposed elementary Barthel glyphs (`decomposed`):** `14,325` glyphs, `631` unique types (`276` for 95% coverage).
   - **Conservative graphic core (`reduced_core`, collapsing `3XX→2XX`, `5XX/6XX→4XX`):** `14,325` glyphs, `427` unique types (`193` for 95% coverage).
