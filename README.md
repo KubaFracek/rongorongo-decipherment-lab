@@ -1,5 +1,7 @@
 # Rongorongo
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25842354.svg)](https://doi.org/10.5281/zenodo.25842354)
+
 ![Rongorongo · Rapa Nui · Ancient Scripts lab 05](assets/collection.png)
 
 [All five labs](https://github.com/KubaFracek/ancient-scripts-decipherment-lab) · [Illustrated guide](assets/rongorongo_script_primer_plates.png) · [Research report](REPORT.md) · [Tablet split](data/processed/splits.json) · [Run locally](#run-locally)
